@@ -6,6 +6,8 @@ These pages are for developers and users of the DiFX Correlator. Write access is
 
 [[News]]: The latest releases of DiFX and more
 
+[[Contribution|contribution]] : How to contribute using git-flow
+
 [[Documentation]]: Look here for answers to your DiFX questions
 
 [[Datasets|datasets]]: Example datasets and scripts to test and benchmark your installation of DiFX
