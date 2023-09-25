@@ -4,7 +4,7 @@
 
 If you have not already, please join the DiFX-Users mailing list - to do this, go to [[https://listmgr.nrao.edu/mailman/listinfo/difx-users|https://listmgr.nrao.edu/mailman/listinfo/difx-users]] and sign up.
 
-You might find it enlightening to [browse the SVN source tree](https://svn.atnf.csiro.au/difx/). 
+The code itself can be accessed on github: [https://github.com/difx/difx](https://github.com/difx/difx). 
 
 Read the [Reference Manual](https://www.atnf.csiro.au/vlbi/dokuwiki/lib/exe/fetch.php/difx/difxuserguide.pdf) which has a lot of detail about the NRAO installation of DiFX and a lot of information about the helper programs for configuring the correlator and managing the output.
 
