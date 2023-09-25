@@ -1,5 +1,7 @@
 ##  DiFX News
 
+2023 Sep 22     DiFX ported from SVN to git.
+
 2023 Mar 29     DiFX 2.8.1 release expected
 
 2022 Oct 24     DiFX 2.5.5 released
