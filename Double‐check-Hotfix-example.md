@@ -1,6 +1,6 @@
 # Hotfix Example
 
-In the zoom, we walked through the process with a trivial (comment) change to install-difx.  I've added a few more commands to show some of the things you can do if you are paranoid (which I am).
+In the zoom, we walked through the process with a trivial (comment) change to install-difx.  I've added a few more commands to show some of the things you can do if you are paranoid (which I am).  Note that there are MANY ways to do things in git and there are often shortcuts.  This example is perhaps a bit verbose, but some of us are learning....
 
 ## first fix main
 
@@ -83,3 +83,23 @@ The next steps depend on what you did and why.  To avoid merge conflicts in the 
 `   git push origin --delete hotfix-install-difx`
 
 You can also go to github and click the trash icon in the listing of branches.
+
+# Help on differences
+
+## SVN and GIT
+
+`git diff` is the standard tool for differencing things within GIT, and as with many git commands there is help (`git help diff`) that tells you more than you want to know.  However, in this case, the differences are not between 'dev' and 'main' but against SVN.
+
+Thus you will want variations on these.
+
+`diff <svn-trunk>/file-in-question <git-main>/file-in-question`
+
+`diff <svn-master>/file-in-question <git-main>/file-in-question`
+
+Since I use vi(m), vimdiff is a useful tool and there are many others.
+
+## Within GIT
+
+`git diff --name-only ....` is a very useful way to get the overview of what is different between things.  I won't replicate the help here.
+
+
