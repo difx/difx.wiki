@@ -1,20 +1,47 @@
 # Hotfix Example
 
-* 1.     create a temporary hotfix branch from main
-* 1.     fix things on this temporary hotfix branch
-* 1.     add the changes, commit them and push the hotfix branch to github
-* 1.     create a pull request to merge it to main
-         we are protecting main with PRs, but
-         developers should have the power to accept the PR and github will merge it
-         you should see some indication that the impending merge has no conflicts
-         but if it does, you need to fix the hotfix branch
-* 1.     merge the hotfix branch to main
+In the zoom, we walked through the process with a trivial (comment) change to install-difx.  I've added a few more commands to show some of the things you can do if you are paranoid (which I am).
 
+## first fix main
+
+* create a temporary hotfix branch from main
+`git checkout main                      # to branch from it`
+`git pull                               # to be up to date`
+`git checkout -b hotfix-install-difx    # create & switch to it`
+* fix things on this temporary hotfix branch
+`vi install-difx                        # make changes`
+`git status -s                          # should see a red 'M'`
+`git diff main --name-only              # verify you only changed the one file` 
+* add the changes, commit them and push the hotfix branch to github
+`git add install-difx`
+`git status -s                          # should see a green 'M'
+`git commit                             # provide a useful message`
+* create a pull request to merge it to main
+`git push --set-upstream origin hotfix-install-difx`
+`git push                               # now github has this branch`
+We are protecting main with PRs, but developers should have the power to accept the PR and then github will merge it.  Yyou should see some indication that the impending merge has no conflicts but if it does, you will need to fix the hotfix branch.
+* merge the hotfix branch to main
+`git checkout main                      # switch to main`
+`git pull                               # be sure you are up to date`
+`git merge hotfix-install-difx          # merge; note an automatic commit merge will have been made`
+
+## next fix dev
 The next steps depend on what you did and why.  To avoid merge conflicts in the future, you need to merge the hotfix back onto 'dev'.  However, doing that may wipe out new features or development that you want to keep on 'dev'.  I usually chicken out and copies the files being changed to someplace safe, or if it is just a few edits, make a note of them.  Thus:
-
-    optionally, save what need
-    merge the hotfix branch to dev
-    optionally, restore dev to where you want it
-    push dev to github
-    delete the hotfix branch locally
-    delete the hotfix branch at github.
+* optionally, save what need
+`git checkout dev                       # now working on dev`
+cp -rip ... or tar zcf ... &c or other stone-age methods or
+`git checkout -b temporary-save-branch  # something local to delete after reconciliation`
+`git checkout dev
+* merge the hotfix branch to dev
+`git merge hotfix-install-difx          # apply the hotfix changes`
+* optionally, restore dev to where you want it
+cp -rip ... or tar xf ... & or pull the changes in from your temp branch
+`git checkout temporary-save-branch -- files or dirs`
+(`git help checkout                     # for more details and options`)
+* push dev to github
+`git push                               # share the dev updates
+# cleanup:
+`git branch -d temporary-save-branch    # unless you want it for something`
+`git branch -d hotfix-install-difx      # we no longer need it`
+`git push origin --delete hotfix-install-difx`
+You can also go to github and click the trash icon in the listing of branches.
