@@ -2,6 +2,8 @@
 
 In the zoom, we walked through the process with a trivial (comment) change to install-difx.  I've added a few more commands to show some of the things you can do if you are paranoid (which I am).  Note that there are MANY ways to do things in git and there are often shortcuts.  This example is perhaps a bit verbose, but some of us are learning....
 
+Here I use hotfix-install-difx as the branch name.  hotfix/install-difx is perhaps a more proper choice.   Since this branch disappears in any case, the choice of name serves only to inform anyone doing a pull or looking at the branches page in github.  Some of the other standard name prefixes (_e.g._ release/... or feature/...) should be used for branches that will live for more than a few minutes....
+
 ## first fix main
 
 * create a temporary hotfix branch from main
