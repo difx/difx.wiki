@@ -45,6 +45,7 @@ The full list of affected files is below.  The following is an annotated list wi
   # Geoff
     #       applications/polconvert/ChangeLog
     #       &c.
+    # (this was considerably more conflicted than it should have been)
 
   # many changes under 3.0.0 to 3.1.0
     #       applications/vex2difx/ChangeLog
@@ -116,18 +117,7 @@ Date:   Fri Sep 22 23:13:27 2023 +0800
     #       applications/difxcalc11/Makefile.am
     #       applications/difxcalc11/src/d_out.f
     #       applications/espresso/lbafilecheck.py
-    #       applications/polconvert/ChangeLog
-    #       applications/polconvert/configure.ac
-    #       applications/polconvert/src/Changelog
-    #       applications/polconvert/src/Makefile.am
-    #       applications/polconvert/src/PP/checkpolconvertfringe.py
-    #       applications/polconvert/src/PP/deploy.sh
-    #       applications/polconvert/src/PP/difxcmp.sh
-    #       applications/polconvert/src/PP/runpolconvert.py
-    #       applications/polconvert/src/PP/singlepolsolve.py
-    #       applications/polconvert/src/_PolGainSolve.cpp
-    #       applications/polconvert/src/polconvert.xml
-    #       applications/polconvert/src/task_polconvert.py
+
     #       applications/vex2difx/ChangeLog
     #       applications/vex2difx/configure.ac
     #       applications/vex2difx/sampledata/Makefile.am
