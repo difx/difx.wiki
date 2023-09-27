@@ -21,51 +21,81 @@ All of these can also be done using the following command after you clone the di
 $ git show 5db38bf2f
 ```
 
-
-Currently, the main changes are in the following directory or files in brief:
+The full list of affected files is below.  The following is an annotated list with a suggested reviewer (based on $Id$ or other considerations):
 
 ```
+  # Walter
     #       applications/calcif2/src/difxvmf.c
     #       applications/calcif2/src/vmf.c
 
+  # Walter (or Jan)
     #       applications/difx2fits/ChangeLog
     #       applications/difx2fits/src/difx2fits.c
     #       applications/difx2fits/src/sniffer.c
     #       applications/difx2fits/utils/apd2antenna
     #       applications/difx2fits/utils/bp2antenna
 
+  # Adam
     #       applications/difxcalc11/Makefile.am
     #       applications/difxcalc11/src/d_out.f
 
+  # Cormac
     #       applications/espresso/lbafilecheck.py
+
+  # Geoff
     #       applications/polconvert/ChangeLog
+    #       &c.
 
+  # many changes under 3.0.0 to 3.1.0
     #       applications/vex2difx/ChangeLog
-    
+    #       applications/vex2difx/configure.ac
+  # Walter
+    #       applications/vex2difx/sampledata/*
+  # Walter (or Jan, Adam (and Jim and Chris)
+    #       applications/vex2difx/src/*
 
-    #       applications/vex2difx/trunk/src/zoomfreq.h
+  # Walter, Jan, Adam (and Jim and Chris):
+  # confirm that the correct copy of sources wound up being preserved
+  # since these trunk/src files are now gone
+    #       applications/vex2difx/trunk/src/*
+
+  # Adam (and then Geoff)
     #       install-difx
+  # OK: 3.7.0 -> 3.8.0
     #       libraries/difxio/ChangeLog
 
+  # Jan
     #       libraries/python/difxfile/difxmachines.py
+  # Jay
     #       libraries/python/difxplot/auto.py
 
+  # Walter
+  # extra line about filterVDIF in v 1.6 is mentioned
+  # confirm libraries/vdifio/utils/filterVDIF.c is correct
     #       libraries/vdifio/ChangeLog
+
+  # v2.8 -> 2.9: I'll note that we are headed towards 2.8.2 here, so perhaps 2.9 is a premature label?
     #       mpifxcorr/ChangeLog
+  # Chris
     #       mpifxcorr/src/configuration.cpp
+  # Jan
     #       mpifxcorr/utils/genmachines.py
+
+  # Chris (perl stuff):
     #       setup.bash
+  # are bash and csh even in sync?
     #       setup.csh
-    #       sites/MPIfR/GMVA/evnGPS.py
-    
-    #       sites/NRAO/SniffPlots/utilities/difxsniff
+
+  # Jan
+    #       sites/MPIfR/*
+
+  # Walter
+    #       sites/NRAO/*
     #       utilities/vdifsim/README
-```
+    #       utilities/*xcube*
 
 
-
-
-Details are:
+The full detailed list is in this commit (which made 'dev' and 'main' identical)
 
 ```
 commit 5db38bf2f413cf54aa5ee81a31af378b8393e000
