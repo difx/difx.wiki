@@ -45,7 +45,6 @@ The full list of affected files is below.  The following is an annotated list wi
   # Geoff
     #       applications/polconvert/ChangeLog
     #       &c.
-    #       **strikethroughtest**
 
   # many changes under 3.0.0 to 3.1.0
     #       applications/vex2difx/ChangeLog
