@@ -36,15 +36,17 @@ Here I use hotfix-install-difx as the branch name.  hotfix/install-difx is perha
 
 `   git push                               # now github has this branch`
 
-We are protecting main with PRs, but developers should have the power to accept the PR and then github will merge it.  Yyou should see some indication that the impending merge has no conflicts but if it does, you will need to fix the hotfix branch.
+We are protecting main with PRs, but developers should have the power to accept the PR and then github will merge it.  You should see some indication that the impending merge has no conflicts but if it does, you will need to fix the hotfix branch.
 
 * merge the hotfix branch to main
+
+This requires clicking on github to (1) create the PR, (2) accept the PR and (3) that you want to merge it.
 
 `   git checkout main                      # switch to main`
 
 `   git pull                               # be sure you are up to date`
 
-`   git merge hotfix-install-difx          # merge; note an automatic commit merge will have been made`
+`   git diff --name-only hotfix-install-difx  # verify that the merge worked`
 
 ## next fix dev
 
