@@ -112,3 +112,5 @@ $ git push origin dev
 # delete the hotfix-branch
 $ git branch --delete hotfix-x.x.x.y
 ```
+
+You can find a detailed example from here [[Double‐check-Hotfix-example]]
