@@ -130,6 +130,7 @@ So in our case, the full flow would be:
 
 ```
 # ...make your changes 
+# Follow the guide in ## hotfix branch section
 git push --set-upstream origin hotfix-xxx
 
 git push 
