@@ -113,4 +113,26 @@ $ git push origin dev
 $ git branch --delete hotfix-x.x.x.y
 ```
 
-You can find a detailed example from here [[Double‐check-Hotfix-example]]
+You can find a detailed example from here [[Double‐check-Hotfix-example]].
+
+
+## Create a PR using command line
+
+We can also create a PR using command line except via github web.
+
+Here are the steps:
+
+1. Install the GitHub CLI if you don't already have it, please find details in https://cli.github.com/ . You can install it through https://github.com/cli/cli#installation. 
+2. Authenticate to GitHub: `gh auth login`
+3. Create the pull request: `gh pr create --title "My pull request" --body "Description of changes"`, this will open the pull request on GitHub using your current branch
+
+So in our case, the full flow would be:
+
+```
+# ...make your changes 
+git push --set-upstream origin hotfix-xxx
+
+git push 
+
+gh pr create --title "Update ChangeLog" --body "Log changes for xxx update"
+```
