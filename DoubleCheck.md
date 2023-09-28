@@ -35,10 +35,6 @@ The full list of affected files is below.  The following is an annotated list wi
     #       applications/difx2fits/utils/apd2antenna
     #       applications/difx2fits/utils/bp2antenna
 
-  # Adam
-    #       applications/difxcalc11/Makefile.am
-    #       applications/difxcalc11/src/d_out.f
-
   # Cormac
     #       applications/espresso/lbafilecheck.py
 
@@ -114,8 +110,6 @@ Date:   Fri Sep 22 23:13:27 2023 +0800
     #       applications/difx2fits/src/sniffer.c
     #       applications/difx2fits/utils/apd2antenna
     #       applications/difx2fits/utils/bp2antenna
-    #       applications/difxcalc11/Makefile.am
-    #       applications/difxcalc11/src/d_out.f
     #       applications/espresso/lbafilecheck.py
 
     #       applications/vex2difx/ChangeLog
