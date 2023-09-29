@@ -65,6 +65,7 @@ The full list of affected files is below.  The following is an annotated list wi
     #       libraries/python/difxfile/difxmachines.py
   # Jay
     #       libraries/python/difxplot/auto.py
+    # checked: ok - removed from list below
 
   # Walter
   # extra line about filterVDIF in v 1.6 is mentioned
@@ -225,7 +226,6 @@ Date:   Fri Sep 22 23:13:27 2023 +0800
     #       install-difx
     #       libraries/difxio/ChangeLog
     #       libraries/python/difxfile/difxmachines.py
-    #       libraries/python/difxplot/auto.py
     #       libraries/vdifio/ChangeLog
     #       mpifxcorr/ChangeLog
     #       mpifxcorr/src/configuration.cpp
