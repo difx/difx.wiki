@@ -23,19 +23,21 @@ $ git show 5db38bf2f
 
 The full list of affected files is below.  The following is an annotated list with a suggested reviewer (based on $Id$ or other considerations):
 
+> Please remove them after you double check.
+
 ```
   # Walter
     #       applications/calcif2/src/difxvmf.c
     #       applications/calcif2/src/vmf.c
 
-  # Walter (or Jan)
+  # Walter (or Jan) See : https://github.com/difx/difx/tree/hotfix-difx2fits, and PR https://github.com/difx/difx/pull/10
     #       applications/difx2fits/ChangeLog
     #       applications/difx2fits/src/difx2fits.c
     #       applications/difx2fits/src/sniffer.c
     #       applications/difx2fits/utils/apd2antenna
     #       applications/difx2fits/utils/bp2antenna
 
-  # Cormac
+  # Cormac , See https://github.com/difx/difx/tree/hotfix-espresso , and PR https://github.com/difx/difx/pull/11
     #       applications/espresso/lbafilecheck.py
 
   # Geoff
@@ -43,6 +45,8 @@ The full list of affected files is below.  The following is an annotated list wi
     #       &c.
     # (this was considerably more conflicted than it should have been)
 
+See https://github.com/difx/difx/tree/hotfix-vex2difx
+PR : https://github.com/difx/difx/pull/12
   # many changes under 3.0.0 to 3.1.0
     #       applications/vex2difx/ChangeLog
     #       applications/vex2difx/configure.ac
@@ -63,7 +67,7 @@ The full list of affected files is below.  The following is an annotated list wi
 
   # Jan
     #       libraries/python/difxfile/difxmachines.py
-  # Jay
+  # Jay see https://github.com/difx/difx/pull/17
     #       libraries/python/difxplot/auto.py
     # checked: ok - removed from list below
 
@@ -72,6 +76,7 @@ The full list of affected files is below.  The following is an annotated list wi
   # confirm libraries/vdifio/utils/filterVDIF.c is correct
     #       libraries/vdifio/ChangeLog
 
+  PR : https://github.com/difx/difx/pull/15
   # v2.8 -> 2.9: I'll note that we are headed towards 2.8.2 here, so perhaps 2.9 is a premature label?
     #       mpifxcorr/ChangeLog
   # Chris
@@ -84,7 +89,7 @@ The full list of affected files is below.  The following is an annotated list wi
   # are bash and csh even in sync?
     #       setup.csh
 
-  # Jan
+  # Jan see https://github.com/difx/difx/pull/14
     #       sites/MPIfR/*
 
   # Walter
@@ -95,7 +100,6 @@ The full list of affected files is below.  The following is an annotated list wi
 
 The full detailed list is in this commit (which made 'dev' and 'main' identical)
 
-```
 commit 5db38bf2f413cf54aa5ee81a31af378b8393e000
 Merge: a7a07f783 980d6c4ae
 Author: Shaoguang Guo(Sky & Star) <sgguo@shao.ac.cn>
@@ -112,7 +116,7 @@ Date:   Fri Sep 22 23:13:27 2023 +0800
     #       applications/difx2fits/utils/apd2antenna
     #       applications/difx2fits/utils/bp2antenna
     #       applications/espresso/lbafilecheck.py
-
+    
     #       applications/vex2difx/ChangeLog
     #       applications/vex2difx/configure.ac
     #       applications/vex2difx/sampledata/Makefile.am
