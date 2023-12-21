@@ -6,4 +6,4 @@
 
 ## Initial Code (2008 Sep 10)
 
-![tarball.tgz](/media/difx_lofar.20080910.tgz)
+[tarball.tgz](/media/difx_lofar.20080910.tgz)
