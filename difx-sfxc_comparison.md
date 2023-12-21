@@ -41,17 +41,17 @@ bandpass, no quantisation, zero relative delay, just pure white noise
 with a 0.05 correlation coefficient) that has been processed in a number
 of different ways:
 
-[[/migration/media/difx/noaveraging.png]]
+[[/media/noaveraging.png]]
 
 This shows the result of a simple FFT, no zero padding, no windowing.
 The noise is flat everywhere.
 
-[[/migration/media/difx/verification/zeropadded.png]]
+[[/media/verification/zeropadded.png]]
 
 This shows the result of a zero-padded FFT, no windowing. The peak is
 the same height, but the noise is marginally reduced.
 
-[[/migration/media/difx/verification/windowed.png]]
+[[/media/verification/windowed.png]]
 
 This shows the result of windowed-overlapped FFT (Hamming window), no
 zero padding. The peak goes up but it is sitting on a plateau of higher
@@ -59,13 +59,13 @@ noise. If you just estimate the noise globally, then the S/N seems
 higher, but if you use an estimate of the local noise in the vicinity of
 the peak, the S/N is the same.
 
-[[/migration/media/difx/verification/both_windowedandpadded.png]]
+[[/media/verification/both_windowedandpadded.png]]
 
 This shows the result of windowed-overlapped FFT (Hamming window) with
 zero padding. Basically the same as the window-overlapped without zero
 padding.
 
-[[/migration/media/difx/verification/windowed-averaged.offet0.png]]
+[[/media/verification/windowed-averaged.offet0.png]]
 
 But if you average the windowed/overlapped data, you're zooming in to a
 more representative area of the delay/rate space noise-wise, so the

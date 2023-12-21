@@ -30,7 +30,7 @@ just use the vex file to generate all the mpifxcorr configuration files.
 A flowchart showing the way correlations are typically set up is shown
 below:
 
-[[/migration/media/difx/correlation_flowchart.png|Correlation flowhart]]
+[[/media/correlation_flowchart.png|Correlation flowhart]]
 
 As you can see, there are two steps that require input from the user.
 The first is generating the .v2d file. See the [vex2difx](vex2difx) doco

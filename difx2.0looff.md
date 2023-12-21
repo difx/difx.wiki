@@ -20,4 +20,4 @@ bad for very high rates (large LO offsets). But if the LO offset is
 really very large, it can be handled by a combination of LO offset and
 [spectral selection](difx2.0specselect).
 
-[[/migration/media/difx/lo_offset.png]]
+[[/media/lo_offset.png]]

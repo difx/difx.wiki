@@ -6,7 +6,7 @@ frequencies of the first baseline were computed, then all pols of all
 freqs of the second baseline, and so on. This approach is illustrated in
 the diagram below:
 
-[[/migration/media/difx/baselinebased_before.png]]
+[[/media/baselinebased_before.png]]
 
 This is fine for small numbers of antennas/small numbers of channels,
 since the entire visibility result vector could sit in cache. However,
@@ -36,7 +36,7 @@ important things stay in L1 cache). Together, this ensures that:
 
 The following diagram illustrates what I mean:
 
-[[/migration/media/difx/baselinebased_after.png]]
+[[/media/baselinebased_after.png]]
 
 Say you buffer 10 FFTs at each station. That means you only get a cache
 miss for 1 of every 10 cycles, rather than every single cycle. This is

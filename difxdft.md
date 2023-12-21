@@ -104,10 +104,10 @@ increase somewhat. Amplitude is not shown here but they agree to ~1%.
 | 1024     | 64    | 16                         |
 | 640      | 64    | 10                         |
 
-[[/migration/media/difx/mcnt1024512_time.png]]
+[[/media/mcnt1024512_time.png]]
 
-[[/migration/media/difx/mcnt640512_time.png]]
+[[/media/mcnt640512_time.png]]
 
-[[/migration/media/difx/mcnt1024512_chan.png]]
+[[/media/mcnt1024512_chan.png]]
 
-[[/migration/media/difx/mcnt640512_chan.png]]
+[[/media/mcnt640512_chan.png]]
