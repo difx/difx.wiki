@@ -6,4 +6,4 @@ message sizes, aggregate data rates and memory usage of different
 objects within DiFX. Sorry about the excel format - I haven't mastered
 anything this complicated on dokuwiki yet.
 
-![](difx_calculator.xls)
+[here](https://github.com/difx/difx/wiki/media/difx_calculator.xls)

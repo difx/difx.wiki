@@ -46,7 +46,7 @@ The breakfast is 18,000 Won per day.
 The dead line of the hotel reservation is Sep. 9.
 
 To book please fill in this hotel reservation excel form
-![](hotel_reservation_difx.xls). Every participant should send this form
+[here](https://github.com/difx/difx/wiki/media/meetings/hotel_reservation_difx.xls). Every participant should send this form
 to the hotel through either FAX or email to reserve a room.
 
 # Meals
@@ -81,7 +81,7 @@ It takes about 30 minutes from Seogipo KAL hotel to the KVN Tamna site
 by a bus. A minibus with a sign "DiFX Users Meeting" will be waiting for
 us in front of the main entrance of the KAL hotel. The bus will leave on
 8:40 every morning. In case you miss the bus, please take a taxi with
-the following introduction ![](taxi_instruction.pdf) written in Korean
+the following introduction [here](https://github.com/difx/difx/wiki/media/meetings/taxi_instruction.pdf) written in Korean
 for a taxi driver.
 
 # Visas
