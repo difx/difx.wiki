@@ -30,7 +30,7 @@ just use the vex file to generate all the mpifxcorr configuration files.
 A flowchart showing the way correlations are typically set up is shown
 below:
 
-<img src="correlation_flowchart.png" width="700"
+<img src="../../media/difx/correlation_flowchart.png" width="700"
 alt="correlation_flowchart.png" />
 
 As you can see, there are two steps that require input from the user.
