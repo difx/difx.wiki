@@ -5,12 +5,12 @@
 
 ##### List of Presentations:
 
-![John Morgan: Using the DiFX Software Correlator at the Institute of
+[John Morgan: Using the DiFX Software Correlator at the Institute of
 RadioAstronomy](https://github.com/difx/difx/wiki/media/JohnHandout.pdf)
 
-![Helge Rottmann: DiFX at the MPIfR](https://github.com/difx/difx/wiki/media/StatusReport.pdf)
+[Helge Rottmann: DiFX at the MPIfR](https://github.com/difx/difx/wiki/media/StatusReport.pdf)
 
-![Mariano Muscas: Software correlator in OAC](https://github.com/difx/difx/wiki/media/bonn-mariano.pdf)
+[Mariano Muscas: Software correlator in OAC](https://github.com/difx/difx/wiki/media/bonn-mariano.pdf)
 
 <embed src="anderson_lofar.pdf" class="align-left" />
 
