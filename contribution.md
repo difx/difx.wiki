@@ -2,9 +2,9 @@
 
 DiFX using the gitflow workflow. Gitflow is a legacy Git workflow that was originally a disruptive and novel strategy for managing Git branches, and DiFX repo will hold two main branches with an infinite lifetime name **main** and **dev**.
 
-In the git flow workflow, there are fivee different branch types:
+In the git flow workflow, there are five different branch types:
 
-1. main : contain production-ready code, can be tagged at various commits in order to signify different versions or releases of the code, and other branches will be merged into the main branch after they have been sufficiendly vetted and tested
+1. main : contain production-ready code, can be tagged at various commits in order to signify different versions or releases of the code, and other branches will be merged into the main branch after they have been sufficiently vetted and tested
 2. dev : contain pre-production code with newly developed features which are in process of being tested
 3. feature : most command type, we should start a feature branch off the **dev** branch, and then merge changes back into dev branch when the features is completed and properly reviewed
 4. release : pareparing new production releases. Typically, the work being performed on release branches concerns finishing touches and minor bugs specific to releasing new code, with code that should be addressed separately from the main develop branch. And remember large new features is strictly prohibited.
@@ -102,7 +102,7 @@ $ git push origin main --tags
 
 # Merge back to dev branch
 $ git checkout dev
-  Swtich to branch 'dev'
+  Switch to branch 'dev'
 $ git merge --no-ff hotfix-x.x.x.y
   Merge made by recurive
   ......
