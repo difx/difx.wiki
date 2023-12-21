@@ -35,6 +35,8 @@ alt="correlation_flowchart.png" />
 
 [[../../media/difx/correlation_flowchart.png]]
 
+[[/migration/media/difx/correlation_flowchart.png]]
+
 As you can see, there are two steps that require input from the user.
 The first is generating the .v2d file. See the [vex2difx](vex2difx) doco
 for the layout of this file, but it can be (and often is) very simple.
