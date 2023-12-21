@@ -12,19 +12,23 @@ RadioAstronomy](https://github.com/difx/difx/wiki/media/JohnHandout.pdf)
 
 [Mariano Muscas: Software correlator in OAC](https://github.com/difx/difx/wiki/media/bonn-mariano.pdf)
 
-<embed src="anderson_lofar.pdf" class="align-left" />
+[James M Anderson: DiFX for LOFAR Data](https://github.com/difx/difx/wiki/media/anderson_lofar.pdf)
 
-<embed src="sfxc.pdf" class="align-left" />
+[Mark Kettenis: SCARIe/FABRIC: Building a distributed software correlator for e-VLBI](https://github.com/difx/difx/wiki/media/sfxc.pdf)
 
-<embed src="vdif.pdf" class="align-left" />
+[Mark Kettenis: VDIF](https://github.com/difx/difx/wiki/media/vdif.pdf)
 
-<embed src="DiFXWSBonn.pdf" class="align-left" />
+[Walter Alef: Status of the Bonn Correlator](https://github.com/difx/difx/wiki/media/DiFXWSBonn.pdf)
 
-<embed src="20080909-nraodifx-brisken.pdf" class="align-left" />
+[Walter Brisken: NRAO-DiFX](https://github.com/difx/difx/wiki/media/20080909-nraodifx-brisken.pdf)
 
-![Minutes](minutes.txt) of the meeting.
+
+[Minutes](https://github.com/difx/difx/wiki/media/minutes.txt) of the meeting.
+
 
 ##### Workshop Participants
 
 <img src="GroupPhoto.jpg" width="640" height="480"
 alt="GroupPhoto.jpg" />
+
+[[media/groupphoto.jpg]]
