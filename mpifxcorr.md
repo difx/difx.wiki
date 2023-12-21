@@ -1,13 +1,14 @@
-# Mpifxcorr code layout 
+# Mpifxcorr code layout
 
-There are three basic blocks to mpifxcorr; FxManager, Datastream and Core.  The blocks are connected as shown:
+There are three basic blocks to mpifxcorr; FxManager, Datastream and
+Core. The blocks are connected as shown:
 
-![correlator_architecture](https://github.com/difx/difx/assets/9129511/d9821b86-8fcb-4de7-900d-6da8297a07ab)
+![](correlator_architecture.jpg)
 
 A more detailed description of each of the blocks is given below.
 
-[[difx/mpifxcorr/fxmanager|FxManager]]
+[FxManager](difx/mpifxcorr/fxmanager)
 
-[[difx/mpifxcorr/datastream|Datastream]]
+[Datastream](difx/mpifxcorr/datastream)
 
-[[difx/mpifxcorr/core|Core]]
+[Core](difx/mpifxcorr/core)

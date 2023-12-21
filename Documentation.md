@@ -1,124 +1,145 @@
-#  The DiFX Documentation Pages # 
+# The DiFX Documentation Pages
 
-##  Getting Started with DiFX ## 
+## Getting Started with DiFX
 
-If you have not already, please join the DiFX-Users mailing list - to do this, go to [[https://listmgr.nrao.edu/mailman/listinfo/difx-users|https://listmgr.nrao.edu/mailman/listinfo/difx-users]] and sign up.
+If you have not already, please join the DiFX-Users mailing list - to do
+this, go to <https://listmgr.nrao.edu/mailman/listinfo/difx-users> and
+sign up.
 
-The code itself can be accessed on github: [https://github.com/difx/difx](https://github.com/difx/difx). 
+You might find it enlightening to [browse the SVN source
+tree](https://svn.atnf.csiro.au/difx/).
 
-Read the [Reference Manual](https://www.atnf.csiro.au/vlbi/dokuwiki/lib/exe/fetch.php/difx/difxuserguide.pdf) which has a lot of detail about the NRAO installation of DiFX and a lot of information about the helper programs for configuring the correlator and managing the output.
+Read the ![Reference Manual](DiFXUserGuide.pdf) which has a lot of
+detail about the NRAO installation of DiFX and a lot of information
+about the helper programs for configuring the correlator and managing
+the output.
 
-The (now-defunct) forum on the old DiFX-users Google Groups page ([[https://groups.google.com/forum/#!forum/difx-users|https://groups.google.com/forum/#!forum/difx-users]]) might also have useful information, so feel free to swing past there and search old threads for answers to questions you might have.
+The (now-defunct) forum on the old DiFX-users Google Groups page
+(<https://groups.google.com/forum/#!forum/difx-users>) might also have
+useful information, so feel free to swing past there and search old
+threads for answers to questions you might have.
 
-##  Installing and running DiFX ## 
+## Installing and running DiFX
 
-[[Installation]]
+[Installation](Installation)
 
-[[difx_run|Instructions for running DiFX]]
+[Instructions for running DiFX](difx_run)
 
-[[Troubleshooting]]
+[Troubleshooting](Troubleshooting)
 
-[[Benchmarking]]
+[Benchmarking](Benchmarking)
 
-##  Advanced considerations for running DIFX ## 
+## Advanced considerations for running DIFX
 
-[[mixingarchitectures|How to correlate using different binaries on different cluster members]]
+[How to correlate using different binaries on different cluster
+members](mixingarchitectures)
 
-[[nativemk5|How to correlate directly off a Mark5 unit]]
+[How to correlate directly off a Mark5 unit](nativemk5)
 
-[[highspecres|How to achieve very high spectral resolution]]
+[How to achieve very high spectral resolution](highspecres)
 
-[[spacecraft|How to correlate targets which are near-field objects such as spacecraft]]
+[How to correlate targets which are near-field objects such as
+spacecraft](spacecraft)
 
-[[benchmarking | Description of how to run benchmarking of DiFX ]]
+[Description of how to run benchmarking of DiFX](benchmarking)
 
-[[pulsar | A description of running pulsar observations with DiFX ]]
+[A description of running pulsar observations with DiFX](pulsar)
 
-##  Descriptions of individual packages and libraries ## 
+## Descriptions of individual packages and libraries
 
-[[mpifxcorr]] documentation
+[mpifxcorr](mpifxcorr) documentation
 
-[[vex2difx]] documentation
+[vex2difx](vex2difx) documentation
 
-[[difx2fits]] documentation
+[difx2fits](difx2fits) documentation
 
-[[difx2mark4]] and [[hops]] documentation
+[difx2mark4](difx2mark4) and [hops](hops) documentation
 
-[[difxfilterbank]] documentation
+[difxfilterbank](difxfilterbank) documentation
 
-[[difx_monitor]] documentation
+[difx_monitor](difx_monitor) documentation
 
-[[utils|Utilities]] documentation
+[Utilities](utils) documentation
 
-[[logging|difxmessage]] logging information
+[difxmessage](logging) logging information
 
-[[vdifio]] vdif access libraries
+[vdifio](vdifio) vdif access libraries
 
-[[espresso]] (scripts for managing file based correlation) documentation
+[espresso](espresso) (scripts for managing file based correlation)
+documentation
 
-[[difxdb]] (database extension of difx)
+[difxdb](difxdb) (database extension of difx)
 
-[[startdifx]] documentation
+[startdifx](startdifx) documentation
 
-[[polconvert]] documentation
+[polconvert](polconvert) documentation
 
-[Automatically generated documentation](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
+[Automatically generated
+documentation](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 
-##  Other useful collections of information ## 
+## Other useful collections of information
 
-[[ Subversion ]] tips and tricks
+[Subversion](Subversion) tips and tricks
 
-[[AmplitudeScaling|Description of correlator amplitude scaling]]
+[Description of correlator amplitude scaling](AmplitudeScaling)
 
-[[complexsamplingvex|Complex-sampled signals and vex files]] - an explanation of how to configure DiFX input when using complex-sampled data.
+[Complex-sampled signals and vex files](complexsamplingvex) - an
+explanation of how to configure DiFX input when using complex-sampled
+data.
 
-[[difx2.0doco|DiFX2.0 explained]] - the differences between DiFX1.5 and DiFX2.0
+[DiFX2.0 explained](difx2.0doco) - the differences between DiFX1.5 and
+DiFX2.0
 
-[[files|File Descriptions]]
+[File Descriptions](files)
 
-[[clusterdef|Description of the cluster definition file]]
+[Description of the cluster definition file](clusterdef)
 
-[[channelisation|A description of the way channelisation works for upper and lower sideband data]]
+[A description of the way channelisation works for upper and lower
+sideband data](channelisation)
 
-[[difxmpi|MPI related issues]]
+[MPI related issues](difxmpi)
 
-[[bugs|Known bugs]]
+[Known bugs](bugs)
 
-[[Tip_and_Tricks|Tips and Tricks]]
+[Tips and Tricks](Tip_and_Tricks)
 
-[[Notes on optimizing the machine file]]
+[Notes on optimizing the machine file](Notes on optimizing the machine file)
 
-[[pcal | Phase-cal extraction in DiFX]]
+[Phase-cal extraction in DiFX](pcal)
 
-[[difxdft | Using DiFX with non-power of two FFTs (beta!)]]
+[Using DiFX with non-power of two FFTs (beta!)](difxdft)
 
-[[release | The DiFX release process (how to tag)]]
+[The DiFX release process (how to tag)](release)
 
-[[DIFX call sequence | Chris' summary of routine call sequence ]]
+[Chris' summary of routine call sequence](DIFX call sequence)
 
-[[PLplot | Using plplot and installation instructions ]]
+[Using plplot and installation instructions](PLplot)
 
-[[VDIF | Current status of VDIF support in DiFX]]
+[Current status of VDIF support in DiFX](VDIF)
 
-[[plotpcal | Plot DiFX extracted pulse cal data]]
+[Plot DiFX extracted pulse cal data](plotpcal)
 
-[[ivs2016 | Material for DiFX exercises at the IVS school 2016]]
+[Material for DiFX exercises at the IVS school 2016](ivs2016)
 
-[[vfastr | List of steps to take for VFASTR when a DiFX version is bumped ]]
+[List of steps to take for VFASTR when a DiFX version is bumped](vfastr)
 
-[[diskspace | How much disk space do I need? ]]
-##  Auxilliary documentation  ## 
+[How much disk space do I need?](diskspace)
 
-[[http://www.haystack.mit.edu/tech/vlbi/mark5/vex.html|vex documentation]]
+## Auxilliary documentation
 
-[[http://www.aoc.nrao.edu/~egreisen/|FITS documentation]]
+[vex
+documentation](http://www.haystack.mit.edu/tech/vlbi/mark5/vex.html)
 
-[[http://www.haystack.mit.edu/tech/vlbi/mark5/index.html|Mark5 documentation]]
+[FITS documentation](http://www.aoc.nrao.edu/~egreisen/)
 
-[[fuseMK5|fuseMK5 installation recipe]]
+[Mark5
+documentation](http://www.haystack.mit.edu/tech/vlbi/mark5/index.html)
 
-##  Out of date documentation ## 
+[fuseMK5 installation recipe](fuseMK5)
 
-[[calculator|The DiFX memory size/datarate calculator]] (now available as a C program in the difxio library)
+## Out of date documentation
 
-[[whiteboard|Photos of the DiFX layout, drawn on a whiteboard in Bonn]]
+[The DiFX memory size/datarate calculator](calculator) (now available as
+a C program in the difxio library)
+
+[Photos of the DiFX layout, drawn on a whiteboard in Bonn](whiteboard)
