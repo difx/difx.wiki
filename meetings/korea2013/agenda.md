@@ -24,10 +24,10 @@ users more talks will be added during the workshop.
 
 |             |                |                                                                                                           |
 |-------------|----------------|-----------------------------------------------------------------------------------------------------------|
-| 09:30-10:00 | Adam Deller    | ![Present and planned pulsar tools in DiFX](/difx/meetings/korea2013/difx_workshop7-pulsartools.pdf)      |
+| 09:30-10:00 | Adam Deller    | ![Present and planned pulsar tools in DiFX](https://github.com/difx/difx/wiki/media/meetings/korea2013/difx_workshop7-pulsartools.pdf)      |
 | 10:00-10:30 | Chris Phillips | <embed src="/difx/meetings/korea2013/difx2013-phillips.pdf"                                               
                                 class="align-left" />                                                                                      |
-| 10:30-11:00 | Walter Brisken | ![A fast and more robust VDIF multiplexer for DiFX](/difx/meetings/korea2013/korea_difx_vdif_oct2013.pdf) |
+| 10:30-11:00 | Walter Brisken | ![A fast and more robust VDIF multiplexer for DiFX](https://github.com/difx/difx/wiki/media/meetings/korea2013/korea_difx_vdif_oct2013.pdf) |
 | 11:00-11:30 |                | Coffee                                                                                                    |
 | 11:30-12:00 | Mark Kettenis  | <embed src="/difx/meetings/korea2013/sfxc-kettenis-korea2013.pdf"                                         
                                 class="align-left" />                                                                                      |

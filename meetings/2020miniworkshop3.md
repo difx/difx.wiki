@@ -38,7 +38,7 @@ later over Slack or other
 
 The recording is available
 [here](http://www.franzkirsten.de/DiFX-miniWorkShopNr3-28Jan2021.mp4) as
-well as [here](/difx/meetings/difx-miniworkshopnr3-28jan2021.mp4)
+well as [here](https://github.com/difx/difx/wiki/media/meetings/difx-miniworkshopnr3-28jan2021.mp4)
 
 ### next meeting topics
 

@@ -9,40 +9,35 @@ snacks at the breaks.
 
 - 0900 Welcome, meeting logistics, around-the-room introductions -
   *Roger Cappallo*
-- 0915 ![DiFX overview](/difx/deller_difx_overview.pdf) - *Adam Deller*
+- 0915 [DiFX overview](https://github.com/difx/difx/wiki/media/deller_difx_overview.pdf) - *Adam Deller*
 - 1015 User site reports
-  - ![MPIfR](/difx/haystack2011agenda/rottmann_mpifr_status.pdf) -
+  - [MPIfR](https://github.com/difx/difx/wiki/media/haystack2011agenda/rottmann_mpifr_status.pdf) -
     *Helge Rottmann*
 
 <!-- -->
 
 - 1045 Coffee break
 - 1100 User site reports (continued)
-  - ![LBA](/difx/haystack2011agenda/phillips_lba_status.pdf) - *Chris
+  - [LBA](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_lba_status.pdf) - *Chris
     Phillips*
-  - ![VLBA](/difx/haystack2011agenda/brisken_nrao_status.pdf) - *Walter
+  - [VLBA](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_nrao_status.pdf) - *Walter
     Brisken*
-  - ![US Naval
-    Observatory](/difx/haystack2011agenda/boboltz_usno_status.pdf) -
+  - [US Naval Observatory](https://github.com/difx/difx/wiki/media/haystack2011agenda/boboltz_usno_status.pdf) -
     *Dave Boboltz*
-  - ![Haystack
-    Observatory](/difx/haystack2011agenda/cappallo_haystack_status.pdf) -
+  - [Haystack Observatory](https://github.com/difx/difx/wiki/media/haystack2011agenda/cappallo_haystack_status.pdf) -
     *Roger Cappallo*
 - 1200 Lunch
 - 1300 DiFX-enabled Science
-  - ![mm VLBI, ALMA phasing, and the
-    EHT](/difx/haystack2011agenda/doeleman_eht.pdf) - *Shep Doeleman*
-  - ![Fast transients](/difx/deller_vfastr.pdf) - *Adam Deller*
-- 1430 ![Using DiFX on oversampled ASKAP
-  data](/difx/haystack2011agenda/phillips_askap.pdf) - *Chris Phillips*
+  - [mm VLBI, ALMA phasing, and the EHT](https://github.com/difx/difx/wiki/media/haystack2011agenda/doeleman_eht.pdf) - *Shep Doeleman*
+  - [Fast transients](https://github.com/difx/difx/wiki/media/deller_vfastr.pdf) - *Adam Deller*
+- 1430 [Using DiFX on oversampled ASKAP data](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_askap.pdf) - *Chris Phillips*
 - 1500 Tea
 - 1530 New systems related to difx
-  - ![VLBI2010](/difx/haystack2011agenda/niell_vlbi2010.pdf) - *Arthur
+  - [VLBI2010](https://github.com/difx/difx/wiki/media/haystack2011agenda/niell_vlbi2010.pdf) - *Arthur
     Niell*
-  - ![Mark 6](/difx/haystack2011agenda/whitney_mark6.pdf) - *Alan
+  - [Mark 6](https://github.com/difx/difx/wiki/media/haystack2011agenda/whitney_mark6.pdf) - *Alan
     Whitney*
-- 1630 ![Amplitude calibration based on antenna beam
-  models](/difx/haystack2011agenda/brisken_beams.pdf) - *Walter Brisken*
+- 1630 [Amplitude calibration based on antenna beam models](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_beams.pdf) - *Walter Brisken*
 - 1700 Adjourn
 - 1800 Conference dinner at the [Gibbet Hill
   Grill](http://www.gibbethillgrill.com/) in Groton
@@ -50,38 +45,34 @@ snacks at the breaks.
 **Day 2: (Tuesday - December 6th)**
 
 - 0900 Technical Developments
-  - ![Calibration with pulse cal tones](/difx/haystack1112.pdf) - *John
+  - [Calibration with pulse cal tones](https://github.com/difx/difx/wiki/media/haystack1112.pdf) - *John
     Morgan*
-  - ![Calc](/difx/haystack2011agenda/gordon_calc.pdf) - *David Gordon*
-  - ![Delay models and
-    imaging](/difx/haystack2011agenda/brisken_delay_model.pdf) - *Walter
+  - [Calc](https://github.com/difx/difx/wiki/media/haystack2011agenda/gordon_calc.pdf) - *David Gordon*
+  - [Delay models and imaging](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_delay_model.pdf) - *Walter
     Brisken*
-  - ![Multi-field Correlation](/difx/deller_multifield.pdf) - *Adam
+  - [Multi-field Correlation](https://github.com/difx/difx/wiki/media/deller_multifield.pdf) - *Adam
     Deller*
 - 1030 Coffee break
 - 1100 Technical developments (continued)
-  - ![difxdb: difx database
-    infrastructure](/difx/haystack2011agenda/rottmann_difxdb.pdf) -
+  - [difxdb: difx database infrastructure](https://github.com/difx/difx/wiki/media/haystack2011agenda/rottmann_difxdb.pdf) -
     *Helge Rottmann*
-  - ![Wideband VLBI](/difx/haystack2011agenda/crew_wideband.pdf) -
+  - [Wideband VLBI](https://github.com/difx/difx/wiki/media/haystack2011agenda/crew_wideband.pdf) -
     *Geoff Crew*
-  - ![DiFX GUI development at
-    USNO](/difx/haystack2011agenda/spitzak_gui.pdf) - *John Spitzak*
+  - [DiFX GUI development at USNO](https://github.com/difx/difx/wiki/media/haystack2011agenda/spitzak_gui.pdf) - *John Spitzak*
 
 <!-- -->
 
 - 1200 Lunch
 - 1300 Data format discussions
-  - ![VDIF support](/difx/deller_vdif_support.pdf) - *Adam Deller*
-  - ![Multibit data](/difx/haystack2011agenda/phillips_multibit.pdf) -
+  - [VDIF support](https://github.com/difx/difx/wiki/media/deller_vdif_support.pdf) - *Adam Deller*
+  - [Multibit data](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_multibit.pdf) -
     *Chris Phillips*
 - 1400 Fabric discussions
   - Infiniband - *Kevin Dudevoir*
   - 10 gigabit Ethernet
 - 1500 Tea
 - 1530 Cluster performance & fine tuning - *open discussion*
-- 1545 ![HOPS
-  developments](/difx/haystack2011agenda/cappallo_hops.pdf) - *Roger
+- 1545 [HOPS developments](https://github.com/difx/difx/wiki/media/haystack2011agenda/cappallo_hops.pdf) - *Roger
   Cappallo*
 - 1615 Trac bug tracking system; review of existing bugs
 - 1630 Review and revision of last year's todo list
@@ -94,15 +85,13 @@ snacks at the breaks.
 **Day 3: (Wednesday - December 7th)**
 
 - 0900 DiFX 2.0.2 release; version numbering - *Walter Brisken*
-- 0920 ![Demonstration of Martin Ettl's automatic code check
-  service](/difx/haystack2011agenda/brisken_ettl_eservice.pdf) - *Walter
+- 0920 [Demonstration of Martin Ettl's automatic code check service](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_ettl_eservice.pdf) - *Walter
   Brisken*
 - 0945 Hack-a-thon
 - 1030 Coffee break
 - 1100 Hack-a-thon continues
 - 1200 Lunch
-- 1300 ![RFI mitigation for VLBI, phased and focal plane
-  arrays](/difx/haystack2011agenda/wagner_rfi.pdf) - *Jan Wagner*
+- 1300 [RFI mitigation for VLBI, phased and focal plane arrays](https://github.com/difx/difx/wiki/media/haystack2011agenda/wagner_rfi.pdf) - *Jan Wagner*
 - 1330 Hack-a-thon continues
 - 1500 Tea
 - 1530 Hack-a-thon continues

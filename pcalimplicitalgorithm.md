@@ -2,8 +2,8 @@ Walter's original email about the pcal extraction algorithm is copied in
 below.
 
 There are also a couple of old documents from Sergei Pogrebenko which
-detail it ![EVN Doc 2](/difx/evn_doc_2.pdf) ![EVN Doc
-8](/difx/evn_doc_8.pdf)
+detail it [EVN Doc 2](https://github.com/difx/difx/wiki/media/evn_doc_2.pdf) [EVN Doc
+8](https://github.com/difx/difx/wiki/media/evn_doc_8.pdf)
 
 A key parameter is the greatest common factor of the sample frequency
 and the frequency offset. Ths number leads to a number I will call N
