@@ -63,4 +63,4 @@ to allow it to process the output of the difx correlator. The diagram
 below shows how the new difx dataflow compares to the old dataflow
 through the Mk4 correlator.
 
-![](difx_mk4_dataflow.png)
+[here](https://github.com/difx/difx/wiki/media/difx_mk4_dataflow.png)

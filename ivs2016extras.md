@@ -8,7 +8,7 @@ the tools available to inspect data independent of the correlator.
 
 The utility m5spec can read baseband data and generate spectra. The
 program and output text file containing the spectrum is documented in
-![Reference Manual](DiFXUserGuide.pdf) sections 5.50. This program works
+[Reference Manual](https://github.com/difx/difx/wiki/media/difxuserguide.pdf) sections 5.50. This program works
 on many varieties of VLBA baseband data (including the Mark5B data in
 the first dataset), but does not work on VDIF data with multiple threads
 (e.g., from the second dataset). The dataformat parameter appropriate

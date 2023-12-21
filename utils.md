@@ -3,7 +3,7 @@
 This page briefly explains the purpose of the myriad utilities that have
 been developed in aid of debugging and operations support. These are
 organized by topic. For an alphabetical list of these with considerable
-more detail, visit the ![Reference Manual](DiFXUserGuide.pdf).
+more detail, visit the [Reference Manual](https://github.com/difx/difx/wiki/media/difxuserguide.pdf) .
 
 Note: not all of the tools listed below are getting installed
 automatically by the install_difx script. Typically configure/make tools

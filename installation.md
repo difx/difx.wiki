@@ -176,7 +176,7 @@ the NRAO wiki there is in-line help which is accessible by running:
 
 ## Dependencies
 
-![](/difx/difxdependency.png)
+[here](https://github.com/difx/difx/wiki/media/difxdependency.png)
 
 Notes:
 

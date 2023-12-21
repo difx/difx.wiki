@@ -28,7 +28,4 @@ RadioAstronomy](https://github.com/difx/difx/wiki/media/JohnHandout.pdf)
 
 ##### Workshop Participants
 
-<img src="GroupPhoto.jpg" width="640" height="480"
-alt="GroupPhoto.jpg" />
-
 [[media/groupphoto.jpg]]

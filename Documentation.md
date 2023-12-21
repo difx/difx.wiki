@@ -9,7 +9,7 @@ sign up.
 You might find it enlightening to [browse the SVN source
 tree](https://svn.atnf.csiro.au/difx/).
 
-Read the ![Reference Manual](DiFXUserGuide.pdf) which has a lot of
+Read the [Reference Manual](https://github.com/difx/difx/wiki/media/difxuserguide.pdf) which has a lot of
 detail about the NRAO installation of DiFX and a lot of information
 about the helper programs for configuring the correlator and managing
 the output.

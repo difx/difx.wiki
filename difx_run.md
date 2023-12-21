@@ -99,4 +99,4 @@ well-documented [here](difx2mark4).
 ### Reference Guide
 
 A document containing information about mpifxcorr and much of its
-support software is available [here](https://github.com/difx/difx/wiki/media//difxuserguide.pdf).
+support software is available [here](https://github.com/difx/difx/wiki/media/difxuserguide.pdf).
