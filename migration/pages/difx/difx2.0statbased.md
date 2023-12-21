@@ -9,8 +9,7 @@ using complexval = cos + i sin. All pretty straightforward.
 In DiFX1.5, anywhere such a phase rotation was needed, the sin/cos was
 taken for every point of the data, as shown in the diagram below.
 
-<img src="stationbased_before.png" width="800"
-alt="stationbased_before.png" />
+[[/migration/media/difx/stationbased_before.png]]
 
 However, in most situations, the phase increment from one sample (or one
 channel) to the next is a constant amount. (The exception to this,
@@ -23,8 +22,7 @@ samples/channels, then do every Mth sample/channel after that, and fill
 in the gaps by complex multiplying the first M channels with every Mth
 channel as shown below:
 
-<img src="stationbased_after.png" width="800"
-alt="stationbased_after.png" />
+[[/migration/media/difx/stationbased_after.png]]
 
 This slashes the number of sin/cos operations needed, which is a big
 saving because they are actually rather expensive. Rather than doing N

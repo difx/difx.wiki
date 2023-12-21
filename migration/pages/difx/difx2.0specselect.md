@@ -15,7 +15,7 @@ somewhere within a recorded band - allowing a subset of the spectral
 points to be correlated, and the rest thrown away. The following image
 illustrates the idea:
 
-<img src="spectral_select.png" width="800" alt="spectral_select.png" />
+[[/migration/media/difx/spectral_select.png]]
 
 This is obviously useful if the recorded band is much wider than a
 spectral window of interest - something that frequently comes up for
@@ -47,5 +47,4 @@ centre](difx2.0multipc) documentation, this feature is crucial for the
 efficient implementation of multiple phase centres. An image below
 illustrates how it works.
 
-<img src="spectral_averaging.png" width="800"
-alt="spectral_averaging.png" />
+[[/migration/media/difx/spectral_averaging.png]]

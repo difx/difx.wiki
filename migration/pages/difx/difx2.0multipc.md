@@ -20,8 +20,7 @@ matched in size to the objects typically studied). A single correlator
 field of view (a "pencil beam") is represented on the image (not to
 scale) as a green circle.
 
-<img src="primarybeam_pencilbeam.png" width="250"
-alt="primarybeam_pencilbeam.png" />
+[[/migration/media/difx/primarybeam_pencilbeam.png]]
 
 Now, there are a few ways to get dozens of these pencil beams. In any
 old correlator, including any version of DiFX, you could run dozens of
@@ -47,7 +46,7 @@ model for the pointing centre and applies a uvshift. After uvshifting,
 the need for high spectral resolution goes away, and the data can be
 heavily averaged in frequency. This is illustrated in the image below.
 
-<img src="uvshift.png" width="800" alt="uvshift.png" />
+[[/migration/media/difx/uvshift.png]]
 
 By default, this differencing, phase rotation and averaging will be
 carried out once per subintegration. Since subintegrations are typically
