@@ -27,10 +27,10 @@ DiFX 2.5 release
 
 - drive correlation based on module name(s) rather than scan file names
 
-\<del\> \* some sort of auto-mounting mark6 daemon\</del\>
+~~some sort of auto-mounting mark6 daemon~~
 
 - gui code, where applicable, needs to break assumptions of nAntenna =
   nBaseline
 
-\<del\> \* mk5daemon / difxmessage support for Mark6 status monitoring
-(HR work in progress)\</del\>
+~~mk5daemon / difxmessage support for Mark6 status monitoring
+(HR work in progress)~~
