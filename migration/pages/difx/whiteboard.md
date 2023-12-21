@@ -2,6 +2,8 @@
 
 ![](/migration/media/difx/Layout_1.jpg)
 
+[[/migration/media/difx/Layout_1.jpg]]
+
 ![](Layout_2.jpg)
 
 ![](Layout_3.jpg)
