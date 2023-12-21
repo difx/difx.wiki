@@ -1,8 +1,8 @@
 ## Some snapshots of the DiFX layout
 
-![](/migration/media/difx/Layout_1.jpg)
+![](/migration/media/difx/layout_1.jpg)
 
-[[/migration/media/difx/Layout_1.jpg|Layout]]
+[[/migration/media/difx/layout_1.jpg|Layout]]
 
 ![](Layout_2.jpg)
 
