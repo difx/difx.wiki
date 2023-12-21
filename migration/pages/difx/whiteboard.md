@@ -1,0 +1,11 @@
+## Some snapshots of the DiFX layout
+
+![](Layout_1.jpg)
+
+![](Layout_2.jpg)
+
+![](Layout_3.jpg)
+
+![](Layout_4.jpg)
+
+![](Layout_5.jpg)
