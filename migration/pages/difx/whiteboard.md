@@ -1,6 +1,6 @@
 ## Some snapshots of the DiFX layout
 
-![](Layout_1.jpg)
+![](/migration/media/difx/Layout_1.jpg)
 
 ![](Layout_2.jpg)
 
