@@ -5,7 +5,7 @@ the aliasing inherent to a discrete Fourier transform. Each of the edge
 channels is actually centred on the very edge of the band, and includes
 half a channel's worth of aliased power.
 
-![](bandwidth.png)
+![Channelisation](media/bandwidth.png)
 
 For the DC channel (the one centred on the LO frequency, so the lowest
 channel for upper sideband data and the highest channel for lower
