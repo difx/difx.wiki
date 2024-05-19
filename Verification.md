@@ -1,6 +1,6 @@
 ## Correlator comparisons
 
-[difxvssfxc](DiFX-SFXC Comparison)
+[DiFX-SFXC Comparison](difxvssfxc)
 
 ## Release verification tests
 
