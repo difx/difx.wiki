@@ -30,8 +30,8 @@
 | Mark5B data                         |         |          |
 | Single channel VDIF data            |         |          |
 | Multi-channel VDIF data             |         |          |
-| VLBA-format data                    |         |          |
-| Mark4 format data                   |         |          |
+| VLBA-format data                    |RDV70    |          |
+| Mark4 format data                   |RDV70    |          |
 | Mark5B data                         |         |          |
 | CODIF data                          |FRB210912| fcal1    |
 | Playback from module vs module      |         |          |
@@ -42,6 +42,7 @@
 | 1 Gbps data rate                    |         |          |
 | Narrow band (max 1 MHz)             |         |          |
 | Radioastron data                    |         |          |
+| 1 bit data.                         |RDV70    | example  |
 
 All of these to be tested by comparing with diffDiFX.py.
 
