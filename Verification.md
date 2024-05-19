@@ -4,7 +4,7 @@
 
 ## Release verification tests
 
-DiFX-2.4 to go here....
+[DiFX-2.8.2 Verification Page](difx2.8.2verification)
 
 ## List of verification attributes
 
@@ -13,6 +13,8 @@ DiFX-2.4 to go here....
 | USBxUSB                             |         |          |
 | LSBxLSB                             |         |          |
 | LSBxUSB                             |         |          |
+| Complex upper double sideband       |FRB221106| fcal1    |
+| Complex lower double sideband       |FRB210912| fcal1    |
 | Zoom band inside USBxUSB            |         |          |
 | Zoom band inside LSBxLSB            |         |          |
 | Zoom band inside USBxLSB            |         |          |
@@ -31,6 +33,7 @@ DiFX-2.4 to go here....
 | VLBA-format data                    |         |          |
 | Mark4 format data                   |         |          |
 | Mark5B data                         |         |          |
+| CODIF data                          |FRB210912| fcal1    |
 | Playback from module vs module      |         |          |
 | Playback from module vs file        |         |          |
 | Playback from file vs file          |         |          |
@@ -54,7 +57,7 @@ List of proposed observations:
       at L band 2 Gbps (PFB mode)
 2.  Bonn: band matching at 3mm
 3.  INAF: Observation with a real LO offset
-4.  USNO Geodetic observation (1 scan)
+4.  USNO: Geodetic observation (1 scan)
 5.  ATNF: Complex sampled data
 
 Plus use existing datasets:
