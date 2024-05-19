@@ -1,0 +1,1 @@
+Here, if we ever get around to actually testing carefully, should go the results of a DiFX vs SFXC comparison.
