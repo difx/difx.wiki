@@ -214,8 +214,10 @@ An example .im file follows (same rule for "..."):
     ...
 
 Note that "SRC 0" is always the pointing centre source, and SRC 1
-through to SRC N are the N phase centres. The rows contain the
-polynomial coeffients, running left to right as you'd expect.
+through to SRC N are the N phase centres. 
+
+The rows contain the polynomial coefficients, running left to right as you'd expect (A + Bt + Ct<sup>2</sup> + ...). Delay coefficients are in units of usec and UVW in metres. The coefficient time 0 is at the start of the period the polynomial is valid (often 120 sec) and uses a timescale of seconds.
+
 
 ## The correlator input file
 
@@ -228,8 +230,8 @@ and lines beginning with @ are comments which are ignored.
 
 ### The common settings table
 
-This contains general information such as time range, and the paths to
-the other ascii files described above. The necessary keywords are shown
+This contains general information such as time range and the paths to
+the other ASCII files described above. The necessary keywords are shown
 below, with notes if the meaning is not obvious:
 
     CALC FILENAME:      /users/adeller/testing/2.0/noshift/lba_20.calc    {The path to the calc file}
@@ -247,8 +249,7 @@ below, with notes if the meaning is not obvious:
 
 This contains info on correlator setup - integration times, message
 sizes etc. This is placed in a separate table to the common settings so
-that you can have different setups for different sources - ie high
-frequency resolution for a target maser and low frequency resolution for
+that you can have different setups for different sources - ie high-frequency resolution for a target maser and low-frequency resolution for
 your continuum phase reference source. It also allows you to turn pulsar
 binning on for specific sources. The first line just informs us how many
 configs will follow:  
