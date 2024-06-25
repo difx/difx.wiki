@@ -892,7 +892,18 @@ or
 must be present in each appropriate ANTENNA section of the .v2d file. As
 a concrete example, a complete \$TRACKS section may resemble:
 
-    TOBEADDED
+    def VDIF.4Ch2bit;
+      track_frame_format = VDIF/8032/2;
+      fanout_def = A : &CH01 : sign : 1 : 00;
+      fanout_def = A : &CH01 : mag  : 1 : 01;
+      fanout_def = A : &CH02 : sign : 1 : 02;
+      fanout_def = A : &CH02 : mag  : 1 : 03;
+      fanout_def = A : &CH03 : sign : 1 : 04;
+      fanout_def = A : &CH03 : mag  : 1 : 05;
+      fanout_def = A : &CH04 : sign : 1 : 06;
+      fanout_def = A : &CH04 : mag  : 1 : 07;
+    enddef;
+
 
 ## About the source code
 
