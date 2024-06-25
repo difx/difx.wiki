@@ -2,7 +2,7 @@ Welcome to the DiFX wiki!
 
 # DiFX Developer Pages
 
-These pages are for developers and users of the DiFX Correlator. Write access is reserved for members of the difx wiki group. If you need write access, email 📧 Chris.Phillips@csiro.au to request it.
+These pages are for developers and users of the DiFX Correlator. 
 
 [[News]]: The latest releases of DiFX and more
 
