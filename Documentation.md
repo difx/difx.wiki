@@ -74,6 +74,8 @@ documentation
 
 [polconvert](polconvert) documentation
 
+[Difxtest.py](Difxtest.py) documentation
+
 [Automatically generated
 documentation](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 
