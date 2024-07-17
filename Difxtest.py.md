@@ -28,27 +28,12 @@ Simply running:
 
 DiFXtest_vdifsim.py 
 
-Will download all the necessary setup files and run vdifsim, vex2difx, difxcalc, mpifxcorr and difx2fits in sequence and then give the user a summary of the results, the full option list is below:
-  
-usage: DiFXtest.py [-h] [-g GENERATEVDIF] [-u UPDATETEST] [-a ABSTOL] [-r RELTOL] [-d DOWNLOAD] [-t TESTGPU] [-i USEBENCHMARKIMFILE] [-c CORES]
+Will download all the necessary setup files and run vdifsim, vex2difx, difxcalc, mpifxcorr and difx2fits in sequence and then give the user a summary of the results, the full option list is below which can be viewed at any time using the -h option:
+ 
+ 
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -g GENERATEVDIF, --generateVDIF GENERATEVDIF
-                        Generate VDIF data? (yes/[no])
-  -u UPDATETEST, --updatetest UPDATETEST
-                        Update the default test results (yes/[no])
-  -a ABSTOL, --abstol ABSTOL
-                        Absolute tolerance for FITS file comparison (default = 1e-6)
-  -r RELTOL, --reltol RELTOL
-                        Relative tolerance for FITS file comparison (default = 0.0)
-  -t TESTGPU, --testgpu TESTGPU
-                        run difx in gpu mode and compare results with benchmark (yes/[no])
-  -i USEBENCHMARKIMFILE, --usebenchmarkimfile USEBENCHMARKIMFILE
-                        Use the benchmark .im file from a previous run rather than running difxcalc (yes/[no])
-  -c CORES, --cores CORES
-                        Comma delimited list of the processing cores used for data simulation and correlation (default =
-                        localhost,localhost,localhost,localhost,localhost,localhost,localhost,localhost,localhost,localhost)
+![Untitled 2](https://github.com/user-attachments/assets/8aacd8ac-d34a-4e1e-8741-c4103e2959c8)
+
 
 GENERATEVDIF- will force DiFXtest_vdifsim to regenerate the simulated data, ordinarily the test data is generated when DiFXtest_vdifsim is first run and DiFXtest_vdifsim uses the same data for subsequent runs.
 
