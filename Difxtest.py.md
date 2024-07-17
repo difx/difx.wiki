@@ -4,7 +4,7 @@ DiFXtest is an automated testing framework written in python for end to end test
 
 DiFXtest will download benchmark and setup files from the DiFX GitHub repository and then generate data using vdifsim, which will simulate the response of a telescope to a point source and output vdif format data.  It’s important to note the first run of a test may fail initially because the benchmark results were generated on data using a different run of vdifsim, the same seed is used every time but running vdifsim on different computing systems may generate non-identical data.   
 
-Currently there are 3 tests, a two station test, a 2 station test with multiple observing bands and a 10 station test.
+Currently there are 3 tests, a two station test, a 2 station test with multiple observing bands and a 10 station test.  DiFXtest_vdifsim.py is located in the dev branch on the DiFX github repo under /tests/DiFXtest_vdifsim
 
 # Dependencies:
 
