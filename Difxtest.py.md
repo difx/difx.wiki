@@ -23,8 +23,6 @@ Example output:
 
 
 
-For more information please inspect the full log files located within each test directory *testname*/binary_diff.log  *testname*/fits_diff.log
-
 # Usage:
 Simply running: 
 
