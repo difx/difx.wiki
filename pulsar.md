@@ -39,7 +39,7 @@ points of wisdom here:
   polyco) often have 'coe' instead of the required '0' for the
   observatory number and this causes older DiFX versions to fail. The
   polyco file must be edited e.g. with
-  `sed -i "s/coe/ 0 /g" polyco.dat`.~~
+  `sed -i "s/coe/ 0 /g" polyco.dat`.~~ (no longer required in DiFX-2.6)
 - Know which type of ephemeris file you have. Certain catalogs like
   PSRCAT provide either tempo2 or tempo ephemerides, depending on the
   pulsar. Tempo2 ephemeris files usually have prefix .eph and have TCB
