@@ -35,11 +35,11 @@ points of wisdom here:
   all possible. Note, however, that you can't just take a tempo2 eph
   file and use it with tempo! Ask for some help from a local pulsar
   expert.
-- Polyco files produced using tempo2 (to generate a tempo(1) format
+- ~~Polyco files produced using tempo2 (to generate a tempo(1) format
   polyco) often have 'coe' instead of the required '0' for the
   observatory number and this causes older DiFX versions to fail. The
   polyco file must be edited e.g. with
-  `sed -i "s/coe/ 0 /g" polyco.dat`.
+  `sed -i "s/coe/ 0 /g" polyco.dat`.~~
 - Know which type of ephemeris file you have. Certain catalogs like
   PSRCAT provide either tempo2 or tempo ephemerides, depending on the
   pulsar. Tempo2 ephemeris files usually have prefix .eph and have TCB
