@@ -4,7 +4,7 @@
 
     apt-get install pkg-config g++ gfortran bison flex libexpat1-dev fftw3-dev autoconf automake libtool build-essential pgplot5 subversion libgsl-dev
 
-// Note pgplot5 comes from the `non-free` repository//
+_Note pgplot5 comes from the `non-free` repository_
 
 ### Etch
 
