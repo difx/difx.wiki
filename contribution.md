@@ -7,7 +7,7 @@ In the git flow workflow, there are five different branch types:
 1. main : contain production-ready code, can be tagged at various commits in order to signify different versions or releases of the code, and other branches will be merged into the main branch after they have been sufficiently vetted and tested
 2. dev : contain pre-production code with newly developed features which are in process of being tested
 3. feature : most command type, we should start a feature branch off the **dev** branch, and then merge changes back into dev branch when the features is completed and properly reviewed
-4. release : pareparing new production releases. Typically, the work being performed on release branches concerns finishing touches and minor bugs specific to releasing new code, with code that should be addressed separately from the main develop branch. And remember large new features is strictly prohibited.
+4. release : preparing new production releases. Typically, the work being performed on release branches concerns finishing touches and minor bugs specific to releasing new code, with code that should be addressed separately from the main develop branch. And remember large new features is strictly prohibited.
 5. hotfix : used to quickly address necessary changes in your **main** branch. The base of the hotfix branch should be your main branch and should be merged back into both the **main** and **dev** branches. Merging the changes from your hotfix branch back into the develop branch is critical to ensure the fix persists the next time the main branch is released.
 
 
