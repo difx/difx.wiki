@@ -2,7 +2,9 @@
 
 # Plans for the next release
 
-### The next new-feature version of DiFX will be 2.9 or 3.0
+### The next new-feature version of DiFX will be 2.9 or 3.0 [Vote for Next release name](https://github.com/difx/difx/discussions/46)
+
+[Next Release of DiFX](https://github.com/difx/difx/discussions/45)
 
 **New Features**
 
