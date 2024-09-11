@@ -14,7 +14,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |---|---|---|---|---|---|---|---|
 |TBA ||||||||
 |Sept 09|Mon|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV A802|Remote|
-|Sept 09|Mon|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV A802|In-person|
+|Sept 09|Mon|Welcome and Introductions|1000-1015|[DiFX at NRAO](https://github.com/user-attachments/files/16961752/20240909_DiFX_NRAO.pdf)|Brisken|BEV A802|In-person|
 |Sept 09|Mon|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV A802|In-person|
 |Sept 09|Mon|Site activities|1100-1115|[MPIfR correlator status report](https://github.com/user-attachments/files/16960079/MPIfR-correlator-status-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
 |Sept 09|Mon|Site activities|1115-1130|Current Status of SHAO-DiFX correlator|Jiang|BEV A802|In-person|
@@ -52,6 +52,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 * Automated running of DiFX for testing new version (Dutka)
 * Discuss list of features to possibly remove from default DiFX install (e.g. calcserver) (Brisken)
 * Make sure all scripts are in python3 (All)
+
 
 
 
