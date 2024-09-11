@@ -8,8 +8,11 @@
 
 **To Do Before Branching**
 
-- Test amplitude when correlating real vs. complex data
+- Test amplitude when correlating real vs. complex data (Mike, ...)
 - New module: mk6daemon (Helge)
+- Update wiki / documentation, can continue after branching as well (all)
+- Update Changelogs (all developers)
+- Document release process
 
 **New Features**
 
