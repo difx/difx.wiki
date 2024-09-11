@@ -15,6 +15,15 @@
 - Update Changelogs (all developers)
 - Document release process
 
+** Process
+1. Merge remaining changes into dev
+2. Fork dev to create release branch
+3. Perform testing and bug fixing on release branch
+4. Merge release branch changes to dev
+5. Merge release branch changes to main
+6. Tag main (which should equal dev) as the release
+7. Delete the release branch
+
 **New Features**
 
 **Timeline**
