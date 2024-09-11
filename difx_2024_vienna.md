@@ -13,13 +13,18 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 | Date | Day | Session | Time | Title | Author | Location | Type  |
 |---|---|---|---|---|---|---|---|
 |TBA ||||||||
-|September 10|Tuesday|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV, Room : A 802| In-person|
-|September 09|Monday|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV, Room : A 802|Remote|
-|September 09|Monday|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV, Room : A 802|In-person|
-|September 09|Monday|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV, Room : A 802|In-person|
-|September 09|Monday|Site activities|1100-1115|MPIfR correlator status report|Wagner|BEV, Room : A 802|In-person|
-|September 09|Monday|Site activities|1115-1130|Current Status of SHAO-DiFX correlator|Jiang|BEV, Room : A 802|In-person|
-|September 09|Monday|Site activities|1130-1145|45 Chinese VLBI Network Status|Chen|BEV, Room : A 802|In-person|
+|Sept 10|Tue|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV, Room : A 802| In-person|
+|Sept 09|Mon|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV, Room A 802|Remote|
+|Sept 09|Mon|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV, Room A 802|In-person|
+|Sept 09|Mon|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV, Room A 802|In-person|
+|Sept 09|Mon|Site activities|1100-1115|MPIfR correlator status report|Wagner|BEV, Room A 802|In-person|
+|Sept 09|Mon|Site activities|1115-1130|Current Status of SHAO-DiFX correlator|Jiang|BEV, Room A 802|In-person|
+|Sept 09|Mon|Site activities|1130-1145|45 Chinese VLBI Network Status|Chen|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1330-1345|Development of a source-structure correction tool for DiFX visibility data|Jaron|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1345-1400|DiFX Activities at the Vienna Correlator|Gruber|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1400-1415|Nearfield VLBI to ESA Satellite Genesis - A new task for DiFX|Nothnagel|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1430-1445|Test correlations using DiFX-2.8.1|Bernhart|BEV, Room A 802|In-person|
 |TBA ||||||||
 
 ## Items for Developer's Meeting
