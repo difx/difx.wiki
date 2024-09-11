@@ -14,6 +14,7 @@
 - Update wiki / documentation, can continue after branching as well (all)
 - Update Changelogs (all developers)
 - Document release process
+- Re-release a couple of real data test sets with updated reference results and descriptions of how to correlate
 
 **Release Process**
 1. Email difx-developers to note pending release with proposed timescale
