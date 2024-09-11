@@ -5,6 +5,10 @@
 The 2023 meeting is planned for September in Socorro, NM, USA. See the
 [nextmeeting](nextmeeting) page for details.
 
+## Current Meeting
+
+[DiFX 2024 in Vienna](difx_2019_swinburne)
+
 ## Previous Meetings
 
 The COVID-19 pandemic caused the cancellation of in-person DiFX
