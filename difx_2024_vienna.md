@@ -28,6 +28,14 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 09|Mon|Geodesy|1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV, Room A 802|In-person|
 |Sept 09|Mon|Geodesy|1515-1530|HOPS4 - alpha release|Barrett|BEV, Room A 802|In-person|
 |Sept 09|Mon|Geodesy|1530-1600|Discussion on DiFX needs for geodesy|all|BEV, Room A 802|In-person|
+|Sept 10|Tue|DiFX upgrades|0900-0915|Current status and future release plan of DiFX repo|Guo|BEV, Room A 802|Remote|
+|Sept 10|Tue|DiFX upgrades|0915-0930|Is half-precision floating-point good enough for VLBI correlation?|Kettenis|BEV, Room A 802|In-person|
+|Sept 10|Tue|DiFX upgrades|0930-0945|Automated testing and floating point precision issues with DiFX|Dutka|BEV, Room A 802|In-person|
+|Sept 10|Tue|DiFX upgrades|0945-1000|RADIOBLOCKS project|Kettenis|BEV, Room A 802|In-person|
+|Sept 10|Tue|GPU|1030-1045|GPU-DiFX|Deller|BEV, Room A 802|In-person|
+|Sept 10|Tue|GPU|1045-1100|GPU Tensor Core Accelerated DiFX|Yu|BEV, Room A 802|In-person|
+|Sept 10|Tue|GPU|1100-1115|GPU correlator implementation for the ATCA|Phillips|BEV, Room A 802|In-person|
+|Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV, Room A 802|In-person|
 |TBA ||||||||
 
 ## Items for Developer's Meeting
