@@ -17,6 +17,9 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |September 09|Monday|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV, Room : A 802|Remote|
 |September 09|Monday|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV, Room : A 802|In-person|
 |September 09|Monday|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV, Room : A 802|In-person|
+|September 09|Monday|Site activities|1100-1115|MPIfR correlator status report|Wagner|BEV, Room : A 802|In-person|
+|September 09|Monday|Site activities|1115-1130|Current Status of SHAO-DiFX correlator|Jiang|BEV, Room : A 802|In-person|
+|September 09|Monday|Site activities|1130-1145|45 Chinese VLBI Network Status|Chen|BEV, Room : A 802|In-person|
 |TBA ||||||||
 
 ## Items for Developer's Meeting
