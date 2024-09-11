@@ -36,6 +36,10 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 10|Tue|GPU|1045-1100|GPU Tensor Core Accelerated DiFX|Yu|BEV, Room A 802|In-person|
 |Sept 10|Tue|GPU|1100-1115|GPU correlator implementation for the ATCA|Phillips|BEV, Room A 802|In-person|
 |Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV, Room A 802|In-person|
+|Sept 10|Tue|Demos etc|1300-1400|Installation of DiFX|Deller|BEV, Room A 802|Remote|
+|Sept 10|Tue|Demos etc|1400-1430|Mixing complex and real|Phillips|BEV, Room A 802|In-person|
+|Sept 10|Tue|Demos etc|1430-1500|Demo on outputbands|Wagner|BEV, Room A 802|In-person|
+|Sept 10|Tue|Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV, Room A 802|na|
 |TBA ||||||||
 
 ## Items for Developer's Meeting
