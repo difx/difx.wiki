@@ -19,16 +19,15 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 ## Items for Developer's Meeting
 * Adding near field objects to DiFX. Add a CALC model. (Nothnagel)
 * Get geodetic fixes into 2.8.2 so that old DiFX can be discontinued. (Rottmann)
-* Tag old git versions.
 * Plan the roll-out of 2.8.2 release. What fixes are required? (All)
 * Update the testing data sets and the reference output data. (Deller/Dutka?)
 * GPU DiFX into the git repo. (Deller)
 * Old tagged SVN versions to migrate to Github. (Phillips)
-* Ingest the atnf wiki history to the github (CR)
+* Ingest the atnf wiki history to the github (Reynolds)
 * Get Dockerfiles and documentation into github  (Reynolds, Dutka, Guo)
 * Automated running of DiFX for testing new version (Dutka)
 * Discuss list of features to possibly remove from default DiFX install (e.g. calcserver) (Brisken)
-* Make sure all scripts are in python3 (Brisken)
+* Make sure all scripts are in python3 (All)
 
 
 
