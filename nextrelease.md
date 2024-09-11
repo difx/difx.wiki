@@ -8,6 +8,7 @@
 
 **To Do Before Branching**
 
+- Geodetic fixes: difx2mark4 (Jan, John, ...)
 - Test amplitude when correlating real vs. complex data (Mike, ...)
 - New module: mk6daemon (Helge)
 - Update wiki / documentation, can continue after branching as well (all)
