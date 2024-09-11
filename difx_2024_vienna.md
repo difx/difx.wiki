@@ -25,6 +25,9 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 09|Mon|Geodesy|1400-1415|Nearfield VLBI to ESA Satellite Genesis - A new task for DiFX|Nothnagel|BEV, Room A 802|In-person|
 |Sept 09|Mon|Geodesy|1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV, Room A 802|In-person|
 |Sept 09|Mon|Geodesy|1430-1445|Test correlations using DiFX-2.8.1|Bernhart|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1515-1530|HOPS4 - alpha release|Barrett|BEV, Room A 802|In-person|
+|Sept 09|Mon|Geodesy|1530-1600|Discussion on DiFX needs for geodesy|all|BEV, Room A 802|In-person|
 |TBA ||||||||
 
 ## Items for Developer's Meeting
