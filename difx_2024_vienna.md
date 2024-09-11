@@ -13,7 +13,6 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 | Date | Day | Session | Time | Title | Author | Location | Type  |
 |---|---|---|---|---|---|---|---|
 |TBA ||||||||
-|Sept 10|Tue|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV A802| In-person|
 |Sept 09|Mon|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV A802|Remote|
 |Sept 09|Mon|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV A802|In-person|
 |Sept 09|Mon|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV A802|In-person|
@@ -28,7 +27,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 09|Mon|Geodesy|1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV A802|In-person|
 |Sept 09|Mon|Geodesy|1515-1530|HOPS4 - alpha release|Barrett|BEV A802|In-person|
 |Sept 09|Mon|Geodesy|1530-1600|Discussion on DiFX needs for geodesy|all|BEV A802|In-person|
-|Sept 10|Tue|DiFX upgrades|0900-0915|Current status and future release plan of DiFX repo|Guo|BEV A802|Remote|
+|Sept 10|Tue|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0915-0930|Is half-precision floating-point good enough for VLBI correlation?|Kettenis|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0930-0945|Automated testing and floating point precision issues with DiFX|Dutka|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0945-1000|RADIOBLOCKS project|Kettenis|BEV A802|In-person|
@@ -40,7 +39,6 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 10|Tue|Demos etc|1400-1430|Mixing complex and real|Phillips|BEV A802|In-person|
 |Sept 10|Tue|Demos etc|1430-1500|Demo on outputbands|Wagner|BEV A802|In-person|
 |Sept 10|Tue|Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV A802|na|
-|TBA ||||||||
 
 ## Items for Developer's Meeting
 * Adding near field objects to DiFX. Add a CALC model. (Nothnagel)
