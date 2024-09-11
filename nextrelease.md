@@ -6,6 +6,11 @@
 
 [Next Release of DiFX](https://github.com/difx/difx/discussions/45)
 
+**To Do Before Branching**
+
+- Test amplitude when correlating real vs. complex data
+- New module: mk6daemon (Helge)
+
 **New Features**
 
 **Timeline**
