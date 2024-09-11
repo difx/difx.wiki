@@ -16,7 +16,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 09|Mon|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV A802|Remote|
 |Sept 09|Mon|Welcome and Introductions|1000-1015|DiFX at NRAO|Brisken|BEV A802|In-person|
 |Sept 09|Mon|Welcome and Introductions|1015-1030|DiFX at ATNF|Reynolds|BEV A802|In-person|
-|Sept 09|Mon|Site activities|1100-1115|MPIfR correlator status report|Wagner|BEV A802|In-person|
+|Sept 09|Mon|Site activities|1100-1115|[MPIfR correlator status report](https://github.com/user-attachments/files/16960079/MPIfR-correlator-status-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
 |Sept 09|Mon|Site activities|1115-1130|Current Status of SHAO-DiFX correlator|Jiang|BEV A802|In-person|
 |Sept 09|Mon|Site activities|1130-1145|45 Chinese VLBI Network Status|Chen|BEV A802|In-person|
 |Sept 09|Mon|Geodesy|1330-1345|Development of a source-structure correction tool for DiFX visibility data|Jaron|BEV A802|In-person|
@@ -37,7 +37,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
 |Sept 10|Tue|Demos etc|1300-1400|Installation of DiFX|Deller|BEV A802|Remote|
 |Sept 10|Tue|Demos etc|1400-1430|Mixing complex and real|Phillips|BEV A802|In-person|
-|Sept 10|Tue|Demos etc|1430-1500|Demo on outputbands|Wagner|BEV A802|In-person|
+|Sept 10|Tue|Demos etc|1430-1500|[Demo on outputbands](https://github.com/user-attachments/files/16960055/DiFX-Outputbands-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
 |Sept 10|Tue|Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV A802|na|
 
 ## Items for Developer's Meeting
