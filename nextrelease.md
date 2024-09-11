@@ -19,14 +19,16 @@
 **Release Process**
 1. Email difx-developers to note pending release with proposed timescale
 2. Merge remaining changes into dev
-3. Fork dev to create release branch
-4. Email difx-developers and difx-users to request testing
-5. Perform testing and bug fixing on release branch
-6. Merge release branch changes to dev
-7. Merge release branch changes to main
-8. Tag main (which should equal dev) as the release
-9. Delete the release branch
-10. Email difx-developers and difx-users to notify release
+3. Update version numbers and dependency version numbers in configure.ac files
+4. Fork dev to create release branch
+5. Email difx-developers and difx-users to request testing
+6. Perform testing and bug fixing on release branch
+7. Merge release branch changes to dev
+8. Merge release branch changes to main
+9. Tag main (which should equal dev) as the release
+10. Delete the release branch
+11. Update version numbers in configure.ac files and start new entries in ChangeLog files
+12. Email difx-developers and difx-users to notify release
 
 **New Features**
 
