@@ -32,7 +32,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 10|Tue|DiFX upgrades|0930-0945|[Automated testing and floating point precision issues with DiFX](https://github.com/user-attachments/files/16976537/DIFX_presentation_2024_Mike_Dutka.pdf)|Dutka|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0945-1000|[RADIOBLOCKS project](https://github.com/user-attachments/files/16976475/RADIOBLOCKS-DiFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
 |Sept 10|Tue|GPU|1030-1045|[GPU-DiFX](https://github.com/user-attachments/files/16977952/DiFXWorkshop-GPUDiFX.pdf)|Deller|BEV A802|Remote|
-|Sept 10|Tue|GPU|1045-1100|GPU Tensor Core Accelerated DiFX|Yu|BEV A802|In-person|
+|Sept 10|Tue|GPU|1045-1100|[Tensor Core DiFX.pdf](https://github.com/user-attachments/files/16983985/Tensor.Core.DiFX.pdf)|Yu|BEV A802|In-person|
 |Sept 10|Tue|GPU|1100-1115|[GPU correlator implementation for the ATCA [pdf]](https://github.com/user-attachments/files/16976514/BIGCAT.DIFX.2024.Chris.Phillips.pdf) [[pptx]](https://github.com/user-attachments/files/16976517/BIGCAT.DIFX.2024.Chris.Phillips.pptx)|Phillips|BEV A802|In-person|
 |Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
 |Sept 10|Tue|Demos etc|1300-1400|Installation of DiFX|Deller|BEV A802|Remote|
