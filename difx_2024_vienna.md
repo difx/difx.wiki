@@ -14,31 +14,31 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |---|---|---|---|---|---|---|---|
 |TBA ||||||||
 |Sept 09|Mon|Welcome and Introductions|0930-1000|[Intro to DiFX](https://github.com/user-attachments/files/16977930/DiFX-overview.pdf)|Deller|BEV A802|Remote|
-|Sept 09|Mon|Welcome and Introductions|1000-1015|[DiFX at NRAO](https://github.com/user-attachments/files/16961752/20240909_DiFX_NRAO.pdf)|Brisken|BEV A802|In-person|
-|Sept 09|Mon|Welcome and Introductions|1015-1030|[DiFX at ATNF](https://github.com/user-attachments/files/16976430/lbadifx_2024_CormacReynolds.pdf)|Reynolds|BEV A802|In-person|
-|Sept 09|Mon|Site activities|1100-1115|[MPIfR correlator status report](https://github.com/user-attachments/files/16960079/MPIfR-correlator-status-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
-|Sept 09|Mon|Site activities|1115-1130|[Current Status of SHAO-DiFX correlator](https://github.com/user-attachments/files/16976433/current.status.of.SHAO-DiFX.correlator.2024.WuJiang.pdf)|Jiang|BEV A802|In-person|
-|Sept 09|Mon|Site activities|1130-1145|Chinese VLBI Network Status|Chen|BEV A802|cancelled|
-|Sept 09|Mon|Geodesy|1330-1345|[Development of a source-structure correction tool for DiFX visibility data](https://github.com/user-attachments/files/16976441/DiFX2024.source.structure.correction.tool.Frederic.Jaron.pdf)|Jaron|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1345-1400|DiFX Activities at the Vienna Correlator|Gruber|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1400-1415|[Nearfield VLBI to ESA Satellite Genesis - A new task for DiFX](https://github.com/user-attachments/files/16976451/Nothnagel_2024_DiFX_Meeting.pdf)|Nothnagel|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1430-1445|[Test correlations using DiFX-2.8.1](https://github.com/user-attachments/files/16978457/DiFX_users_meeting2024.Testing.DiFX.2.8.1.for.Geodetic.Correlation.-.SimoneBernhart.pdf)|Bernhart|BEV A802|Remote|
-|Sept 09|Mon|Geodesy|1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1515-1530|[HOPS4 - alpha release](https://github.com/user-attachments/files/16979855/barrettj_difx2024-compressed.pdf)|Barrett|BEV A802|Remote|
-|Sept 09|Mon|Geodesy|1530-1600|Discussion on DiFX needs for geodesy|all|BEV A802|In-person|
+||||1000-1015|[DiFX at NRAO](https://github.com/user-attachments/files/16961752/20240909_DiFX_NRAO.pdf)|Brisken|BEV A802|In-person|
+||||1015-1030|[DiFX at ATNF](https://github.com/user-attachments/files/16976430/lbadifx_2024_CormacReynolds.pdf)|Reynolds|BEV A802|In-person|
+|||Site activities|1100-1115|[MPIfR correlator status report](https://github.com/user-attachments/files/16960079/MPIfR-correlator-status-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
+||||1115-1130|[Current Status of SHAO-DiFX correlator](https://github.com/user-attachments/files/16976433/current.status.of.SHAO-DiFX.correlator.2024.WuJiang.pdf)|Jiang|BEV A802|In-person|
+||||1130-1145|Chinese VLBI Network Status|Chen|BEV A802|cancelled|
+|||Geodesy|1330-1345|[Development of a source-structure correction tool for DiFX visibility data](https://github.com/user-attachments/files/16976441/DiFX2024.source.structure.correction.tool.Frederic.Jaron.pdf)|Jaron|BEV A802|In-person|
+||||1345-1400|DiFX Activities at the Vienna Correlator|Gruber|BEV A802|In-person|
+||||1400-1415|[Nearfield VLBI to ESA Satellite Genesis - A new task for DiFX](https://github.com/user-attachments/files/16976451/Nothnagel_2024_DiFX_Meeting.pdf)|Nothnagel|BEV A802|In-person|
+||||1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV A802|In-person|
+||||1430-1445|[Test correlations using DiFX-2.8.1](https://github.com/user-attachments/files/16978457/DiFX_users_meeting2024.Testing.DiFX.2.8.1.for.Geodetic.Correlation.-.SimoneBernhart.pdf)|Bernhart|BEV A802|Remote|
+||||1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV A802|In-person|
+||||1515-1530|[HOPS4 - alpha release](https://github.com/user-attachments/files/16979855/barrettj_difx2024-compressed.pdf)|Barrett|BEV A802|Remote|
+||||1530-1600|Discussion on DiFX needs for geodesy|all|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV A802|In-person|
-|Sept 10|Tue|DiFX upgrades|0915-0930|[Is half-precision floating-point good enough for VLBI correlation?](https://github.com/user-attachments/files/16976483/SFXC-FP16-DIFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
-|Sept 10|Tue|DiFX upgrades|0930-0945|[Automated testing and floating point precision issues with DiFX](https://github.com/user-attachments/files/16976537/DIFX_presentation_2024_Mike_Dutka.pdf)|Dutka|BEV A802|In-person|
-|Sept 10|Tue|DiFX upgrades|0945-1000|[RADIOBLOCKS project](https://github.com/user-attachments/files/16976475/RADIOBLOCKS-DiFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
-|Sept 10|Tue|GPU|1030-1045|[GPU-DiFX](https://github.com/user-attachments/files/16977952/DiFXWorkshop-GPUDiFX.pdf)|Deller|BEV A802|Remote|
-|Sept 10|Tue|GPU|1045-1100|[Tensor Core DiFX.pdf](https://github.com/user-attachments/files/16983985/Tensor.Core.DiFX.pdf)|Yu|BEV A802|In-person|
-|Sept 10|Tue|GPU|1100-1115|[GPU correlator implementation for the ATCA [pdf]](https://github.com/user-attachments/files/16976514/BIGCAT.DIFX.2024.Chris.Phillips.pdf) [[pptx]](https://github.com/user-attachments/files/16976517/BIGCAT.DIFX.2024.Chris.Phillips.pptx)|Phillips|BEV A802|In-person|
-|Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
-|Sept 10|Tue|Demos etc|1300-1400|Installation of DiFX|Deller|BEV A802|Remote|
-|Sept 10|Tue|Demos etc|1400-1430|Mixing complex and real|Phillips|BEV A802|In-person|
-|Sept 10|Tue|Demos etc|1430-1500|[Demo on outputbands](https://github.com/user-attachments/files/16960055/DiFX-Outputbands-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
-|Sept 10|Tue|Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV A802|cancelled|
+||||0915-0930|[Is half-precision floating-point good enough for VLBI correlation?](https://github.com/user-attachments/files/16976483/SFXC-FP16-DIFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
+||||0930-0945|[Automated testing and floating point precision issues with DiFX](https://github.com/user-attachments/files/16976537/DIFX_presentation_2024_Mike_Dutka.pdf)|Dutka|BEV A802|In-person|
+||||0945-1000|[RADIOBLOCKS project](https://github.com/user-attachments/files/16976475/RADIOBLOCKS-DiFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
+|||GPU|1030-1045|[GPU-DiFX](https://github.com/user-attachments/files/16977952/DiFXWorkshop-GPUDiFX.pdf)|Deller|BEV A802|Remote|
+||||1045-1100|[Tensor Core DiFX.pdf](https://github.com/user-attachments/files/16983985/Tensor.Core.DiFX.pdf)|Yu|BEV A802|In-person|
+||||1100-1115|[GPU correlator implementation for the ATCA [pdf]](https://github.com/user-attachments/files/16976514/BIGCAT.DIFX.2024.Chris.Phillips.pdf) [[pptx]](https://github.com/user-attachments/files/16976517/BIGCAT.DIFX.2024.Chris.Phillips.pptx)|Phillips|BEV A802|In-person|
+||||1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
+|||Demos etc|1300-1400|Installation of DiFX|Deller|BEV A802|Remote|
+|||Demos etc|1400-1430|Mixing complex and real|Phillips|BEV A802|In-person|
+|||Demos etc|1430-1500|[Demo on outputbands](https://github.com/user-attachments/files/16960055/DiFX-Outputbands-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
+|||Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV A802|cancelled|
 
 ## Items for Developer's Meeting
 
