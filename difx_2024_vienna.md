@@ -25,7 +25,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 09|Mon|Geodesy|1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV A802|In-person|
 |Sept 09|Mon|Geodesy|1430-1445|[Test correlations using DiFX-2.8.1](https://github.com/user-attachments/files/16978457/DiFX_users_meeting2024.Testing.DiFX.2.8.1.for.Geodetic.Correlation.-.SimoneBernhart.pdf)|Bernhart|BEV A802|Remote|
 |Sept 09|Mon|Geodesy|1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV A802|In-person|
-|Sept 09|Mon|Geodesy|1515-1530|HOPS4 - alpha release|Barrett|BEV A802|Remote|
+|Sept 09|Mon|Geodesy|1515-1530|[HOPS4 - alpha release](https://github.com/user-attachments/files/16979855/barrettj_difx2024-compressed.pdf)|Barrett|BEV A802|Remote|
 |Sept 09|Mon|Geodesy|1530-1600|Discussion on DiFX needs for geodesy|all|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0900-0915|[Current status and future release plan of DiFX repo](https://github.com/user-attachments/files/16958344/DiFX-Repo-ShaoguangGuo.pdf)|Guo|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0915-0930|[Is half-precision floating-point good enough for VLBI correlation?](https://github.com/user-attachments/files/16976483/SFXC-FP16-DIFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
