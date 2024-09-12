@@ -13,7 +13,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 | Date | Day | Session | Time | Title | Author | Location | Type  |
 |---|---|---|---|---|---|---|---|
 |TBA ||||||||
-|Sept 09|Mon|Welcome and Introductions|0930-1000|Intro to DiFX|Deller|BEV A802|Remote|
+|Sept 09|Mon|Welcome and Introductions|0930-1000|[Intro to DiFX](https://github.com/user-attachments/files/16977930/DiFX-overview.pdf)|Deller|BEV A802|Remote|
 |Sept 09|Mon|Welcome and Introductions|1000-1015|[DiFX at NRAO](https://github.com/user-attachments/files/16961752/20240909_DiFX_NRAO.pdf)|Brisken|BEV A802|In-person|
 |Sept 09|Mon|Welcome and Introductions|1015-1030|[DiFX at ATNF](https://github.com/user-attachments/files/16976430/lbadifx_2024_CormacReynolds.pdf)|Reynolds|BEV A802|In-person|
 |Sept 09|Mon|Site activities|1100-1115|[MPIfR correlator status report](https://github.com/user-attachments/files/16960079/MPIfR-correlator-status-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
@@ -31,7 +31,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 |Sept 10|Tue|DiFX upgrades|0915-0930|[Is half-precision floating-point good enough for VLBI correlation?](https://github.com/user-attachments/files/16976483/SFXC-FP16-DIFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0930-0945|[Automated testing and floating point precision issues with DiFX](https://github.com/user-attachments/files/16976537/DIFX_presentation_2024_Mike_Dutka.pdf)|Dutka|BEV A802|In-person|
 |Sept 10|Tue|DiFX upgrades|0945-1000|[RADIOBLOCKS project](https://github.com/user-attachments/files/16976475/RADIOBLOCKS-DiFX-2024-MarkKettenis.pdf)|Kettenis|BEV A802|In-person|
-|Sept 10|Tue|GPU|1030-1045|GPU-DiFX|Deller|BEV A802|Remote|
+|Sept 10|Tue|GPU|1030-1045|[GPU-DiFX](https://github.com/user-attachments/files/16977952/DiFXWorkshop-GPUDiFX.pdf)|Deller|BEV A802|Remote|
 |Sept 10|Tue|GPU|1045-1100|GPU Tensor Core Accelerated DiFX|Yu|BEV A802|In-person|
 |Sept 10|Tue|GPU|1100-1115|[GPU correlator implementation for the ATCA [pdf]](https://github.com/user-attachments/files/16976514/BIGCAT.DIFX.2024.Chris.Phillips.pdf) [[pptx]](https://github.com/user-attachments/files/16976517/BIGCAT.DIFX.2024.Chris.Phillips.pptx)|Phillips|BEV A802|In-person|
 |Sept 10|Tue|GPU|1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
@@ -53,7 +53,6 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 - [ ] Automated running of DiFX for testing new version (Dutka)
 - [ ] Discuss list of features to possibly remove from default DiFX install (e.g. calcserver) (Brisken)
 - [ ] Make sure all scripts are in python3 (All)
-
 
 
 
