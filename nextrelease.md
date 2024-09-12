@@ -25,7 +25,7 @@
 6. Perform testing and bug fixing on release branch
 7. Merge release branch changes to dev
 8. Merge release branch changes to main
-9. Tag main (which should equal dev) as the release
+9. Tag main (which should equal dev) as the release (Target date: Oct 31, 2024)
 10. Delete the release branch
 11. Update version numbers in configure.ac files and start new entries in ChangeLog files
 12. Email difx-developers and difx-users to notify release
