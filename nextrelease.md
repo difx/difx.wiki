@@ -8,12 +8,17 @@
 
 **To Do Before Branching**
 
-- Geodetic fixes: difx2mark4 (Jan, John, ...)
-- Test amplitude when correlating real vs. complex data (Mike, ...)
-- New module: mk6daemon (Helge)
+- Fixes that should be considered for inclusion:
+  - difx2mark4 for VGOS (Jan, John, ...)
+  - vdifsim double sideband complex (Walter)
+  - mpifxcorr: non-power-of-two channels / exposemultiplexedframebytes (Mike, Walter, Adam, ...)
+- Tests to be done:
+  - amplitude when correlating real vs. complex data (Walter, Mike, ...)  MOSTLY DONE
+- New code to be considered for inclusion:
+  - mk6daemon (Helge)
 - Update wiki / documentation, can continue after branching as well (all)
 - Update Changelogs (all developers)
-- Document release process
+- Document release process  MOSTLY DONE
 - Re-release a couple of real data test sets with updated reference results and descriptions of how to correlate
 
 **Release Process**
