@@ -16,7 +16,10 @@
   - amplitude when correlating real vs. complex data (Walter, Mike, ...)  MOSTLY DONE
 - New code to be considered for inclusion:
   - mk6daemon (Helge)
-- Update wiki / documentation, can continue after branching as well (all)
+- Other updates as appropriate:
+  - install-difx and setup.bash
+  - wiki
+  - documentation
 - Update Changelogs (all developers)
 - Document release process  MOSTLY DONE
 - Re-release a couple of real data test sets with updated reference results and descriptions of how to correlate
