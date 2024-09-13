@@ -17,12 +17,14 @@
 - New code to be considered for inclusion:
   - mk6daemon (Helge)
 - Other updates as appropriate:
-  - install-difx and setup.bash
-  - wiki
-  - documentation
+  - install-difx (change VERSION from "trunk" to "dev") and setup.bash (remove 'trunk' avoid confusion)
+  - wiki : change layout for better experience
+  - documentation : can co-exist in doc/userguide and doc/sources for a while, I can synchronize the content with the readthedoc before our group familiarize ourselves with the current document hosting process
 - Update Changelogs (all developers)
 - Document release process  MOSTLY DONE
 - Re-release a couple of real data test sets with updated reference results and descriptions of how to correlate
+  - maybe we need one more repo named difx/difx-test which will import as a submodule in difx
+  - the raw data maybe can store in https://zenodo.org/ (50GB)
 
 **Release Process**
 1. Email difx-developers to note pending release with proposed timescale
