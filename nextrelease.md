@@ -14,7 +14,7 @@
   - mpifxcorr: non-power-of-two channels / exposemultiplexedframebytes (Mike, Walter, Adam, ...) COMPLETE? but not yet merged
 - Tests to be done:
   - amplitude when correlating real vs. complex data (Walter, Mike, ...)  MOSTLY DONE
-  - three channel test for vdifsim and mpifxcorr (exposemultiplexedframebytes)
+  - three channel test for vdifsim and mpifxcorr (exposemultiplexedframebytes)  TEST SUCCESSFUL
 - New code to be considered for inclusion:
   - mk6daemon (Helge)
 - Other updates as appropriate:
