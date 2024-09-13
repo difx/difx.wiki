@@ -16,7 +16,7 @@ These pages are for developers and users of the DiFX Correlator.
 
 [[Change Log|changelog]]: A history of the changes made with each DiFX release (maintained since DiFX2.0)
 
-[[Plans for the next release | nextrelease]]: A listing of tests and changes to be completed before the next DiFX release
+🔖  [[Plans for the next release | nextrelease]]: A listing of tests and changes to be completed before the next DiFX release
 
 [[DiFX for Geodesy | d4geodesy]]
 
