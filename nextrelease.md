@@ -26,6 +26,11 @@
 - Re-release a couple of real data test sets with updated reference results and descriptions of how to correlate
   - maybe we need one more repo named difx/difx-test which will import as a submodule in difx
   - the raw data maybe can store in https://zenodo.org/ (50GB)
+- Prepare the announcement
+  - Major changes
+  - Migration to git ; were to find old releases
+  - Use the github issues system
+  - Move to just difx-users list (stop the difx-developers list)
 
 **Release Process**
 1. Email difx-developers to note pending release with proposed timescale
