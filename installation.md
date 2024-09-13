@@ -1,7 +1,7 @@
 # DiFX Installation
 
 Tarballs of difx are not presently available - in order to get access to
-the latest version of DiFX, you need to download it from SVN.
+the latest version of DiFX, you need to download it from github.
 
 First, if you have not already, please join the DiFX-Users group - to do
 this, go to <https://listmgr.nrao.edu/mailman/listinfo/difx-users> and
@@ -18,11 +18,15 @@ and management.
 
 ### As a developer
 
-Create an SVN area (somewhere with network access, obviously) and type:
+Create a src area (somewhere with network access, obviously) and type:
 
-    svn co https://svn.atnf.csiro.au/difx/virtualtrunk
+    git clone https://github.com/difx/difx
+    cd difx
+    git checkout dev
 
-This should check out the trunk versions of all the packages that
+(checkout whichever version you would like to use, probably 'dev' to start with)
+
+This should check out the given version of all the packages that
 comprise the DiFX ecosystem. This includes mpifxcorr (the actual
 correlator), other necessary correlator plug-ins and a host of useful
 auxiliary programs. To compile, you can run install-difx as described
@@ -30,29 +34,15 @@ below.
 
 ### As a user
 
-At the time of writing, the current stable version of DiFX is
-DiFX-2.6.2. You should look on
-<https://svn.atnf.csiro.au/difx/master_tags/> to see what the latest
+You should look on https://github.com/difx/difx/tree/dev
+ to see what the latest stable
 version is, and check the difx-users mailing archive to make sure that
 the highest version number you see there has been declared stable. Then,
-to check out (for example) DiFX 2.6.2 type:
+to check out (for example) DiFX 2.8.2 type:
 
-    svn co https://svn.atnf.csiro.au/difx/master_tags/DiFX-2.6.2
-
-If your username is different between your login and your svn account
-use the option `--username` with your SVN username. This should check
-out the entire DiFX-2.6.2 package, which contains everything you need to
-run the software correlator.
-
-A subversion password is no longer required for read access. If you want
-write access you will need to fill-in the form at
-<http://svn.atnf.csiro.au/cgi-bin/svnpasswd>, requesting DIFX access.
-This will also give you access to the trac bug submission and source
-browsing tool: <https://svn.atnf.csiro.au/trac/difx/browser/>.
-
-Please also contact Chris Phillips (chris.phillips AT csiro.au) with a
-short justification and introduction if you don't know Chris, or get
-someone to "vouch" for you (e.g. an existing DIFX developer).
+    git clone https://github.com/difx/difx
+    cd difx
+    git checkout difx-2.8.2 
 
 ## Compiling DiFX
 
@@ -76,12 +66,11 @@ notice when compiling that the default linker line is not correct for
 your local installation. A problem which has previously cropped up is
 the demand for "-liomp5" with ipp6.0, for instance.
 
-Recently, a better solution to the IPP configuration problem has been
+A better solution to the IPP configuration problem has been
 developed by Walter B, who put together a python script called genipppc.
 This generates a package-config (.pc) file suitable for the IPP library.
 To use this script, first install IPP. Then go to
-svn_checkout_area/setup/, where svn_checkout_area is where you ran the
-SVN checkout from. In this directory you will find genipppc - run it
+the base directory of your git checkout. In this directory you will find genipppc - run it
 with one argument, which is the path to the base of your IPP install.
 This will generate a single file called ipp.pc. Copy it to
 \$DIFXROOT/lib/pkgconfig/ (you may need to create this directory). From
@@ -167,8 +156,7 @@ DiFX. Documentation for this is currently hosted on the NRAO wiki at
 <https://safe.nrao.edu/wiki/bin/view/HPC/UsnoDifxInstallation>. The
 documentation will be moved here at some point. The program is a single
 self-contained python program that can be found at this NRAO wiki or in
-the DiFX subversion repository in
-<https://svn.atnf.csiro.au/difx/sites/NRAO/trunk/bin>. Typically the
+the DiFX git repository in readthedocs format. Typically the
 later will be more up to date. In addition to the documentation found on
 the NRAO wiki there is in-line help which is accessible by running:
 
