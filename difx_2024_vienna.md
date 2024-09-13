@@ -6,7 +6,7 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 
 ## Group Photo
 
- ?? 
+![Vienna_DiFX_2024_group_photo_DSC8971](https://github.com/user-attachments/assets/e579496c-03c5-4761-96c7-3cb7343e5fba)
 
 ## List of talks and presentations
 
