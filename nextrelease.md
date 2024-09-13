@@ -11,7 +11,7 @@
 - Fixes that should be considered for inclusion:
   - difx2mark4 for VGOS (Jan, John, ...)
   - vdifsim double sideband complex (Walter)
-  - mpifxcorr: non-power-of-two channels / exposemultiplexedframebytes (Mike, Walter, Adam, ...)
+  - mpifxcorr: non-power-of-two channels / exposemultiplexedframebytes (Mike, Walter, Adam, ...) COMPLETE? but not yet merged
 - Tests to be done:
   - amplitude when correlating real vs. complex data (Walter, Mike, ...)  MOSTLY DONE
 - New code to be considered for inclusion:
