@@ -20,9 +20,9 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 ||||1115-1130|[Current Status of SHAO-DiFX correlator](https://github.com/user-attachments/files/16976433/current.status.of.SHAO-DiFX.correlator.2024.WuJiang.pdf)|Jiang|BEV A802|In-person|
 ||||1130-1145|Chinese VLBI Network Status|Chen|BEV A802|cancelled|
 |||Geodesy|1330-1345|[Development of a source-structure correction tool for DiFX visibility data](https://github.com/user-attachments/files/16976441/DiFX2024.source.structure.correction.tool.Frederic.Jaron.pdf)|Jaron|BEV A802|In-person|
-||||1345-1400|DiFX Activities at the Vienna Correlator|Gruber|BEV A802|In-person|
+||||1345-1400| [DiFX Activities at the Vienna Correlator](https://github.com/user-attachments/files/17038773/VLBI.Integrator.VIN.pdf)|Gruber|BEV A802|In-person|
 ||||1400-1415|[Nearfield VLBI to ESA Satellite Genesis - A new task for DiFX](https://github.com/user-attachments/files/16976451/Nothnagel_2024_DiFX_Meeting.pdf)|Nothnagel|BEV A802|In-person|
-||||1415-1430|Signal Characteristics of GENESIS Transmitter and Impact on Correlation|Gruber|BEV A802|In-person|
+||||1415-1430|[Signal Characteristics of GENESIS Transmitter and Impact on Correlation](https://github.com/user-attachments/files/17038780/Impact.of.GENESIS.Signals.on.VLBI.Raw.Data.Processing.Chain.pdf)|Gruber|BEV A802|In-person|
 ||||1430-1445|[Test correlations using DiFX-2.8.1](https://github.com/user-attachments/files/16978457/DiFX_users_meeting2024.Testing.DiFX.2.8.1.for.Geodetic.Correlation.-.SimoneBernhart.pdf)|Bernhart|BEV A802|Remote|
 ||||1500-1515|Ensuring Consistent VLBI Correlation through A Priori Clock Modelling|Hardin|BEV A802|In-person|
 ||||1515-1530|[HOPS4 - alpha release](https://github.com/user-attachments/files/16979855/barrettj_difx2024-compressed.pdf)|Barrett|BEV A802|Remote|
