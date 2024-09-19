@@ -2,14 +2,15 @@
 
 ## Next Meeting
 
-The 2023 meeting is planned for September in Socorro, NM, USA. See the
-[nextmeeting](nextmeeting) page for details.
+The 2025 meeting is planned for September in Asia. See the [nextmeeting](nextmeeting) page for details.
 
 ## Ongoing Meeting
 
-[DiFX 2024 in Vienna](difx_2024_vienna)
+
 
 ## Previous Meetings
+
+- [DiFX 2024 in Vienna](difx_2024_vienna)
 
 The COVID-19 pandemic caused the cancellation of in-person DiFX
 workshops from 2020 through 2022 inclusive. During that period, an
