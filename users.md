@@ -5,7 +5,7 @@ environments (OS, compilers, vector libraries). There is a
 [difx-users](https://listmgr.nrao.edu/mailman/listinfo/difx-users)
 mailing list available for discussions.
 
-To become a user, see the [installation](installation) instructions.
+To become a user, see the [installation](difx-installation) instructions.
 
 <table>
 <thead>

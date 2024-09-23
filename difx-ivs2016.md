@@ -228,7 +228,7 @@ workstation) to use.
 
 Running these jobs will take about 10 minutes. While it is running you
 can monitor the two diagnostic windows. When that gets boring you can
-try some [additional things](ivs2016extras).
+try some [additional things](difx-ivs2016extras).
 
 Note that data for only a subset of the scans for this project are
 available.

@@ -21,7 +21,7 @@ threads for answers to questions you might have.
 
 ## Installing and running DiFX
 
-[Installation](Installation)
+[Installation](difx-installation)
 
 [Instructions for running DiFX](difx_run)
 
@@ -121,7 +121,7 @@ sideband data](channelisation)
 
 [Plot DiFX extracted pulse cal data](plotpcal)
 
-[Material for DiFX exercises at the IVS school 2016](ivs2016)
+[Material for DiFX exercises at the IVS school 2016](difx-ivs2016)
 
 [List of steps to take for VFASTR when a DiFX version is bumped](vfastr)
 
