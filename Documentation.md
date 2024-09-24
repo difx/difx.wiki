@@ -6,8 +6,8 @@ If you have not already, please join the DiFX-Users mailing list - to do
 this, go to <https://listmgr.nrao.edu/mailman/listinfo/difx-users> and
 sign up.
 
-You might find it enlightening to [browse the SVN source
-tree](https://svn.atnf.csiro.au/difx/).
+You might find it enlightening to [browse the git source
+tree](https://github.com/difx/difx/tree/dev).
 
 Read the [Reference Manual](https://github.com/difx/difx/wiki/media/difxuserguide.pdf) which has a lot of
 detail about the NRAO installation of DiFX and a lot of information
