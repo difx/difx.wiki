@@ -36,13 +36,13 @@ Check for more details in [16th DiFX Users and Developers Meeting 2024 in Vienna
 ||||1100-1115|[GPU correlator implementation for the ATCA [pdf]](https://github.com/user-attachments/files/16976514/BIGCAT.DIFX.2024.Chris.Phillips.pdf) [[pptx]](https://github.com/user-attachments/files/16976517/BIGCAT.DIFX.2024.Chris.Phillips.pptx)|Phillips|BEV A802|In-person|
 ||||1115-1130|The RADIOBLOCKS GPU VLBI correlator|Keimpema|BEV A802|In-person|
 |||Demos etc|1300-1400|Installation of DiFX|Deller|BEV A802|Remote|
-|||Demos etc|1400-1430|Mixing complex and real|Phillips|BEV A802|In-person|
+|||Demos etc|1400-1430|[Mixing complex and real](https://github.com/user-attachments/files/17113823/Complex.Sampling.-.DIFX.pdf)|Phillips|BEV A802|In-person|
 |||Demos etc|1430-1500|[Demo on outputbands](https://github.com/user-attachments/files/16960055/DiFX-Outputbands-2024-jwagner.pdf)|Wagner|BEV A802|In-person|
 |||Demos etc|1430-1500|VGOS Correlation in a Nutshell at the Vienna Correlator|Gruber|BEV A802|cancelled|
 
 ## Items for Developer's Meeting
 
-- [ ] Adding near field objects to DiFX. Add a CALC model. (Nothnagel)
+- [ ] Adding near-field objects to DiFX. Add a CALC model. (Nothnagel)
 - [ ] Get geodetic fixes into 2.8.2 so that old DiFX can be discontinued. (Rottmann)
 - [ ] Plan the roll-out of 2.8.2 release. What fixes are required? (All)
 - [ ] Update the testing data sets and the reference output data. (Deller/Dutka?)
