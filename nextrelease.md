@@ -16,7 +16,8 @@
   - amplitude when correlating real vs. complex data (Walter, Mike, ...)  MOSTLY DONE
   - three channel test for vdifsim and mpifxcorr (exposemultiplexedframebytes)  TEST SUCCESSFUL
 - New code to be considered for inclusion:
-  - mk6daemon (Helge)
+  - mk6daemon (Helge): Comment from Helge: this will not go into the 2.9 release. 
+  - mark6meta (Helge): code changes done in feature/mark6meta. Issued a pull request to Walter B.
 - Other updates as appropriate:
   - install-difx (change VERSION from "trunk" to "dev") and setup.bash (remove 'trunk' avoid confusion)
   - wiki : change layout for better experience
