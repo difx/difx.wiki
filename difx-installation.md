@@ -213,4 +213,5 @@ Run `./difx-install --g77`
 The following Docker instruction can be used to make a Docker image,
 that can then be converted to Singularity in the standard way.
 
-<embed src="dockerfile.doc" class="align-left" />
+[DiFX Dockerfile](https://github.com/difx/difx/tree/feature-docker/docker)
+
