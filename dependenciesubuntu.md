@@ -51,4 +51,13 @@ Optional
 
 Optional
 
+     sudo apt-get install pgplot5 oxygen
+
+## 25.04 LTS Plucky Puffin
+
+     sudo apt-get install subversion build-essential python-is-python3 autotools-dev autoconf libtool libfftw3-dev pkg-config libexpat1-dev openmpi-bin libgsl-dev bison flex
+
+Optional
+
      sudo apt-get install pgplot5 doxygen
+
