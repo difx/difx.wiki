@@ -40,7 +40,7 @@ on-again/off-again series of mini-workshops was held.
 
 [Korea](Korea2013) DiFX meeting, 14 - 18 October, 2013
 
-[Sydney](Sydney2012) DiFX meeting, 24 - 28 September,
+[Sydney](meetings/sydney2012/agenda.md) DiFX meeting, 24 - 28 September,
 2012
 
 [Haystack](Haystack2011) DiFX meeting, 5-9 December, 2011
