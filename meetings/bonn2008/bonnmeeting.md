@@ -1,9 +1,9 @@
-### 2nd DiFX software correlator meeting
+# 2nd DiFX software correlator meeting
 
 08.-12.09.2008 in Bonn
 [Announcement](http://www.mpifr.de/div/vlbi/DiFX/)
 
-##### List of Presentations:
+## List of Presentations:
 
 [John Morgan: Using the DiFX Software Correlator at the Institute of
 RadioAstronomy](https://github.com/difx/difx/wiki/media/JohnHandout.pdf)
@@ -23,9 +23,9 @@ RadioAstronomy](https://github.com/difx/difx/wiki/media/JohnHandout.pdf)
 [Walter Brisken: NRAO-DiFX](https://github.com/difx/difx/wiki/media/20080909-nraodifx-brisken.pdf)
 
 
-[Minutes](https://github.com/difx/difx/wiki/media/minutes.txt) of the meeting.
+[Minutes](minutes.txt) of the meeting.
 
 
-##### Workshop Participants
+## Workshop Participants
 
-[[media/groupphoto.jpg]]
+![Group Photo](groupphoto.jpg)

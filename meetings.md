@@ -40,19 +40,19 @@ on-again/off-again series of mini-workshops was held.
 
 [Korea](Korea2013) DiFX meeting, 14 - 18 October, 2013
 
-[Sydney](meetings/sydney2012/agenda.md) DiFX meeting, 24 - 28 September,
-2012
+[Sydney](meetings/sydney2012/agenda.md) DiFX meeting, 24 - 28 September, 2012
+
 
 [Haystack](Haystack2011) DiFX meeting, 5-9 December, 2011
 
 [Bonn](https://deki.mpifr-bonn.mpg.de/Cooperations/20th_EVGA_Meeting_and_12th_Analysis_Workshop_2011/EVGA-_DIFX_Splinter_Meeting)
 DiFX splinter session at the EVGA meeting, 28 & 31 Mar. 2011
 
-[Socorro](Socorro2010) DiFX meeting, 15-19 Nov. 2010
+[Socorro](meetings/socorro2010/agenda.md) DiFX meeting, 15-19 Nov. 2010
 
-[Perth](perth2010/) DiFX meeting, 28 September - 2
+[Perth](meetings/perth2010/agenda.md) DiFX meeting, 28 September - 2
 October, 2009
 
-[Bonn](bonnmeeting) DiFX meeting, 8-12 Sept. 2008
+[Bonn](meetings/bonn2008/bonnmeeting.md) DiFX meeting, 8-12 Sept. 2008
 
 Bonn DiFX meeting, 13-14 Sept. 2007
