@@ -53,6 +53,6 @@ DiFX splinter session at the EVGA meeting, 28 & 31 Mar. 2011
 [Perth](meetings/perth2010/agenda.md) DiFX meeting, 28 September - 2
 October, 2009
 
-[Bonn](meetings/bonn2008/bonnmeeting.md) DiFX meeting, 8-12 Sept. 2008
+[Bonn](meetings/bonn2008/bonnmeeting) DiFX meeting, 8-12 Sept. 2008
 
 Bonn DiFX meeting, 13-14 Sept. 2007
