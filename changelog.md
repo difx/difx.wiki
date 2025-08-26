@@ -3,6 +3,16 @@
 A synopsis of the main developments between DiFX-2.0 and the current
 release can be found [here](difx2.0tonow)
 
+## DiFX 2.9.0 (Released XXX, 2025)
+This release adds many new features that were built up in the ~2 years since the 2.8.1 release, and was the first to be constructed fully on git.
+
+## Major new features and bug fixes
+
+The following are improvements major enough to warrant explicit mention.
+Please see the change logs for individual DiFX modules for a more
+complete list.
+- Support for IPP2021
+
 ## DiFX 2.8.1 (Released March 29, 2023)
 
 This release is the first "consensus" release since the 2.5 series with
