@@ -11,7 +11,54 @@ This release adds many new features that were built up in the ~2 years since the
 The following are improvements major enough to warrant explicit mention.
 Please see the change logs for individual DiFX modules for a more
 complete list.
+
 - Support for IPP2021
+- Mpifxcorr: fixed broken/missing autocorrelations and cross-polar autocorrelations in some band-matching cases
+- Mpifxcorr: Added support for unusual pcal frequencies and fixed pcal rounding errors
+- Mpifxcorr: Use more accurate SinCos functions, which leads to ~0.04% change in amplitudes
+- Mpifxcorr: Some streamlining (and corrections) for multithreaded VDIF multiplexing
+- Codifio: Added numerous utilities, ability to filter channels, and multicast support
+- Difxio: Ensure subbands which differ only by pcals are not treated differently
+- Difxio: Add support for all VLA antenna pads, and support newer versions of SPICE (spacecraft tracking)
+- Mark5access: Additions and bugfixes for CODIF formats
+- Mark5access: allow symmetric unpack values for 4 and 8 bit VDIF via environment variable definition
+- Mark6meta: support Mark6 units with more than 4 slots, improve disk position determination
+- python: fix some LSB plot labelling
+- vdifio: add some new utilities and new functionality
+- vdifio: MAX_VDIF_FRAME_BYTES increased to 32k(to permit handling VGOS 64-channel data)
+- vis2screen: add .difx plotter utility plotFringeSpectrum.py
+- calcserver: Updates for compatability with newer versions of FORTRAN
+- difx2fits: Handle various single VLA stations for gain curve
+- difx2fits: improve configurability to propagate only given frequencies and/or sources
+- difx2fits: add EXPERIMENTAL option to apply a complex bandpass or delay prior to writing FITS file
+- difx2fits: remove restriction on maximum number of datastreams
+- difx2fits: Add external utility (apd2antenna) that converts .apd file into antenna-based quantities (plus other sniffer improvements)
+- difx2fits: numerous minor corrections
+- difx2mark4: increase d2m4 NVRMAX to 98304000 
+- difx2mark4: several fixes related to antenna remapping and/or multiple datastreams
+- difxcalc11: Add Y3 (and Y4 for future option) to ocean tables
+- difxcalc11: Increase max sources to be 1000 consistently (was 300 or 1000)
+- difxcalc11: Increase the maximum number of stations to 254 (was ~40 to ~80)
+- difxcalc11: Ensure that parameters are used for these max values, and that they are consistent everywhere across multiple includes
+- espresso: Better support slurm, better monitoring, other minor improvements
+- mk5daemon: Support for >1 expansion unit, other minor improvements
+- vex2difx: Fix for datastream to antenna mapping when not sorting antennas
+- vex2difx: numerous improvements to oms2v2d
+- vex2difx: new ANTENNA parameters phaseCalIntDivisor for fractional spacings, deltaClockAccel to adjust clock acceleration
+- vex2difx: New utility mk6filelist, a simplified form of mk62v2d which does not require or modify the .v2d file.
+- vex2difx: add project code to file list names
+- vex2difx: Allow "NONE" data format.  This was allowed in previous vex parser version, but got lost when vex2 was added.
+- vex2difx: Fix "datastreams with no data" bug (was triggered by job break in the middle of a scan where one antenna had short data)
+- vex2difx: refined job splitting by considering events only at those antennas that are actually in a job group, ignore unrelated events
+- vex2difx: Fix format override where VDIF/CODIF wouldn't change sampling type in some cases
+- vex2difx: vex2v2d added option to make antenna complex-valued
+- vex2difx: Allow override of number of bits in a DATASTREAM block
+- vex2difx: Fix vex2 parse order issue by splitting getVexRev() as new function from getExper()
+- vex2difx: Complete format override in the DATASTREAM block is now possible (setting format to "VDIF" will erase any pre-existing thread assignments)
+- vex2difx: LSB bands (non-zoom) are allowed to contribute to outputbands
+- vex2difx: allow to specify destination freq IDs to be USB (was previously implicit)
+- vex2difx: fix an error where incorrect name was used for checking when antenna names overridden in the v2d file
+- vex2difx: improve autoband logic, and fix check to avoid duplicate user-provided outputbands
 
 ## DiFX 2.8.1 (Released March 29, 2023)
 
