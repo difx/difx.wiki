@@ -1,3 +1,10 @@
+For next release:
+
+- [ ] Docker support for various distributions
+- [ ] IPP path solution
+- [ ] GPU support
+- [ ] Test datasets
+
 [Todo list](difx-todolist-2023) from 15th DiFX meeting in NRAO, Sep 2023
 
 [Todo list](difx-todolist-2019) from 13th DiFX meeting in Swinburne, Nov
