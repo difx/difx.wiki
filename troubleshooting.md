@@ -109,3 +109,25 @@ rectifying this. In the case of Debian or Ubuntu Linux, the solution may
 be as simple as:
 
     apt-get install portmap
+
+
+## vex2difx vex.yy.c: No such file or directory
+
+The vex.yy.c file is not included in the DiFX repo by design. It is a dynamically generated file—created on-the-fly during the software’s parsing process by the flex tool (a lexical analyzer generator).​
+The missing file error therefore indicates that flex is not installed on your local system. Without flex, the system cannot generate vex.yy.c from the source file vex.yy.l (which is included in the release package), leading to the “no such file” message.​
+
+To fix the error, install `flex` based on your operating system (OS). Follow the commands below for common Linux distributions:​
+
+For Debian-Based Systems (e.g., Ubuntu, Debian)​
+
+```bash
+sudo apt install flex -y​
+```
+​
+For Red Hat-Based Systems (e.g., CentOS, RHEL, Fedora)​
+
+```bash
+sudo yum install flex -y​
+```
+​​
+Once flex is installed, re-run the operation that previously triggered the error (e.g., compilation, parsing). 
