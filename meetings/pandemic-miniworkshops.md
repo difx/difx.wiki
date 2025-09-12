@@ -22,11 +22,11 @@ afterwards.
 ### Past mini-workshops
 
 - [2020 Mini-workshop \#4 (Feb 19,
-  2021)](/difx/meetings/2020miniworkshop4)
+  2021)](/difx/meetings/_2020miniworkshop4)
 - [2020 Mini-workshop \#3 (Outputbands: a new way to slice and dice DiFX
-  visibilities, Jan 28, 2021)](/difx/meetings/2020miniworkshop3)
+  visibilities, Jan 28, 2021)](/difx/meetings/_2020miniworkshop3)
 - [2020 Mini-workshop \#2 (Mixed-polarisation correlation and
   post-correlation in DiFX, Dec 1,
-  2020)](/difx/meetings/2020miniworkshop2)
+  2020)](/difx/meetings/_2020miniworkshop2)
 - [2020 Mini-workshop \#1 (SVN to git, November 16
-  2020)](/difx/meetings/2020miniworkshop1)
+  2020)](/difx/meetings/_2020miniworkshop1)
