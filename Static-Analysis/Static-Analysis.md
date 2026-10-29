@@ -10,31 +10,31 @@ Tools: clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), typo
 
 | Component | Files | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New (first run) | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [[codifio|SA-libraries-codifio]] | 10 |  | 51 |  |  | 64 | 115 |  |  |
-| [[difxio|SA-libraries-difxio]] | 51 | 3 | 116 | 2 |  | 93 | 214 |  |  |
-| [[difxmessage|SA-libraries-difxmessage]] | 20 |  | 6 |  |  | 27 | 33 |  |  |
-| [[dirlist|SA-libraries-dirlist]] | 17 | 1 | 11 | 6 |  | 39 | 57 |  |  |
-| [[mark5access|SA-libraries-mark5access]] | 37 | 1 | 386 | 9 | 28 | 138 | 562 |  |  |
-| [[vdifio|SA-libraries-vdifio]] | 38 | 1 | 245 | 6 | 2 | 132 | 386 |  |  |
+| [codifio](SA-libraries-codifio) | 10 |  | 51 |  |  | 64 | 115 |  |  |
+| [difxio](SA-libraries-difxio) | 51 | 3 | 116 | 2 |  | 93 | 214 |  |  |
+| [difxmessage](SA-libraries-difxmessage) | 20 |  | 6 |  |  | 27 | 33 |  |  |
+| [dirlist](SA-libraries-dirlist) | 17 | 1 | 11 | 6 |  | 39 | 57 |  |  |
+| [mark5access](SA-libraries-mark5access) | 37 | 1 | 386 | 9 | 28 | 138 | 562 |  |  |
+| [vdifio](SA-libraries-vdifio) | 38 | 1 | 245 | 6 | 2 | 132 | 386 |  |  |
 
 ## mpifxcorr
 
 | Component | Files | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New (first run) | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [[mpifxcorr|SA-mpifxcorr]] | 27 | 4 | 390 | 53 | 3 | 452 | 902 |  |  |
+| [mpifxcorr](SA-mpifxcorr) | 27 | 4 | 390 | 53 | 3 | 452 | 902 |  |  |
 
 ## Applications
 
 | Component | Files | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New (first run) | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [[difx2fits|SA-applications-difx2fits]] | 29 |  | 131 | 5 | 1 | 150 | 287 |  |  |
-| [[vex2difx|SA-applications-vex2difx]] | 47 |  | 90 | 54 |  | 802 | 946 |  |  |
+| [difx2fits](SA-applications-difx2fits) | 29 |  | 131 | 5 | 1 | 150 | 287 |  |  |
+| [vex2difx](SA-applications-vex2difx) | 47 |  | 90 | 54 |  | 802 | 946 |  |  |
 
 ## Utilities
 
 | Component | Files | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New (first run) | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [[misc|SA-utilities-misc]] | 1 |  |  |  |  | 31 | 31 |  |  |
+| [misc](SA-utilities-misc) | 1 |  |  |  |  | 31 | 31 |  |  |
 
 ## All components
 
