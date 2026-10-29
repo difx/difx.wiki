@@ -14,7 +14,7 @@ These pages are for developers and users of the DiFX Correlator.
 
 [[Results|results|]]: Posted benchmarking and verification results for comparison purposes
 
-[[Static Analysis|Static-Analysis]]: Daily static-analysis results (clang-tidy, cppcheck, typos) for the dev branch
+[[Static Analysis|Static-Analysis]]: Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
 
 [[Change Log|changelog]]: A history of the changes made with each DiFX release (maintained since DiFX2.0)
 

@@ -3,18 +3,18 @@
 
 [Static Analysis](Static-Analysis) › libraries › **dirlist**
 
-Branch **dev** @ [`acd4155cfa`](https://github.com/difx/difx/commit/acd4155cfa0a58b1078c4d1f14322a941f0a0c50) (2026-10-20), analysed 2026-10-29.  
-Tools: clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | clang-tidy | cppcheck | typos | Total |
-|---|---:|---:|---:|---:|
-| 🔴 error | 0 | 1 | 0 | 1 |
-| 🟠 warning | 6 | 5 | 0 | 11 |
-| 🔵 performance | 4 | 2 | 0 | 6 |
-| ⚪ style | 0 | 32 | 7 | 39 |
-| **Total** | **10** | **40** | **7** | **57** |
+| Severity | compiler | clang-tidy | cppcheck | shellcheck | typos | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 🔴 error | 0 | 0 | 1 | 0 | 0 | 1 |
+| 🟠 warning | 0 | 6 | 5 | 0 | 0 | 11 |
+| 🔵 performance | 0 | 4 | 2 | 0 | 0 | 6 |
+| ⚪ style | 0 | 0 | 32 | 0 | 7 | 39 |
+| **Total** | **0** | **10** | **40** | **0** | **7** | **57** |
 
-17 compiled files, 27 C/C++ sources and headers, 42 tracked files analysed.
+17 compiled files, 27 C/C++ sources and headers, 0 Python and 1 shell scripts, 42 tracked files analysed.
 
 ## Changes
 
@@ -57,11 +57,11 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [70](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [70](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
-| [70](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
-| [73](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/utils/calcsig.c#L73) | 🔴 error | cppcheck | `nullPointerArithmeticOutOfMemory` | If memory allocation fail: pointer addition with NULL pointer. |
-| [76](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/utils/calcsig.c#L76) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
+| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
+| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
+| [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L73) | 🔴 error | cppcheck | `nullPointerArithmeticOutOfMemory` | If memory allocation fail: pointer addition with NULL pointer. |
+| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L76) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
 
 </details>
 
@@ -69,16 +69,16 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the parameter 'key' is copied for each invocation but only used as a const reference; consider making it a const reference |
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'key' should be passed by const reference. |
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the parameter 'value' is copied for each invocation but only used as a const reference; consider making it a const reference |
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'value' should be passed by const reference. |
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L43) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [104](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L104) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
-| [164](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L164) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
-| [288](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L288) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [393](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L393) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
-| [400](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.cpp#L400) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the parameter 'key' is copied for each invocation but only used as a const reference; consider making it a const reference |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'key' should be passed by const reference. |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the parameter 'value' is copied for each invocation but only used as a const reference; consider making it a const reference |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'value' should be passed by const reference. |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L43) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [104](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L104) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
+| [164](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L164) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
+| [288](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L288) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [393](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L393) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
+| [400](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L400) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
 
 </details>
 
@@ -86,16 +86,16 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [62](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L62) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
-| [66](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L66) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'classParameter' can be declared as pointer to const |
-| [77](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L77) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [77](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L77) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
-| [201](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L201) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [216](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L216) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [229](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L229) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [242](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L242) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [252](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L252) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'P' can be declared as pointer to const |
-| [265](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist.cpp#L265) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'P' can be declared as pointer to const |
+| [62](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L62) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
+| [66](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L66) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'classParameter' can be declared as pointer to const |
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L77) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L77) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
+| [201](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L201) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [216](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L216) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [229](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L229) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [242](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L242) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [252](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L252) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'P' can be declared as pointer to const |
+| [265](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist.cpp#L265) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'P' can be declared as pointer to const |
 
 </details>
 
@@ -103,10 +103,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.h#L29) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'DirListDatumMark6::scanId' is not initialized in the constructor. |
-| [30](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.h#L30) | ⚪ style | cppcheck | `missingOverride` | The destructor '~DirListDatumMark6' overrides a destructor in a base class but is not marked with a 'override' specifier. |
-| [32](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.h#L32) | ⚪ style | cppcheck | `missingOverride` | The function 'getLength' overrides a function in a base class but is not marked with a 'override' specifier. |
-| [33](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark6.h#L33) | ⚪ style | cppcheck | `missingOverride` | The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.h#L29) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'DirListDatumMark6::scanId' is not initialized in the constructor. |
+| [30](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.h#L30) | ⚪ style | cppcheck | `missingOverride` | The destructor '~DirListDatumMark6' overrides a destructor in a base class but is not marked with a 'override' specifier. |
+| [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.h#L32) | ⚪ style | cppcheck | `missingOverride` | The function 'getLength' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [33](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.h#L33) | ⚪ style | cppcheck | `missingOverride` | The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. |
 
 </details>
 
@@ -114,10 +114,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [135](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/parse.cpp#L135) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
-| [137](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/parse.cpp#L137) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
-| [206](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/parse.cpp#L206) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
-| [217](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/parse.cpp#L217) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
+| [135](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L135) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
+| [137](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L137) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
+| [206](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L206) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
+| [217](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L217) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
 
 </details>
 
@@ -125,7 +125,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum.cpp#L39) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum.cpp#L39) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
 
 </details>
 
@@ -133,9 +133,9 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_exception.h#L37) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DirListException' has a constructor with 1 argument that is not explicit. |
-| [37](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_exception.h#L37) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | parameter 'msg' is passed by value and only copied once; consider moving it to avoid unnecessary copies |
-| [38](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_exception.h#L38) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | parameter 'msg' is passed by value and only copied once; consider moving it to avoid unnecessary copies |
+| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_exception.h#L37) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DirListException' has a constructor with 1 argument that is not explicit. |
+| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_exception.h#L37) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | parameter 'msg' is passed by value and only copied once; consider moving it to avoid unnecessary copies |
+| [38](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_exception.h#L38) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | parameter 'msg' is passed by value and only copied once; consider moving it to avoid unnecessary copies |
 
 </details>
 
@@ -143,14 +143,14 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L27) | ⚪ style | cppcheck | `noConstructor` | The class 'DirListDatumMark5' does not declare a constructor although it has private member variables which likely require initialization. |
-| [30](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L30) | ⚪ style | cppcheck | `missingOverride` | The destructor '~DirListDatumMark5' overrides a destructor in a base class but is not marked with a 'override' specifier. |
-| [30](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L30) | ⚪ style | cppcheck | `uselessOverride` | The destructor '~DirListDatumMark5' overrides a destructor in a base class but is identical to the overridden function |
-| [33](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L33) | ⚪ style | cppcheck | `missingOverride` | The function 'getLength' overrides a function in a base class but is not marked with a 'override' specifier. |
-| [39](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L39) | ⚪ style | cppcheck | `missingOverride` | The function 'getTracks' overrides a function in a base class but is not marked with a 'override' specifier. |
-| [41](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L41) | ⚪ style | cppcheck | `missingOverride` | The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. |
-| [42](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L42) | ⚪ style | cppcheck | `missingOverride` | The function 'getStartPointer' overrides a function in a base class but is not marked with a 'override' specifier. |
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_datum_mark5.h#L43) | ⚪ style | cppcheck | `missingOverride` | The function 'setFromTokens' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [27](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L27) | ⚪ style | cppcheck | `noConstructor` | The class 'DirListDatumMark5' does not declare a constructor although it has private member variables which likely require initialization. |
+| [30](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L30) | ⚪ style | cppcheck | `missingOverride` | The destructor '~DirListDatumMark5' overrides a destructor in a base class but is not marked with a 'override' specifier. |
+| [30](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L30) | ⚪ style | cppcheck | `uselessOverride` | The destructor '~DirListDatumMark5' overrides a destructor in a base class but is identical to the overridden function |
+| [33](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L33) | ⚪ style | cppcheck | `missingOverride` | The function 'getLength' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L39) | ⚪ style | cppcheck | `missingOverride` | The function 'getTracks' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L41) | ⚪ style | cppcheck | `missingOverride` | The function 'print' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L42) | ⚪ style | cppcheck | `missingOverride` | The function 'getStartPointer' overrides a function in a base class but is not marked with a 'override' specifier. |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark5.h#L43) | ⚪ style | cppcheck | `missingOverride` | The function 'setFromTokens' overrides a function in a base class but is not marked with a 'override' specifier. |
 
 </details>
 
@@ -158,10 +158,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [41](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/doc/newdir.tex#L41) | ⚪ style | typos | `typo` | `authoratative` should be `authoritative` |
-| [46](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/doc/newdir.tex#L46) | ⚪ style | typos | `typo` | `supercede` should be `supersede` |
-| [47](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/doc/newdir.tex#L47) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [74](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/doc/newdir.tex#L74) | ⚪ style | typos | `typo` | `compatibity` should be `compatibility` |
+| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/doc/newdir.tex#L41) | ⚪ style | typos | `typo` | `authoratative` should be `authoritative` |
+| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/doc/newdir.tex#L46) | ⚪ style | typos | `typo` | `supercede` should be `supersede` |
+| [47](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/doc/newdir.tex#L47) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| [74](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/doc/newdir.tex#L74) | ⚪ style | typos | `typo` | `compatibity` should be `compatibility` |
 
 </details>
 
@@ -169,10 +169,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [34](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/old_dirlist.cpp#L34) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
-| [121](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
-| [121](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
-| [131](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/old_dirlist.cpp#L131) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| [34](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L34) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
+| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
+| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
+| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L131) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
 
 </details>
 
@@ -180,8 +180,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_parameter.h#L31) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DirListParameter' has a constructor with 1 argument that is not explicit. |
-| [59](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/dirlist_parameter.h#L59) | ⚪ style | typos | `typo` | `diagnositic` should be `diagnostic` |
+| [31](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_parameter.h#L31) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DirListParameter' has a constructor with 1 argument that is not explicit. |
+| [59](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_parameter.h#L59) | ⚪ style | typos | `typo` | `diagnositic` should be `diagnostic` |
 
 </details>
 
@@ -189,7 +189,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [48](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/old_filelist.cpp#L48) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
+| [48](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_filelist.cpp#L48) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
 
 </details>
 
@@ -197,6 +197,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/libraries/dirlist/src/parse.h#L37) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
+| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.h#L37) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
 
 </details>

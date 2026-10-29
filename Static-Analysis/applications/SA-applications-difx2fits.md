@@ -3,18 +3,19 @@
 
 [Static Analysis](Static-Analysis) › applications › **difx2fits**
 
-Branch **dev** @ [`acd4155cfa`](https://github.com/difx/difx/commit/acd4155cfa0a58b1078c4d1f14322a941f0a0c50) (2026-10-20), analysed 2026-10-29.  
-Tools: clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | clang-tidy | cppcheck | typos | Total |
-|---|---:|---:|---:|---:|
-| 🟠 warning | 62 | 69 | 0 | 131 |
-| 🔵 performance | 5 | 0 | 0 | 5 |
-| 🟣 portability | 0 | 1 | 0 | 1 |
-| ⚪ style | 3 | 87 | 60 | 150 |
-| **Total** | **70** | **157** | **60** | **287** |
+| Severity | compiler | clang-tidy | cppcheck | ruff | typos | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 🔴 error | 0 | 0 | 0 | 2 | 0 | 2 |
+| 🟠 warning | 18 | 62 | 69 | 0 | 0 | 149 |
+| 🔵 performance | 0 | 5 | 0 | 0 | 0 | 5 |
+| 🟣 portability | 0 | 0 | 1 | 0 | 0 | 1 |
+| ⚪ style | 0 | 3 | 87 | 0 | 43 | 133 |
+| **Total** | **18** | **70** | **157** | **2** | **43** | **290** |
 
-29 compiled files, 39 C/C++ sources and headers, 56 tracked files analysed.
+29 compiled files, 39 C/C++ sources and headers, 7 Python and 0 shell scripts, 56 tracked files analysed.
 
 ## Changes
 
@@ -22,13 +23,16 @@ First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>32 distinct checks</summary>
+<details><summary>36 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| ruff | `F821` | 🔴 error | 2 |
 | cppcheck | `nullPointerOutOfMemory` | 🟠 warning | 55 |
 | clang-tidy | `bugprone-macro-parentheses` | 🟠 warning | 21 |
 | clang-tidy | `clang-analyzer-deadcode.DeadStores` | 🟠 warning | 12 |
+| compiler | `Wsign-compare` | 🟠 warning | 9 |
+| compiler | `Wcpp` | 🟠 warning | 8 |
 | cppcheck | `invalidscanf` | 🟠 warning | 7 |
 | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 🟠 warning | 7 |
 | clang-tidy | `bugprone-suspicious-string-compare` | 🟠 warning | 4 |
@@ -43,11 +47,12 @@ First analysed run on this branch; nothing to compare.
 | clang-tidy | `bugprone-incorrect-roundings` | 🟠 warning | 1 |
 | cppcheck | `nullPointerRedundantCheck` | 🟠 warning | 1 |
 | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | 🟠 warning | 1 |
+| compiler | `Waddress-of-packed-member` | 🟠 warning | 1 |
 | clang-tidy | `clang-analyzer-unix.Malloc` | 🟠 warning | 1 |
 | clang-tidy | `bugprone-integer-division` | 🟠 warning | 1 |
 | clang-tidy | `performance-type-promotion-in-math-fn` | 🔵 performance | 5 |
 | cppcheck | `invalidPrintfArgType_uint` | 🟣 portability | 1 |
-| typos | `typo` | ⚪ style | 60 |
+| typos | `typo` | ⚪ style | 43 |
 | cppcheck | `knownConditionTrueFalse` | ⚪ style | 36 |
 | cppcheck | `constVariablePointer` | ⚪ style | 17 |
 | cppcheck | `unreadVariable` | ⚪ style | 13 |
@@ -63,45 +68,104 @@ First analysed run on this branch; nothing to compare.
 
 ## By file
 
+<details><summary><code>applications/difx2fits/utils/makefits</code> — 2 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [335](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/utils/makefits#L335) | 🔴 error | ruff | `F821` | Undefined name `printf` |
+| [595](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/utils/makefits#L595) | 🔴 error | ruff | `F821` | Undefined name `fcFilesMissing` |
+
+</details>
+
 <details><summary><code>applications/difx2fits/src/sniffer.c</code> — 27 warning, 2 performance, 6 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [116](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L116) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'S' can be declared as pointer to const |
-| [129](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L129) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [130](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L130) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [131](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L131) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [132](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L132) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [133](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L133) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [138](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L138) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [139](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L139) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [141](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L141) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [144](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L144) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [144](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L144) | 🟠 warning | clang-tidy | `clang-analyzer-unix.MallocSizeof` | Result of 'malloc' is converted to a pointer of type 'fftw_complex \*\*\*', which is incompatible with sizeof operand type 'fftw_complex \*\*' |
-| [148](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L148) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [149](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L149) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [150](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L150) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [151](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L151) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [152](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L152) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
-| [177](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L177) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-| [279](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L279) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [279](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L279) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: log |
-| [291](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L291) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
-| [292](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L292) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
-| [307](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L307) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
-| [310](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L310) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
-| [713](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L713) | ⚪ style | cppcheck | `constParameter` | Parameter 'peak' can be declared as const array |
-| [736](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L736) | ⚪ style | cppcheck | `constParameter` | Parameter 'peak' can be declared as const array |
-| [1060](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [1060](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| [1060](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [1066](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1066) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| [1068](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1068) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [1068](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1068) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| [1246](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1246) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
-| [1246](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1246) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'atan2' promotes float to double |
-| [1573](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1573) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-| [1609](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/sniffer.c#L1609) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'bbc' shadows outer variable |
+| [116](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L116) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'S' can be declared as pointer to const |
+| [129](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L129) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [130](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L130) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L131) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [132](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L132) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [133](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L133) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [138](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L138) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [139](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L139) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [141](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L141) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [144](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L144) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [144](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L144) | 🟠 warning | clang-tidy | `clang-analyzer-unix.MallocSizeof` | Result of 'malloc' is converted to a pointer of type 'fftw_complex \*\*\*', which is incompatible with sizeof operand type 'fftw_complex \*\*' |
+| [148](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L148) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [149](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L149) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [150](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L150) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L151) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [152](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L152) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: A |
+| [177](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L177) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| [279](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L279) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [279](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L279) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: log |
+| [291](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L291) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
+| [292](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L292) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
+| [307](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L307) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
+| [310](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L310) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: S |
+| [713](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L713) | ⚪ style | cppcheck | `constParameter` | Parameter 'peak' can be declared as const array |
+| [736](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L736) | ⚪ style | cppcheck | `constParameter` | Parameter 'peak' can be declared as const array |
+| [1060](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [1060](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
+| [1060](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1060) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| [1066](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1066) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
+| [1068](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1068) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [1068](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1068) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
+| [1246](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1246) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
+| [1246](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1246) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'atan2' promotes float to double |
+| [1573](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1573) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| [1609](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/sniffer.c#L1609) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'bbc' shadows outer variable |
+
+</details>
+
+<details><summary><code>applications/difx2fits/src/fitsUV.c</code> — 17 warning, 26 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [36](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L36) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L37) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [38](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L38) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L73) | 🟠 warning | compiler | `Waddress-of-packed-member` | taking address of packed member of ‘struct UVrow’ may result in an unaligned pointer value |
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L77) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: here add a similar thing for gateId?" |
+| [144](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L144) | ⚪ style | typos | `typo` | `expresson` should be `expression` |
+| [208](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L208) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition '!dv-&gt;in' is always false |
+| [595](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L595) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [596](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L596) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [620](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L620) | ⚪ style | typos | `typo` | `polarizaiton` should be `polarization` |
+| [626](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L626) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [627](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L627) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'p' is never read |
+| [627](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L627) | ⚪ style | typos | `typo` | `intialize` should be `initialize` |
+| [628](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L628) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'p' is reassigned a value before the old one has been used. |
+| [636](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L636) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [638](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L638) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [642](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L642) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [644](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L644) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [647](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L647) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [651](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L651) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [655](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L655) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [659](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L659) | ⚪ style | typos | `typo` | `nd` should be `and` |
+| [692](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L692) | ⚪ style | typos | `typo` | `Auxilliary` should be `Auxiliary` |
+| [764](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L764) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [774](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L774) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘unsigned int’ |
+| [835](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L835) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
+| [848](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L848) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: look at sourceId in the record as a check" |
+| [849](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L849) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: look at configId in the record as a check" |
+| [999](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L999) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
+| [1261](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1261) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'job' can be declared as pointer to const |
+| [1486](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1486) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'DC' can be declared as pointer to const |
+| [1585](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1585) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'dvs' |
+| [1624](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1624) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'nFreq' results in a dereference of a null pointer (loaded from variable 'dv') |
+| [1839](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1839) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'v&lt;0' is always false |
+| [1848](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1848) | ⚪ style | cppcheck | `unreadVariable` | Variable 'S' is assigned a value that is never used. |
+| [1889](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1889) | ⚪ style | cppcheck | `unreadVariable` | Variable 'S' is assigned a value that is never used. |
+| [1895](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1895) | ⚪ style | cppcheck | `unreadVariable` | Variable 'B' is assigned a value that is never used. |
+| [1907](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.c#L1907) | ⚪ style | cppcheck | `unreadVariable` | Variable 'includeSourceIdList' is assigned a value that is never used. |
 
 </details>
 
@@ -109,65 +173,44 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [17](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [17](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [17](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [25](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L25) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [26](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L26) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [27](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L27) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [28](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L28) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [29](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L29) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [30](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L30) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [31](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L31) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [32](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L32) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [33](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.h#L33) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L17) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [25](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L25) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L26) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [27](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L27) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [28](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L28) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L29) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [30](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L30) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [31](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L31) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L32) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [33](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.h#L33) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsUV.c</code> — 12 warning, 27 style</summary>
+<details><summary><code>applications/difx2fits/src/difx2fits.c</code> — 12 warning, 6 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [36](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L36) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [37](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L37) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [38](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L38) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [39](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [40](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [41](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [99](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L99) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [144](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L144) | ⚪ style | typos | `typo` | `expresson` should be `expression` |
-| [208](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L208) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition '!dv-&gt;in' is always false |
-| [595](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L595) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [596](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L596) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [620](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L620) | ⚪ style | typos | `typo` | `polarizaiton` should be `polarization` |
-| [626](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L626) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [627](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L627) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'p' is never read |
-| [627](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L627) | ⚪ style | typos | `typo` | `intialize` should be `initialize` |
-| [628](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L628) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'p' is reassigned a value before the old one has been used. |
-| [636](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L636) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [638](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L638) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [642](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L642) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [644](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L644) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [647](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L647) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [651](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L651) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [655](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L655) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [659](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L659) | ⚪ style | typos | `typo` | `nd` should be `and` |
-| [692](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L692) | ⚪ style | typos | `typo` | `Auxilliary` should be `Auxiliary` |
-| [764](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L764) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [835](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L835) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
-| [999](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L999) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
-| [1261](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1261) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'job' can be declared as pointer to const |
-| [1486](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1486) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'DC' can be declared as pointer to const |
-| [1585](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1585) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'dvs' |
-| [1624](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1624) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'nFreq' results in a dereference of a null pointer (loaded from variable 'dv') |
-| [1839](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1839) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'v&lt;0' is always false |
-| [1848](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1848) | ⚪ style | cppcheck | `unreadVariable` | Variable 'S' is assigned a value that is never used. |
-| [1889](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1889) | ⚪ style | cppcheck | `unreadVariable` | Variable 'S' is assigned a value that is never used. |
-| [1895](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1895) | ⚪ style | cppcheck | `unreadVariable` | Variable 'B' is assigned a value that is never used. |
-| [1907](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.c#L1907) | ⚪ style | cppcheck | `unreadVariable` | Variable 'includeSourceIdList' is assigned a value that is never used. |
+| [197](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L197) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
+| [198](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L198) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
+| [199](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L199) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
+| [200](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L200) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
+| [201](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L201) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
+| [268](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L268) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘rlim_t’ {aka ‘long unsigned int’} |
+| [528](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L528) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts-&gt;includeSourceList |
+| [539](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L539) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'token' can be declared as pointer to const |
+| [1182](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1182) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1209](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1209) | ⚪ style | cppcheck | `shadowArgument` | Local variable 'n' shadows outer argument |
+| [1318](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1318) | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition '!D' is redundant or there is possible null pointer dereference: D. |
+| [1325](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1325) | ⚪ style | cppcheck | `unreadVariable` | Variable 'D1' is assigned a value that is never used. |
+| [1325](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1325) | ⚪ style | cppcheck | `unreadVariable` | Variable 'D2' is assigned a value that is never used. |
+| [1386](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1386) | ⚪ style | typos | `typo` | `ather` should be `other` |
+| [1395](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1395) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
+| [1420](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1420) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
+| [1459](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1459) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: multi-setup input would overwrite previously generated FITS, make tidier fix than a rename" |
+| [1560](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.c#L1560) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'n' shadows outer variable |
 
 </details>
 
@@ -175,73 +218,69 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L43) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [46](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L46) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [47](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L47) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [48](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L48) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [49](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L49) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [50](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L50) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [52](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L52) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [53](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L53) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [55](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L55) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [58](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L58) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [59](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L59) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
-| [111](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/jobmatrix.c#L111) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jobList |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L43) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L46) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [47](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L47) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [48](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L48) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [49](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L49) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [50](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L50) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [52](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L52) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L53) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [55](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L55) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [58](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L58) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [59](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L59) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jm |
+| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/jobmatrix.c#L111) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: jobList |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsPH.c</code> — 10 warning, 2 performance, 10 style</summary>
+<details><summary><code>applications/difx2fits/src/fitsPH.c</code> — 11 warning, 2 performance, 9 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [209](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L209) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [446](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L446) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'n' is never read |
-| [446](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L446) | ⚪ style | cppcheck | `unreadVariable` | Variable 'n' is assigned a value that is never used. |
-| [858](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L858) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
-| [858](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L858) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
-| [979](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L979) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [1068](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1068) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [1068](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1068) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv_cable' can be declared as pointer to const |
-| [1103](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1103) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'scanId' is never read |
-| [1125](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1125) | 🟠 warning | clang-tidy | `clang-analyzer-unix.MallocSizeof` | Result of 'calloc' is converted to a pointer of type 'char \*', which is incompatible with sizeof operand type 'char \*\*' |
-| [1243](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1243) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [1244](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1244) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [1370](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1370) | ⚪ style | typos | `typo` | `orer` should be `order` |
-| [1371](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1371) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [1448](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1448) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [1451](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1451) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [1451](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1451) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
-| [1453](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1453) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [1543](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1543) | ⚪ style | clang-tidy | `readability-misleading-indentation` | misleading indentation: statement is indented too deeply |
-| [1556](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1556) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strcmp' is called without explicitly comparing result |
-| [1646](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1646) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'scan' can be declared as pointer to const |
-| [1760](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsPH.c#L1760) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strcmp' is called without explicitly comparing result |
+| [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L32) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: even this could be too small!" |
+| [209](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L209) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [446](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L446) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'n' is never read |
+| [446](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L446) | ⚪ style | cppcheck | `unreadVariable` | Variable 'n' is assigned a value that is never used. |
+| [858](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L858) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
+| [858](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L858) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
+| [979](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L979) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| [1068](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1068) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [1068](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1068) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv_cable' can be declared as pointer to const |
+| [1103](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1103) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'scanId' is never read |
+| [1125](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1125) | 🟠 warning | clang-tidy | `clang-analyzer-unix.MallocSizeof` | Result of 'calloc' is converted to a pointer of type 'char \*', which is incompatible with sizeof operand type 'char \*\*' |
+| [1243](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1243) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| [1244](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1244) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| [1370](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1370) | ⚪ style | typos | `typo` | `orer` should be `order` |
+| [1371](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1371) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [1448](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1448) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [1451](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1451) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [1451](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1451) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
+| [1543](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1543) | ⚪ style | clang-tidy | `readability-misleading-indentation` | misleading indentation: statement is indented too deeply |
+| [1556](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1556) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strcmp' is called without explicitly comparing result |
+| [1646](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1646) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'scan' can be declared as pointer to const |
+| [1760](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsPH.c#L1760) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strcmp' is called without explicitly comparing result |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/difx2fits.c</code> — 10 warning, 9 style</summary>
+<details><summary><code>applications/difx2fits/src/util.c</code> — 11 warning, 4 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [197](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L197) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
-| [198](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L198) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
-| [199](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L199) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
-| [200](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L200) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
-| [201](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L201) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts |
-| [528](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L528) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: opts-&gt;includeSourceList |
-| [539](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L539) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'token' can be declared as pointer to const |
-| [647](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L647) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [657](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L657) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [665](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L665) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [1182](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1182) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1209](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1209) | ⚪ style | cppcheck | `shadowArgument` | Local variable 'n' shadows outer argument |
-| [1318](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1318) | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition '!D' is redundant or there is possible null pointer dereference: D. |
-| [1325](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1325) | ⚪ style | cppcheck | `unreadVariable` | Variable 'D1' is assigned a value that is never used. |
-| [1325](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1325) | ⚪ style | cppcheck | `unreadVariable` | Variable 'D2' is assigned a value that is never used. |
-| [1386](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1386) | ⚪ style | typos | `typo` | `ather` should be `other` |
-| [1395](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1395) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
-| [1420](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1420) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
-| [1560](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.c#L1560) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'n' shadows outer variable |
+| [84](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L84) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+| [128](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L128) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'str' can be declared as pointer to const |
+| [139](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L139) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+| [148](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L148) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [149](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L149) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [153](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L153) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [156](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L156) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+| [158](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L158) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [159](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L159) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [167](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L167) | ⚪ style | typos | `typo` | `Generage` should be `Generate` |
+| [182](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L182) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'str' can be declared as pointer to const |
+| [206](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L206) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L212) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
+| [240](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/util.c#L240) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
 
 </details>
 
@@ -249,41 +288,15 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [72](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L72) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [77](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L77) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [79](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L79) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'calloc' |
-| [81](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L81) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
-| [82](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L82) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
-| [83](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L83) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
-| [88](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L88) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [99](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L99) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [105](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/bandpass.c#L105) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'gain') results in a null pointer dereference |
-
-</details>
-
-<details><summary><code>applications/difx2fits/src/util.c</code> — 8 warning, 11 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [78](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L78) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [84](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L84) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [128](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L128) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'str' can be declared as pointer to const |
-| [132](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L132) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [137](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L137) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [139](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L139) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [148](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L148) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [149](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L149) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [153](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L153) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [153](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L153) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [156](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L156) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [158](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L158) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [159](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L159) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [167](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L167) | ⚪ style | typos | `typo` | `Generage` should be `Generate` |
-| [182](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L182) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'str' can be declared as pointer to const |
-| [206](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L206) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
-| [212](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [212](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L212) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
-| [240](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/util.c#L240) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: strarr |
+| [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L72) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L77) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| [79](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L79) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'calloc' |
+| [81](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L81) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
+| [82](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L82) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
+| [83](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L83) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: B |
+| [88](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L88) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [99](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L99) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [105](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/bandpass.c#L105) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'gain') results in a null pointer dereference |
 
 </details>
 
@@ -291,17 +304,17 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L43) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| [46](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L46) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| [48](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L48) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| [49](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L49) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| [52](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L52) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [93](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L93) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [97](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [98](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L98) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [101](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L101) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'fgets' |
-| [110](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L110) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [145](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/delaycal.c#L145) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'delay') results in a null pointer dereference |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L43) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
+| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L46) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
+| [48](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L48) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
+| [49](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L49) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
+| [52](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L52) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L93) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| [97](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [98](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L98) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [101](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L101) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'fgets' |
+| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L110) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [145](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/delaycal.c#L145) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'delay') results in a null pointer dereference |
 
 </details>
 
@@ -309,66 +322,89 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [84](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L84) | ⚪ style | typos | `typo` | `oepn` should be `open` |
-| [162](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L162) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"XTENSION","TABLE","FITS ASCII Table Extension")==-1' is always false |
-| [165](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L165) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"BITPIX",8,"")==-1' is always false |
-| [168](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L168) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS",2,"")==-1' is always false |
-| [171](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L171) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS1",row_bytes,"")==-1' is always false |
-| [177](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L177) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",0,"\[number of rows is initially zero\]")==-1' is always false |
-| [180](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L180) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"PCOUNT",0,"")==-1' is always false |
-| [183](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L183) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"GCOUNT",1,"")==-1' is always false |
-| [186](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L186) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"EXTNAME",extname,"")==-1' is always false |
-| [189](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L189) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"TFIELDS",num_col,"")==-1' is always false |
-| [192](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L192) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"",separator)==-1' is always false |
-| [198](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L198) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"","")==-1' is always false |
-| [203](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L203) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_name,columns\[i\].p_comment)==-1' is always false |
-| [208](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L208) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_format,"")==-1' is always false |
-| [215](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L215) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_units,"")==-1' is always false |
-| [220](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L220) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"",separator)==-1' is always false |
-| [269](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L269) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"XTENSION","BINTABLE","FITS Binary Table Extension")==-1' is always false |
-| [272](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L272) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"BITPIX",8,"")==-1' is always false |
-| [275](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L275) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS",2,"")==-1' is always false |
-| [278](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L278) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS1",row_bytes,"")==-1' is always false |
-| [284](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L284) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",0,"\[number of rows is initially zero\]")==-1' is always false |
-| [287](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L287) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"PCOUNT",0,"")==-1' is always false |
-| [290](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L290) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"GCOUNT",1,"")==-1' is always false |
-| [293](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L293) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"TFIELDS",num_col,"")==-1' is always false |
-| [296](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L296) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"EXTNAME",extname,"")==-1' is always false |
-| [299](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L299) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"EXTVER",extver,"")==-1' is always false |
-| [307](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L307) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_name,columns\[i\].p_comment)==-1' is always false |
-| [312](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L312) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_repeat_type,"")==-1' is always false |
-| [319](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L319) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_units,"")==-1' is always false |
-| [345](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L345) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,dataSize,p_data)==-1' is always false |
-| [362](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L362) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,pFile-&gt;row_bytes,row)==-1' is always false |
-| [487](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L487) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"","")==-1' is always false |
-| [511](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L511) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'pad!=0' is always true |
-| [515](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L515) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,pad,zero)==-1' is always false |
-| [544](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L544) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",pFile-&gt;rows_written,"")!=0' is always false |
-| [652](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L652) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [657](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L657) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [660](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L660) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [665](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L665) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [668](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L668) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [671](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L671) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
-| [674](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fits.c#L674) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [84](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L84) | ⚪ style | typos | `typo` | `oepn` should be `open` |
+| [162](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L162) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"XTENSION","TABLE","FITS ASCII Table Extension")==-1' is always false |
+| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L165) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"BITPIX",8,"")==-1' is always false |
+| [168](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L168) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS",2,"")==-1' is always false |
+| [171](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L171) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS1",row_bytes,"")==-1' is always false |
+| [177](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L177) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",0,"\[number of rows is initially zero\]")==-1' is always false |
+| [180](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L180) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"PCOUNT",0,"")==-1' is always false |
+| [183](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L183) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"GCOUNT",1,"")==-1' is always false |
+| [186](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L186) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"EXTNAME",extname,"")==-1' is always false |
+| [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L189) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"TFIELDS",num_col,"")==-1' is always false |
+| [192](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L192) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"",separator)==-1' is always false |
+| [198](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L198) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"","")==-1' is always false |
+| [203](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L203) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_name,columns\[i\].p_comment)==-1' is always false |
+| [208](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L208) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_format,"")==-1' is always false |
+| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L215) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_units,"")==-1' is always false |
+| [220](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L220) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"",separator)==-1' is always false |
+| [269](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L269) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"XTENSION","BINTABLE","FITS Binary Table Extension")==-1' is always false |
+| [272](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L272) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"BITPIX",8,"")==-1' is always false |
+| [275](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L275) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS",2,"")==-1' is always false |
+| [278](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L278) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS1",row_bytes,"")==-1' is always false |
+| [284](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L284) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",0,"\[number of rows is initially zero\]")==-1' is always false |
+| [287](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L287) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"PCOUNT",0,"")==-1' is always false |
+| [290](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L290) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"GCOUNT",1,"")==-1' is always false |
+| [293](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L293) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"TFIELDS",num_col,"")==-1' is always false |
+| [296](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L296) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,"EXTNAME",extname,"")==-1' is always false |
+| [299](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L299) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"EXTVER",extver,"")==-1' is always false |
+| [307](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L307) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_name,columns\[i\].p_comment)==-1' is always false |
+| [312](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L312) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_repeat_type,"")==-1' is always false |
+| [319](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L319) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteString(pFile,keyword,columns\[i\].p_units,"")==-1' is always false |
+| [345](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L345) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,dataSize,p_data)==-1' is always false |
+| [362](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L362) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,pFile-&gt;row_bytes,row)==-1' is always false |
+| [487](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L487) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteComment(pFile,"","")==-1' is always false |
+| [511](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L511) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'pad!=0' is always true |
+| [515](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L515) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteData(pFile,pad,zero)==-1' is always false |
+| [544](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L544) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'fitsWriteInteger(pFile,"NAXIS2",pFile-&gt;rows_written,"")!=0' is always false |
+| [652](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L652) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [657](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L657) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [660](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L660) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [665](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L665) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [668](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L668) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [671](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L671) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
+| [674](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fits.c#L674) | 🟠 warning | clang-tidy | `bugprone-signed-char-misuse,cert-str34-c` | 'signed char' to 'int' conversion; consider casting to 'unsigned char' first. |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsTS.c</code> — 6 warning, 5 style</summary>
+<details><summary><code>applications/difx2fits/src/fitsTS.c</code> — 6 warning, 4 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [93](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L93) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'n' is never read |
-| [93](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L93) | ⚪ style | cppcheck | `unreadVariable` | Variable 'n' is assigned a value that is never used. |
-| [93](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L93) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [338](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L338) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [367](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L367) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [369](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L369) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [590](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L590) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [655](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L655) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [699](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L699) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '&gt;' is a garbage value |
-| [962](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L962) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nRec' is never read |
-| [962](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsTS.c#L962) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nRec' is assigned a value that is never used. |
+| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L93) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'n' is never read |
+| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L93) | ⚪ style | cppcheck | `unreadVariable` | Variable 'n' is assigned a value that is never used. |
+| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L93) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [338](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L338) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [367](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L367) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [590](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L590) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| [655](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L655) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [699](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L699) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '&gt;' is a garbage value |
+| [962](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L962) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nRec' is never read |
+| [962](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsTS.c#L962) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nRec' is assigned a value that is never used. |
+
+</details>
+
+<details><summary><code>applications/difx2fits/src/fitsHeader.c</code> — 4 warning</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [35](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsHeader.c#L35) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+| [64](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsHeader.c#L64) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [104](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsHeader.c#L104) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fileStart |
+| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsHeader.c#L111) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+
+</details>
+
+<details><summary><code>applications/difx2fits/src/fitsFL.c</code> — 3 warning, 3 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L53) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'line' can be declared as pointer to const |
+| [57](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L57) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [107](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L107) | ⚪ style | typos | `typo` | `RANAGE` should be `RANGE` |
+| [127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L127) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: only one configId supported here" |
+| [145](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L145) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [328](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFL.c#L328) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: only one configId supported here" |
 
 </details>
 
@@ -376,22 +412,21 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [38](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsWR.c#L38) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [71](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsWR.c#L71) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| [252](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsWR.c#L252) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fitsbuf |
-| [301](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsWR.c#L301) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nRec' is never read |
-| [301](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsWR.c#L301) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nRec' is assigned a value that is never used. |
+| [38](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsWR.c#L38) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [71](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsWR.c#L71) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [252](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsWR.c#L252) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fitsbuf |
+| [301](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsWR.c#L301) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nRec' is never read |
+| [301](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsWR.c#L301) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nRec' is assigned a value that is never used. |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsHeader.c</code> — 2 warning, 2 style</summary>
+<details><summary><code>applications/difx2fits/src/fitsSU.c</code> — 2 warning, 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [35](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsHeader.c#L35) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [64](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsHeader.c#L64) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [104](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsHeader.c#L104) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fileStart |
-| [111](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsHeader.c#L111) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
+| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsSU.c#L26) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: implement RAOBS and DECOBS columns" |
+| [134](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsSU.c#L134) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fitsSource |
+| [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsSU.c#L193) | ⚪ style | typos | `typo` | `nubmers` should be `numbers` |
 
 </details>
 
@@ -399,41 +434,28 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [52](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/snifferoptions.c#L52) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sOpts |
-| [53](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/snifferoptions.c#L53) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sOpts |
+| [52](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/snifferoptions.c#L52) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sOpts |
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/snifferoptions.c#L53) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sOpts |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsFL.c</code> — 1 warning, 3 style</summary>
+<details><summary><code>applications/difx2fits/src/fitsGN.c</code> — 1 warning, 1 performance, 1 portability, 2 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [53](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsFL.c#L53) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'line' can be declared as pointer to const |
-| [57](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsFL.c#L57) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [107](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsFL.c#L107) | ⚪ style | typos | `typo` | `RANAGE` should be `RANGE` |
-| [145](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsFL.c#L145) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGN.c#L126) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
+| [415](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGN.c#L415) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ |
+| [527](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGN.c#L527) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'path' can be declared as pointer to const |
+| [678](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGN.c#L678) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
+| [743](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGN.c#L743) | ⚪ style | cppcheck | `unreadVariable` | Variable 'freqId1' is assigned a value that is never used. |
 
 </details>
 
-<details><summary><code>applications/difx2fits/src/fitsSU.c</code> — 1 warning, 1 style</summary>
+<details><summary><code>applications/difx2fits/src/fitsAG.c</code> — 1 warning</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [134](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsSU.c#L134) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fitsSource |
-| [193](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsSU.c#L193) | ⚪ style | typos | `typo` | `nubmers` should be `numbers` |
-
-</details>
-
-<details><summary><code>applications/difx2fits/src/fitsGN.c</code> — 1 performance, 1 portability, 4 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [126](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L126) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
-| [527](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L527) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'path' can be declared as pointer to const |
-| [559](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L559) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [566](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L566) | ⚪ style | typos | `typo` | `pathc` should be `patch` |
-| [678](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L678) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| [743](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGN.c#L743) | ⚪ style | cppcheck | `unreadVariable` | Variable 'freqId1' is assigned a value that is never used. |
+| [179](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsAG.c#L179) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘enum AntennaMountType’ |
 
 </details>
 
@@ -441,12 +463,12 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L16) | ⚪ style | typos | `typo` | `diagostic` should be `diagnostic` |
-| [48](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L48) | ⚪ style | typos | `typo` | `corections` should be `corrections` |
-| [101](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L101) | ⚪ style | typos | `typo` | `additinal` should be `additional` |
-| [175](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L175) | ⚪ style | typos | `typo` | `ususally` should be `usually` |
-| [177](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L177) | ⚪ style | typos | `typo` | `witn` should be `with` |
-| [215](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/ChangeLog#L215) | ⚪ style | typos | `typo` | `compromized` should be `compromised` |
+| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L16) | ⚪ style | typos | `typo` | `diagostic` should be `diagnostic` |
+| [48](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L48) | ⚪ style | typos | `typo` | `corections` should be `corrections` |
+| [101](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L101) | ⚪ style | typos | `typo` | `additinal` should be `additional` |
+| [175](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L175) | ⚪ style | typos | `typo` | `ususally` should be `usually` |
+| [177](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L177) | ⚪ style | typos | `typo` | `witn` should be `with` |
+| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/ChangeLog#L215) | ⚪ style | typos | `typo` | `compromized` should be `compromised` |
 
 </details>
 
@@ -454,11 +476,11 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/time2str.c#L43) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'pFormat' can be declared as pointer to const |
-| [43](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/time2str.c#L43) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
-| [118](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/time2str.c#L118) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
-| [136](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/time2str.c#L136) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'pFormat' can be declared as pointer to const |
-| [136](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/time2str.c#L136) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/time2str.c#L43) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'pFormat' can be declared as pointer to const |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/time2str.c#L43) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
+| [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/time2str.c#L118) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
+| [136](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/time2str.c#L136) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'pFormat' can be declared as pointer to const |
+| [136](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/time2str.c#L136) | ⚪ style | typos | `typo` | `specifing` should be `specifying` |
 
 </details>
 
@@ -466,10 +488,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [57](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/doc/plotpcal.txt#L57) | ⚪ style | typos | `typo` | `orderd` should be `ordered` |
-| [69](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/doc/plotpcal.txt#L69) | ⚪ style | typos | `typo` | `inceasing` should be `increasing, unceasing, incensing` |
-| [126](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/doc/plotpcal.txt#L126) | ⚪ style | typos | `typo` | `thay` should be `they, that` |
-| [190](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/doc/plotpcal.txt#L190) | ⚪ style | typos | `typo` | `problably` should be `probably` |
+| [57](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/doc/plotpcal.txt#L57) | ⚪ style | typos | `typo` | `orderd` should be `ordered` |
+| [69](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/doc/plotpcal.txt#L69) | ⚪ style | typos | `typo` | `inceasing` should be `increasing, unceasing, incensing` |
+| [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/doc/plotpcal.txt#L126) | ⚪ style | typos | `typo` | `thay` should be `they, that` |
+| [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/doc/plotpcal.txt#L190) | ⚪ style | typos | `typo` | `problably` should be `probably` |
 
 </details>
 
@@ -477,9 +499,9 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [84](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/utils/plotpcal2#L84) | ⚪ style | typos | `typo` | `orderd` should be `ordered` |
-| [96](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/utils/plotpcal2#L96) | ⚪ style | typos | `typo` | `inceasing` should be `increasing, unceasing, incensing` |
-| [150](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/utils/plotpcal2#L150) | ⚪ style | typos | `typo` | `thay` should be `they, that` |
+| [84](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/utils/plotpcal2#L84) | ⚪ style | typos | `typo` | `orderd` should be `ordered` |
+| [96](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/utils/plotpcal2#L96) | ⚪ style | typos | `typo` | `inceasing` should be `increasing, unceasing, incensing` |
+| [150](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/utils/plotpcal2#L150) | ⚪ style | typos | `typo` | `thay` should be `they, that` |
 
 </details>
 
@@ -487,8 +509,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsCT.c#L46) | ⚪ style | typos | `typo` | `PRECESS` should be `PROCESS` |
-| [144](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsCT.c#L144) | ⚪ style | typos | `typo` | `PRECESS` should be `PROCESS` |
+| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsCT.c#L46) | ⚪ style | typos | `typo` | `PRECESS` should be `PROCESS` |
+| [144](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsCT.c#L144) | ⚪ style | typos | `typo` | `PRECESS` should be `PROCESS` |
 
 </details>
 
@@ -496,8 +518,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [26](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGD.c#L26) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'p_fits_keys' can be declared as pointer to const |
-| [26](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGD.c#L26) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'out' can be declared as pointer to const |
+| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGD.c#L26) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'p_fits_keys' can be declared as pointer to const |
+| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGD.c#L26) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'out' can be declared as pointer to const |
 
 </details>
 
@@ -505,8 +527,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [6](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/ymd2mjd.c#L6) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
-| [7](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/ymd2mjd.c#L7) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
+| [6](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/ymd2mjd.c#L6) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
+| [7](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/ymd2mjd.c#L7) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
 
 </details>
 
@@ -514,7 +536,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/README#L20) | ⚪ style | typos | `typo` | `interpretted` should be `interpreted` |
+| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/README#L20) | ⚪ style | typos | `typo` | `interpretted` should be `interpreted` |
 
 </details>
 
@@ -522,7 +544,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/difx2fits.h#L31) | ⚪ style | typos | `typo` | `secons` should be `second, seconds` |
+| [31](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/difx2fits.h#L31) | ⚪ style | typos | `typo` | `secons` should be `second, seconds` |
 
 </details>
 
@@ -530,7 +552,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [86](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsFR.c#L86) | ⚪ style | cppcheck | `unreadVariable` | Variable 'freqId1' is assigned a value that is never used. |
+| [86](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsFR.c#L86) | ⚪ style | cppcheck | `unreadVariable` | Variable 'freqId1' is assigned a value that is never used. |
 
 </details>
 
@@ -538,7 +560,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [77](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsGM.c#L77) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsGM.c#L77) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
 
 </details>
 
@@ -546,7 +568,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [173](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsMC.c#L173) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'da' can be declared as pointer to const |
+| [173](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsMC.c#L173) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'da' can be declared as pointer to const |
 
 </details>
 
@@ -554,7 +576,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [33](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsSO.c#L33) | ⚪ style | typos | `typo` | `velcity` should be `velocity` |
+| [33](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsSO.c#L33) | ⚪ style | typos | `typo` | `velcity` should be `velocity` |
 
 </details>
 
@@ -562,7 +584,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [42](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/fitsUV.h#L42) | ⚪ style | typos | `typo` | `properies` should be `properties` |
+| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/fitsUV.h#L42) | ⚪ style | typos | `typo` | `properies` should be `properties` |
 
 </details>
 
@@ -570,6 +592,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/acd4155cfa0a58b1078c4d1f14322a941f0a0c50/applications/difx2fits/src/mjd2str.c#L31) | ⚪ style | cppcheck | `constVariable` | Variable 'monlist' can be declared as const array |
+| [31](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difx2fits/src/mjd2str.c#L31) | ⚪ style | cppcheck | `constVariable` | Variable 'monlist' can be declared as const array |
 
 </details>
