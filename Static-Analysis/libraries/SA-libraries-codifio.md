@@ -3,285 +3,220 @@
 
 [Static Analysis](Static-Analysis) › libraries › **codifio**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
-Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
+Tools: typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|
-| 🟠 warning | 9 | 43 | 8 | 0 | 60 |
-| ⚪ style | 31 | 0 | 57 | 7 | 95 |
-| **Total** | **40** | **43** | **65** | **7** | **155** |
+| Severity | typos | Total |
+|---|---:|---:|
+| ⚪ style | 7 | 7 |
+| **Total** | **7** | **7** |
 
 10 compiled files, 12 C/C++ sources and headers, 0 Python and 1 shell scripts, 21 tracked files analysed.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (148)
+
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| libraries/codifio/src/codifio.c | [34](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L34) | ⚪ style | cppcheck | `constParameter` | Parameter 'stationid' can be declared as const array |
+| libraries/codifio/src/codifio.c | [141](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L141) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
+| libraries/codifio/src/codifio.c | [162](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L162) | ⚪ style | cppcheck | `truncLongCastAssignment` | int result is assigned to long variable. If the variable is long to avoid loss of information, then you have loss of information. |
+| libraries/codifio/src/codifio.c | [172](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L172) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| libraries/codifio/src/codifio.c | [174](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L174) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| libraries/codifio/src/codifio.h | [90](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.h#L90) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'c' can be declared as pointer to const |
+| libraries/codifio/src/codifio.h | [114](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.h#L114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
+| libraries/codifio/src/dateutils.c | [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/dateutils.c#L40) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
+| libraries/codifio/src/dateutils.c | [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/dateutils.c#L41) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
+| libraries/codifio/utils/codifSplitChan.c | [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codifSplitChan.c | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codifSplitChan.c | [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L68) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘rate’ |
+| libraries/codifio/utils/codifSplitChan.c | [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L68) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: rate |
+| libraries/codifio/utils/codifSplitChan.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘nextract’ |
+| libraries/codifio/utils/codifSplitChan.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘sock’ |
+| libraries/codifio/utils/codifSplitChan.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nextract' is assigned a value that is never used. |
+| libraries/codifio/utils/codifSplitChan.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: sock |
+| libraries/codifio/utils/codifSplitChan.c | [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L72) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘ftmp’ |
+| libraries/codifio/utils/codifSplitChan.c | [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L72) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: ftmp |
+| libraries/codifio/utils/codifSplitChan.c | [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L73) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
+| libraries/codifio/utils/codifSplitChan.c | [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L76) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'extptr' can be declared as pointer to const |
+| libraries/codifio/utils/codifSplitChan.c | [78](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L78) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘totalsent’ |
+| libraries/codifio/utils/codifSplitChan.c | [78](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L78) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: totalsent |
+| libraries/codifio/utils/codifSplitChan.c | [95](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L95) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
+| libraries/codifio/utils/codifSplitChan.c | [128](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L128) ↳ [127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L127 "Assignment 'outdir=strdup(optarg)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: outdir |
+| libraries/codifio/utils/codifSplitChan.c | [134](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L134) ↳ [127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L127 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'outdir' |
+| libraries/codifio/utils/codifSplitChan.c | [161](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L161) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
+| libraries/codifio/utils/codifSplitChan.c | [265](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L265) ↳ [255](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L255 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf' |
+| libraries/codifio/utils/codifSplitChan.c | [278](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L278) ↳ [269](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L269 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'obuf' |
+| libraries/codifio/utils/codifSplitChan.c | [285](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L285) ↳ [276](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L276 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'pout' |
+| libraries/codifio/utils/codifSplitChan.c | [376](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L376) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘unsigned int’ |
+| libraries/codifio/utils/codifSplitChan.c | [384](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L384) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘uint64_t’ {aka ‘long unsigned int’} |
+| libraries/codifio/utils/codifSplitChan.c | [438](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L438) ↳ [146](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L146 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'header' |
+| libraries/codifio/utils/codifSplitChan.c | [438](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L438) ↳ [283](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L283 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'outfile' |
+| libraries/codifio/utils/codifSplitChan.c | [447](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L447) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/codifio/utils/codifSplitChan.c | [471](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L471) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'in32' can be declared as pointer to const |
+| libraries/codifio/utils/codif_clip.c | [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_clip.c | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_clip.c | [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L42) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘nchan’ set but not used |
+| libraries/codifio/utils/codif_clip.c | [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L42) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘isComplex’ set but not used |
+| libraries/codifio/utils/codif_clip.c | [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L43) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'output_dir' can be declared as pointer to const |
+| libraries/codifio/utils/codif_clip.c | [113](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L113) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nchan' is never read |
+| libraries/codifio/utils/codif_clip.c | [115](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L115) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'isComplex' is never read |
+| libraries/codifio/utils/codif_dsb2ssb.c | [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_dsb2ssb.c | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_dsb2ssb.c | [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L42) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'output_dir' can be declared as pointer to const |
+| libraries/codifio/utils/codif_dumpheaders.c | [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L46) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_dumpheaders.c | [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L109) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘timestr’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L109) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: timestr |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘threadIndex’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘fileIndex’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘skip’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: threadIndex |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: fileIndex |
+| libraries/codifio/utils/codif_dumpheaders.c | [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: skip |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘valid’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘period’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisthread’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisgroup’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unreadVariable` | Variable 'thisthread' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unreadVariable` | Variable 'thisgroup' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: valid |
+| libraries/codifio/utils/codif_dumpheaders.c | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: period |
+| libraries/codifio/utils/codif_dumpheaders.c | [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L117) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘filetime’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L117) | ⚪ style | cppcheck | `unreadVariable` | Variable 'filetime' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_dumpheaders.c | [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘cheader’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'cheader' can be declared as pointer to const |
+| libraries/codifio/utils/codif_dumpheaders.c | [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | cppcheck | `unreadVariable` | Variable 'cheader' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_dumpheaders.c | [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘s16’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘cdata’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: s16 |
+| libraries/codifio/utils/codif_dumpheaders.c | [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: cdata |
+| libraries/codifio/utils/codif_dumpheaders.c | [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘i64’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘o64’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: i64 |
+| libraries/codifio/utils/codif_dumpheaders.c | [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: o64 |
+| libraries/codifio/utils/codif_dumpheaders.c | [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L121) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘s8’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L121) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: s8 |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastseconds’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastframe’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisframe’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisseconds’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesperperiod’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: lastseconds |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: lastframe |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: thisframe |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: thisseconds |
+| libraries/codifio/utils/codif_dumpheaders.c | [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: framesperperiod |
+| libraries/codifio/utils/codif_dumpheaders.c | [125](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L125) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ip' can be declared as pointer to const |
+| libraries/codifio/utils/codif_dumpheaders.c | [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L126) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'multicastGroup' can be declared as pointer to const |
+| libraries/codifio/utils/codif_dumpheaders.c | [129](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L129) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘verbose’ set but not used |
+| libraries/codifio/utils/codif_dumpheaders.c | [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L189) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'verbose' is never read |
+| libraries/codifio/utils/codif_dumpheaders.c | [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L185 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'filename' |
+| libraries/codifio/utils/codif_dumpheaders.c | [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [177](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L177 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'ip' |
+| libraries/codifio/utils/codif_dumpheaders.c | [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [181](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L181 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'multicastGroup' |
+| libraries/codifio/utils/codif_dumpheaders.c | [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L215) ↳ [211](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L211 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'filename' |
+| libraries/codifio/utils/codif_dumpheaders.c | [243](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L243) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘first’ |
+| libraries/codifio/utils/codif_dumpheaders.c | [243](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L243) | ⚪ style | cppcheck | `unreadVariable` | Variable 'first' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_dumpheaders.c | [280](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L280) | 🟠 warning | compiler | `Wcpp` | #warning the logic of the following statement is poor: nfile is always 0 and ofile is not an array |
+| libraries/codifio/utils/codif_dumpheaders.c | [296](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L296) | 🟠 warning | compiler | `Wcpp` | #warning the logic of the following statement is poor: nfile is always 0 and ofile is not an array |
+| libraries/codifio/utils/codif_dumpheaders.c | [376](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L376) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'gettimeofday' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/codifio/utils/codif_dumpheaders.c | [385](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L385) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'printf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/codifio/utils/codif_dumpheaders.c | [385](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L385) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_merge.c | [74](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L74) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/codifio/utils/codif_merge.c | [94](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L94) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'getCODIFHeaderBytes(ha)!=getCODIFHeaderBytes(hb)' is always false |
+| libraries/codifio/utils/codif_merge.c | [174](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L174) ↳ [171](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L171 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/codifio/utils/codif_merge.c | [175](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L175) ↳ [170](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L170 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/codifio/utils/codif_merge.c | [182](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L182) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'printf' |
+| libraries/codifio/utils/codif_merge.c | [192](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L192) ↳ [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L189 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf_a' |
+| libraries/codifio/utils/codif_merge.c | [192](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L192) ↳ [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L190 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf_b' |
+| libraries/codifio/utils/codif_merge.c | [207](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L207) | ⚪ style | cppcheck | `unreadVariable` | Variable 'frames_left_from_b' is assigned a value that is never used. |
+| libraries/codifio/utils/codif_merge.c | [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/codifio/utils/codif_merge.c | [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/codifio/utils/codif_merge.c | [213](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/codifio/utils/codif_merge.c | [213](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/codifio/utils/codif_merge.c | [273](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L273) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'fa_frame' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L46) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codif_write.c | [167](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L167) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ip' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [168](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L168) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'multicastGroup' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [462](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L462) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'tm_info' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_write.c | [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 4) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_write.c | [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 5) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_write.c | [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 6) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_write.c | [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 7) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codif_write.c | [633](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L633) ↳ [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L151 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| libraries/codifio/utils/codif_write.c | [659](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L659) ↳ [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L151 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| libraries/codifio/utils/codif_write.c | [660](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L660) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ |
+| libraries/codifio/utils/codif_write.c | [695](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L695) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'date' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [774](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L774) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| libraries/codifio/utils/codif_write.c | [774](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L774) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| libraries/codifio/utils/codif_write.c | [821](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L821) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'gettimeofday' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/codifio/utils/codif_write.c | [855](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L855) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'printf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/codifio/utils/codif_write.c | [875](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L875) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'fileprefix' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [875](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L875) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'timestr' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [900](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'allstats' can be declared as pointer to const |
+| libraries/codifio/utils/codif_write.c | [911](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L911) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'ofiles' can be declared as pointer to const |
+| libraries/codifio/utils/codifsum.c | [14](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L14) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/codifio/utils/codifsum.c | [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L41) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'stnCode' can be declared as pointer to const |
+| libraries/codifio/utils/codifsum.c | [66](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L66) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/codifio/utils/codifsum.c | [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L76) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/codifio/utils/codifsum.c | [115](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L115) ↳ [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L40 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'sook' shadows outer variable |
+| libraries/codifio/utils/codifsum.c | [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L165) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/codifio/utils/codifsum.c | [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L185) | 🟠 warning | compiler | `Wtype-limits` | comparison is always true due to limited range of data type |
+| libraries/codifio/utils/codifsum.c | [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L185) | 🟠 warning | compiler | `Wtype-limits` | comparison is always true due to limited range of data type |
+| libraries/codifio/utils/codifsum.c | [208](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L208) ↳ [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L41 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'buf' shadows outer variable |
+| libraries/codifio/utils/fixcodif.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/fixcodif.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘option_index’ |
+| libraries/codifio/utils/fixcodif.c | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/fixcodif.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'option_index' is assigned a value that is never used. |
+
+</details>
 
 ## By check
 
-<details><summary>25 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| clang-tidy | `clang-analyzer-unix.Malloc` | 🟠 warning | 12 |
-| clang-tidy | `bugprone-macro-parentheses` | 🟠 warning | 11 |
-| cppcheck | `invalidPrintfArgType_sint` | 🟠 warning | 7 |
-| clang-tidy | `clang-analyzer-unix.Stream` | 🟠 warning | 6 |
-| compiler | `Wsign-compare` | 🟠 warning | 5 |
-| clang-tidy | `clang-analyzer-deadcode.DeadStores` | 🟠 warning | 5 |
-| clang-tidy | `bugprone-signal-handler` | 🟠 warning | 5 |
-| compiler | `Wcpp` | 🟠 warning | 2 |
-| clang-tidy | `bugprone-integer-division` | 🟠 warning | 2 |
-| compiler | `Wtype-limits` | 🟠 warning | 2 |
-| cppcheck | `nullPointerOutOfMemory` | 🟠 warning | 1 |
-| clang-tidy | `bugprone-unsafe-functions` | 🟠 warning | 1 |
-| clang-tidy | `clang-analyzer-unix.Errno` | 🟠 warning | 1 |
-| compiler | `Wunused-variable` | ⚪ style | 27 |
-| cppcheck | `unusedVariable` | ⚪ style | 20 |
-| cppcheck | `constVariablePointer` | ⚪ style | 14 |
-| cppcheck | `unreadVariable` | ⚪ style | 8 |
 | typos | `typo` | ⚪ style | 7 |
-| cppcheck | `constParameterPointer` | ⚪ style | 6 |
-| compiler | `Wunused-but-set-variable` | ⚪ style | 4 |
-| cppcheck | `shadowVariable` | ⚪ style | 4 |
-| cppcheck | `constVariable` | ⚪ style | 2 |
-| cppcheck | `constParameter` | ⚪ style | 1 |
-| cppcheck | `truncLongCastAssignment` | ⚪ style | 1 |
-| cppcheck | `knownConditionTrueFalse` | ⚪ style | 1 |
 
 </details>
 
 ## By file
 
-<details><summary><code>libraries/codifio/utils/codifSplitChan.c</code> — 14 warning, 14 style</summary>
+<details><summary><code>libraries/codifio/utils/codif_write.c</code> — 3 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [64](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L64) | ⚪ style | typos | `typo` | `Existng` should be `Existing` |
-| [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L68) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘rate’ |
-| [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L68) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: rate |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘nextract’ |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nextract' is assigned a value that is never used. |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘sock’ |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L70) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: sock |
-| [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L72) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘ftmp’ |
-| [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L72) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: ftmp |
-| [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L73) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
-| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L76) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'extptr' can be declared as pointer to const |
-| [78](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L78) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘totalsent’ |
-| [78](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L78) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: totalsent |
-| [95](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L95) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
-| [128](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L128) ↳ [127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L127 "Assignment 'outdir=strdup(optarg)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: outdir |
-| [134](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L134) ↳ [127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L127 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'outdir' |
-| [161](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L161) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
-| [265](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L265) ↳ [255](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L255 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf' |
-| [278](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L278) ↳ [269](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L269 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'obuf' |
-| [285](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L285) ↳ [276](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L276 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'pout' |
-| [376](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L376) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘unsigned int’ |
-| [384](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L384) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘uint64_t’ {aka ‘long unsigned int’} |
-| [438](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L438) ↳ [146](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L146 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'header' |
-| [438](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L438) ↳ [283](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L283 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'outfile' |
-| [447](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L447) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [471](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L471) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'in32' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/codifio/utils/codif_dumpheaders.c</code> — 11 warning, 48 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L46) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L109) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘timestr’ |
-| [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L109) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: timestr |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘threadIndex’ |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: threadIndex |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘fileIndex’ |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: fileIndex |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘skip’ |
-| [110](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L110) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: skip |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘valid’ |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: valid |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘period’ |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: period |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisthread’ |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unreadVariable` | Variable 'thisthread' is assigned a value that is never used. |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisgroup’ |
-| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L111) | ⚪ style | cppcheck | `unreadVariable` | Variable 'thisgroup' is assigned a value that is never used. |
-| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L117) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘filetime’ |
-| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L117) | ⚪ style | cppcheck | `unreadVariable` | Variable 'filetime' is assigned a value that is never used. |
-| [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘cheader’ |
-| [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'cheader' can be declared as pointer to const |
-| [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L118) | ⚪ style | cppcheck | `unreadVariable` | Variable 'cheader' is assigned a value that is never used. |
-| [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘s16’ |
-| [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: s16 |
-| [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘cdata’ |
-| [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L119) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: cdata |
-| [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘i64’ |
-| [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: i64 |
-| [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘o64’ |
-| [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L120) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: o64 |
-| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L121) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘s8’ |
-| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L121) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: s8 |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastseconds’ |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: lastseconds |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastframe’ |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: lastframe |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisframe’ |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: thisframe |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘thisseconds’ |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: thisseconds |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesperperiod’ |
-| [122](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L122) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: framesperperiod |
-| [125](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L125) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ip' can be declared as pointer to const |
-| [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L126) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'multicastGroup' can be declared as pointer to const |
-| [129](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L129) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘verbose’ set but not used |
-| [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L189) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'verbose' is never read |
-| [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L185 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'filename' |
-| [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [177](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L177 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'ip' |
-| [193](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L193) ↳ [181](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L181 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'multicastGroup' |
-| [197](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L197) | ⚪ style | typos | `typo` | `muticast` should be `multicast` |
-| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L215) ↳ [211](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L211 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'filename' |
-| [243](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L243) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘first’ |
-| [243](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L243) | ⚪ style | cppcheck | `unreadVariable` | Variable 'first' is assigned a value that is never used. |
-| [280](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L280) | 🟠 warning | compiler | `Wcpp` | #warning the logic of the following statement is poor: nfile is always 0 and ofile is not an array |
-| [296](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L296) | 🟠 warning | compiler | `Wcpp` | #warning the logic of the following statement is poor: nfile is always 0 and ofile is not an array |
-| [324](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L324) | ⚪ style | typos | `typo` | `Exitting` should be `Exiting` |
-| [376](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L376) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'gettimeofday' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [385](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L385) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'printf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [385](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L385) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-
-</details>
-
-<details><summary><code>libraries/codifio/utils/codif_write.c</code> — 11 warning, 13 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L46) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [167](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L167) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ip' can be declared as pointer to const |
-| [168](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L168) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'multicastGroup' can be declared as pointer to const |
 | [209](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L209) | ⚪ style | typos | `typo` | `resuse` should be `reuse, refuse, resume` |
 | [365](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L365) | ⚪ style | typos | `typo` | `muticast` should be `multicast` |
-| [462](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L462) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'tm_info' can be declared as pointer to const |
-| [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 4) requires 'int' but the argument type is 'unsigned int'. |
-| [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 5) requires 'int' but the argument type is 'unsigned int'. |
-| [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 6) requires 'int' but the argument type is 'unsigned int'. |
-| [574](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L574) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 7) requires 'int' but the argument type is 'unsigned int'. |
-| [633](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L633) ↳ [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L151 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-| [659](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L659) ↳ [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L151 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-| [660](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L660) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ |
-| [695](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L695) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'date' can be declared as pointer to const |
 | [749](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L749) | ⚪ style | typos | `typo` | `Exitting` should be `Exiting` |
-| [774](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L774) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [774](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L774) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [821](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L821) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'gettimeofday' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [855](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L855) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'printf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [875](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L875) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'fileprefix' can be declared as pointer to const |
-| [875](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L875) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'timestr' can be declared as pointer to const |
-| [900](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'allstats' can be declared as pointer to const |
-| [911](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_write.c#L911) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'ofiles' can be declared as pointer to const |
 
 </details>
 
-<details><summary><code>libraries/codifio/utils/codif_merge.c</code> — 10 warning, 3 style</summary>
+<details><summary><code>libraries/codifio/utils/codif_dumpheaders.c</code> — 2 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [74](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L74) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [94](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L94) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'getCODIFHeaderBytes(ha)!=getCODIFHeaderBytes(hb)' is always false |
-| [174](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L174) ↳ [171](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L171 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [175](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L175) ↳ [170](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L170 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [182](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L182) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'printf' |
-| [192](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L192) ↳ [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L189 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf_a' |
-| [192](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L192) ↳ [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L190 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf_b' |
-| [207](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L207) | ⚪ style | cppcheck | `unreadVariable` | Variable 'frames_left_from_b' is assigned a value that is never used. |
-| [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [212](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L212) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [213](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [213](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [273](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_merge.c#L273) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'fa_frame' can be declared as pointer to const |
+| [197](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L197) | ⚪ style | typos | `typo` | `muticast` should be `multicast` |
+| [324](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dumpheaders.c#L324) | ⚪ style | typos | `typo` | `Exitting` should be `Exiting` |
 
 </details>
 
-<details><summary><code>libraries/codifio/utils/codifsum.c</code> — 6 warning, 4 style</summary>
+<details><summary><code>libraries/codifio/utils/codifSplitChan.c</code> — 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [14](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L14) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L41) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'stnCode' can be declared as pointer to const |
-| [66](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L66) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L76) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [115](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L115) ↳ [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L40 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'sook' shadows outer variable |
-| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L165) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L185) | 🟠 warning | compiler | `Wtype-limits` | comparison is always true due to limited range of data type |
-| [185](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L185) | 🟠 warning | compiler | `Wtype-limits` | comparison is always true due to limited range of data type |
-| [208](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L208) ↳ [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L41 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'buf' shadows outer variable |
+| [64](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifSplitChan.c#L64) | ⚪ style | typos | `typo` | `Existng` should be `Existing` |
+
+</details>
+
+<details><summary><code>libraries/codifio/utils/codifsum.c</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
 | [290](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codifsum.c#L290) | ⚪ style | typos | `typo` | `propogation` should be `propagation` |
-
-</details>
-
-<details><summary><code>libraries/codifio/utils/codif_clip.c</code> — 4 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L42) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘nchan’ set but not used |
-| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L42) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘isComplex’ set but not used |
-| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L43) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'output_dir' can be declared as pointer to const |
-| [113](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L113) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'nchan' is never read |
-| [115](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_clip.c#L115) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'isComplex' is never read |
-
-</details>
-
-<details><summary><code>libraries/codifio/src/codifio.c</code> — 2 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [34](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L34) | ⚪ style | cppcheck | `constParameter` | Parameter 'stationid' can be declared as const array |
-| [141](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L141) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
-| [162](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L162) | ⚪ style | cppcheck | `truncLongCastAssignment` | int result is assigned to long variable. If the variable is long to avoid loss of information, then you have loss of information. |
-| [172](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L172) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [174](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.c#L174) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-
-</details>
-
-<details><summary><code>libraries/codifio/utils/codif_dsb2ssb.c</code> — 2 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/codif_dsb2ssb.c#L42) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'output_dir' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/codifio/src/codifio.h</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [90](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.h#L90) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'c' can be declared as pointer to const |
-| [114](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/codifio.h#L114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/codifio/src/dateutils.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/dateutils.c#L40) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
-| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/src/dateutils.c#L41) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
-
-</details>
-
-<details><summary><code>libraries/codifio/utils/fixcodif.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/fixcodif.c#L70) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘option_index’ |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/codifio/utils/fixcodif.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'option_index' is assigned a value that is never used. |
 
 </details>

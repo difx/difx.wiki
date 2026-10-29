@@ -3,239 +3,63 @@
 
 [Static Analysis](Static-Analysis) › sites › **NRAO**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
-Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
+Tools: typos (typos-cli 1.51.1).
 
-| Severity | ruff | Total |
-|---|---:|---:|
-| 🔴 error | 28 | 28 |
-| **Total** | **28** | **28** |
+| Severity |  | Total |
+|---|---:|
+| **Total** |  | **0** |
 
 Scripts only (not built by `install-difx`): 26 Python and 2 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (28)
+
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| sites/NRAO/SniffPlots/utilities/difxsniff | [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/SniffPlots/utilities/difxsniff#L93) | 🔴 error | ruff | `F821` | Undefined name `d` |
+| sites/NRAO/bin/builddifx | [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/copyOTX | [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/copyOTX#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/copyScripts | [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/copyScripts#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/difxbuild | [2933](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild#L2933) | 🔴 error | ruff | `F821` | Undefined name `srcPath` |
+| sites/NRAO/bin/difxbuild | [3330](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild#L3330) | 🔴 error | ruff | `F821` | Undefined name `config` |
+| sites/NRAO/bin/difxbuild2 | [250](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild2#L250) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (177 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/difxspeed | [24](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxspeed#L24) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/remotem6modsmartdata.py | [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `project` |
+| sites/NRAO/bin/remotem6modsmartdata.py | [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `mark6` |
+| sites/NRAO/difxdb/condition | [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/condition#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (39 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/db2cc | [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2cc#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/db2flag | [18](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2flag#L18) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/db2vex | [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2vex#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (69 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/db2wx | [116](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2wx#L116) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxarch | [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxarch#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (154 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxclean | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxclean#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxcopy | [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxcopy#L20) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (19 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxqueue | [28](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxqueue#L28) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (98 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxqueuetest | [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxqueuetest#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (18 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/difxusage | [18](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxusage#L18) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (28 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/getTape.py | [94](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getTape.py#L94) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/getshelf | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getshelf#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (19 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/getvex | [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getvex#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (29 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/makemark4 | [114](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/makemark4#L114) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (63 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/mark5c2db | [27](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/mark5c2db#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (39 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/oraclefix | [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/oraclefix#L32) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
+| sites/NRAO/difxdb/vlba-weather.py | [61](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/vlba-weather.py#L61) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
+
+</details>
 
 ## By check
 
-<details><summary>2 distinct checks</summary>
+<details><summary>0 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| ruff | `invalid-syntax` | 🔴 error | 23 |
-| ruff | `F821` | 🔴 error | 5 |
 
 </details>
 
 ## By file
-
-<details><summary><code>sites/NRAO/bin/difxbuild</code> — 2 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [2933](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild#L2933) | 🔴 error | ruff | `F821` | Undefined name `srcPath` |
-| [3330](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild#L3330) | 🔴 error | ruff | `F821` | Undefined name `config` |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/remotem6modsmartdata.py</code> — 2 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `project` |
-| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `mark6` |
-
-</details>
-
-<details><summary><code>sites/NRAO/SniffPlots/utilities/difxsniff</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/SniffPlots/utilities/difxsniff#L93) | 🔴 error | ruff | `F821` | Undefined name `d` |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/builddifx</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/copyOTX</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/copyOTX#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/copyScripts</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/copyScripts#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/difxbuild2</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [250](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxbuild2#L250) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (177 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/difxspeed</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [24](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/bin/difxspeed#L24) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/condition</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/condition#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (39 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/db2cc</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2cc#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/db2flag</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [18](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2flag#L18) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/db2vex</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2vex#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (69 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/db2wx</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [116](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/db2wx#L116) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxarch</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [17](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxarch#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (154 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxclean</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxclean#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (21 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxcopy</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxcopy#L20) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (19 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxqueue</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxqueue#L28) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (98 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxqueuetest</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxqueuetest#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (18 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/difxusage</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [18](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/difxusage#L18) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (28 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/getTape.py</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [94](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getTape.py#L94) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/getshelf</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getshelf#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (19 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/getvex</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/getvex#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (29 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/makemark4</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [114](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/makemark4#L114) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (63 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/mark5c2db</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/mark5c2db#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (39 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/oraclefix</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/oraclefix#L32) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/difxdb/vlba-weather.py</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [61](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/NRAO/difxdb/vlba-weather.py#L61) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
-
-</details>

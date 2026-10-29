@@ -3,62 +3,52 @@
 
 [Static Analysis](Static-Analysis) › utilities › **misc**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
-Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
+Tools: typos (typos-cli 1.51.1).
 
-| Severity | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 2 | 0 | 0 | 2 |
-| 🟠 warning | 0 | 0 | 0 | 1 | 0 | 1 |
-| ⚪ style | 0 | 3 | 0 | 0 | 28 | 31 |
-| **Total** | **0** | **3** | **2** | **1** | **28** | **34** |
+| Severity | typos | Total |
+|---|---:|---:|
+| ⚪ style | 22 | 22 |
+| **Total** | **22** | **22** |
 
 1 compiled files, 1 C/C++ sources and headers, 11 Python and 1 shell scripts, 41 tracked files analysed.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (12)
+
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| utilities/misc/INSTALL | [229](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/INSTALL#L229) | ⚪ style | typos | `typo` | `Tru` should be `Thru, True` |
+| utilities/misc/filterbankprep.py | [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
+| utilities/misc/m5fb_makeheader.c | [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
+| utilities/misc/m5fb_makeheader.c | [184](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
+| utilities/misc/m5fb_makeheader.c | [238](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
+| utilities/misc/summarizeDifxlogs.py | [90](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L90) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
+| utilities/misc/summarizeDifxlogs.py | [105](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L105) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
+| utilities/misc/summarizeDifxlogs.py | [106](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L106) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
+| utilities/misc/summarizeDifxlogs.py | [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L119) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
+| utilities/misc/summarizePolconvertLogs.py | [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
+| utilities/misc/summarizePolconvertLogs.py | [274](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizePolconvertLogs.py#L274) | ⚪ style | typos | `typo` | `ERRO` should be `ERROR` |
+| utilities/misc/update_eop | [6](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/update_eop#L6) | 🟠 warning | shellcheck | `SC2034` | COMMAND appears unused. Verify use (or export if used externally). |
+
+</details>
 
 ## By check
 
-<details><summary>5 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| ruff | `invalid-syntax` | 🔴 error | 2 |
-| shellcheck | `SC2034` | 🟠 warning | 1 |
-| typos | `typo` | ⚪ style | 28 |
-| cppcheck | `constParameterPointer` | ⚪ style | 2 |
-| cppcheck | `constVariablePointer` | ⚪ style | 1 |
+| typos | `typo` | ⚪ style | 22 |
 
 </details>
 
 ## By file
-
-<details><summary><code>utilities/misc/summarizePolconvertLogs.py</code> — 1 error, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
-| [274](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizePolconvertLogs.py#L274) | ⚪ style | typos | `typo` | `ERRO` should be `ERROR` |
-
-</details>
-
-<details><summary><code>utilities/misc/filterbankprep.py</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>utilities/misc/update_eop</code> — 1 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [6](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/update_eop#L6) | 🟠 warning | shellcheck | `SC2034` | COMMAND appears unused. Verify use (or export if used externally). |
-
-</details>
 
 <details><summary><code>utilities/misc/pcList.pl</code> — 7 style</summary>
 
@@ -74,17 +64,6 @@ First analysed run on this branch; nothing to compare.
 
 </details>
 
-<details><summary><code>utilities/misc/summarizeDifxlogs.py</code> — 4 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [90](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L90) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
-| [105](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L105) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
-| [106](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L106) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
-| [119](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizeDifxlogs.py#L119) | ⚪ style | typos | `typo` | `Datatime` should be `Datetime` |
-
-</details>
-
 <details><summary><code>utilities/misc/vex2setup.pl</code> — 4 style</summary>
 
 | Line | Severity | Tool | Check | Message |
@@ -93,16 +72,6 @@ First analysed run on this branch; nothing to compare.
 | [513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `Speficy` should be `Specify` |
 | [513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
 | [515](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L515) | ⚪ style | typos | `typo` | `Specift` should be `Specify` |
-
-</details>
-
-<details><summary><code>utilities/misc/m5fb_makeheader.c</code> — 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
-| [184](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
-| [238](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
 
 </details>
 
@@ -121,14 +90,6 @@ First analysed run on this branch; nothing to compare.
 |---|---|---|---|---|
 | [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/startcorr.pl#L109) | ⚪ style | typos | `typo` | `Exeriment` should be `Experiment` |
 | [290](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/startcorr.pl#L290) | ⚪ style | typos | `typo` | `reponse` should be `response` |
-
-</details>
-
-<details><summary><code>utilities/misc/INSTALL</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [229](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/INSTALL#L229) | ⚪ style | typos | `typo` | `Tru` should be `Thru, True` |
 
 </details>
 

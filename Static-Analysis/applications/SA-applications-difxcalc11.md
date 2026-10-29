@@ -3,43 +3,41 @@
 
 [Static Analysis](Static-Analysis) › applications › **difxcalc11**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
-Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
+Tools: typos (typos-cli 1.51.1).
 
-| Severity | shellcheck | Total |
-|---|---:|---:|
-| 🔴 error | 3 | 3 |
-| 🟠 warning | 3 | 3 |
-| **Total** | **6** | **6** |
+| Severity |  | Total |
+|---|---:|
+| **Total** |  | **0** |
 
 Scripts only (not built by `install-difx`): 0 Python and 1 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (6)
+
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| applications/difxcalc11/check_stations.sh | [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L20) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| applications/difxcalc11/check_stations.sh | [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L20) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+| applications/difxcalc11/check_stations.sh | [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L21) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| applications/difxcalc11/check_stations.sh | [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L21) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+| applications/difxcalc11/check_stations.sh | [22](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L22) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| applications/difxcalc11/check_stations.sh | [22](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L22) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+
+</details>
 
 ## By check
 
-<details><summary>2 distinct checks</summary>
+<details><summary>0 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| shellcheck | `SC2283` | 🔴 error | 3 |
-| shellcheck | `SC2046` | 🟠 warning | 3 |
 
 </details>
 
 ## By file
-
-<details><summary><code>applications/difxcalc11/check_stations.sh</code> — 3 error, 3 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L20) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L20) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
-| [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L21) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L21) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
-| [22](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L22) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [22](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/difxcalc11/check_stations.sh#L22) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
-
-</details>
