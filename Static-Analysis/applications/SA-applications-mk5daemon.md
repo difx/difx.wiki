@@ -3,38 +3,53 @@
 
 [Static Analysis](Static-Analysis) › applications › **mk5daemon**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
-Tools: typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity |  | Total |
-|---|---:|
-| **Total** |  | **0** |
+| Severity | ruff | Total |
+|---|---:|---:|
+| 🔴 error | 3 | 3 |
+| **Total** | **3** | **3** |
 
 Scripts only (not built by `install-difx`): 11 Python and 0 shell scripts.
 
-## New since 2026-10-29 (0)
+## Changes
 
-None.
-
-## Fixed since 2026-10-29 (3)
-
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| applications/mk5daemon/utils/mk5return | [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk5return#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
-| applications/mk5daemon/utils/mk5take | [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk5take#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
-| applications/mk5daemon/utils/mk6control.py | [54](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk6control.py#L54) | 🔴 error | ruff | `F821` | Undefined name `DifxMachines` |
-
-</details>
+First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>0 distinct checks</summary>
+<details><summary>2 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| ruff | `invalid-syntax` | 🔴 error | 2 |
+| ruff | `F821` | 🔴 error | 1 |
 
 </details>
 
 ## By file
+
+<details><summary><code>applications/mk5daemon/utils/mk5return</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk5return#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
+
+</details>
+
+<details><summary><code>applications/mk5daemon/utils/mk5take</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk5take#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
+
+</details>
+
+<details><summary><code>applications/mk5daemon/utils/mk6control.py</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [54](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/mk5daemon/utils/mk6control.py#L54) | 🔴 error | ruff | `F821` | Undefined name `DifxMachines` |
+
+</details>

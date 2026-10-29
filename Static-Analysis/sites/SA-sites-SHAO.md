@@ -3,40 +3,44 @@
 
 [Static Analysis](Static-Analysis) › sites › **SHAO**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
-Tools: typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity |  | Total |
-|---|---:|
-| **Total** |  | **0** |
+| Severity | shellcheck | Total |
+|---|---:|---:|
+| 🔴 error | 5 | 5 |
+| **Total** | **5** | **5** |
 
 Scripts only (not built by `install-difx`): 0 Python and 1 shell scripts.
 
-## New since 2026-10-29 (0)
+## Changes
 
-None.
-
-## Fixed since 2026-10-29 (5)
-
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| sites/SHAO/mark6/scripts/shao_mark6_mount.sh | [51](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L51) | 🔴 error | shellcheck | `SC1073` | Couldn't parse this arithmetic for condition. Fix to allow more checks. |
-| sites/SHAO/mark6/scripts/shao_mark6_mount.sh | [52](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L52) | 🔴 error | shellcheck | `SC1061` | Couldn't find 'done' for this 'do'. |
-| sites/SHAO/mark6/scripts/shao_mark6_mount.sh | [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1036` | '(' is invalid here. Did you forget to escape it? |
-| sites/SHAO/mark6/scripts/shao_mark6_mount.sh | [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1062` | Expected 'done' matching previously mentioned 'do'. |
-| sites/SHAO/mark6/scripts/shao_mark6_mount.sh | [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1072` | Expected 'done'. Fix any mentioned problems and try again. |
-
-</details>
+First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>0 distinct checks</summary>
+<details><summary>5 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| shellcheck | `SC1073` | 🔴 error | 1 |
+| shellcheck | `SC1061` | 🔴 error | 1 |
+| shellcheck | `SC1036` | 🔴 error | 1 |
+| shellcheck | `SC1062` | 🔴 error | 1 |
+| shellcheck | `SC1072` | 🔴 error | 1 |
 
 </details>
 
 ## By file
+
+<details><summary><code>sites/SHAO/mark6/scripts/shao_mark6_mount.sh</code> — 5 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [51](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L51) | 🔴 error | shellcheck | `SC1073` | Couldn't parse this arithmetic for condition. Fix to allow more checks. |
+| [52](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L52) | 🔴 error | shellcheck | `SC1061` | Couldn't find 'done' for this 'do'. |
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1036` | '(' is invalid here. Did you forget to escape it? |
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1062` | Expected 'done' matching previously mentioned 'do'. |
+| [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1072` | Expected 'done'. Fix any mentioned problems and try again. |
+
+</details>

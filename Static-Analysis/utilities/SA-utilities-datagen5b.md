@@ -3,37 +3,44 @@
 
 [Static Analysis](Static-Analysis) › utilities › **datagen5b**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
-Tools: typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity |  | Total |
-|---|---:|
-| **Total** |  | **0** |
+| Severity | ruff | Total |
+|---|---:|---:|
+| 🔴 error | 2 | 2 |
+| **Total** | **2** | **2** |
 
 Scripts only (not built by `install-difx`): 2 Python and 0 shell scripts.
 
-## New since 2026-10-29 (0)
+## Changes
 
-None.
-
-## Fixed since 2026-10-29 (2)
-
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| utilities/datagen5b/CA_code_gen.py | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/datagen5b/CA_code_gen.py#L111) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (130 syntax errors in file; Python 2?) |
-| utilities/datagen5b/datagen5b.py | [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/datagen5b/datagen5b.py#L77) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
-
-</details>
+First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>0 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| ruff | `invalid-syntax` | 🔴 error | 2 |
 
 </details>
 
 ## By file
+
+<details><summary><code>utilities/datagen5b/CA_code_gen.py</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/datagen5b/CA_code_gen.py#L111) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (130 syntax errors in file; Python 2?) |
+
+</details>
+
+<details><summary><code>utilities/datagen5b/datagen5b.py</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/datagen5b/datagen5b.py#L77) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
+
+</details>

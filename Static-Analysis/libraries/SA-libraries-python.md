@@ -3,36 +3,36 @@
 
 [Static Analysis](Static-Analysis) › libraries › **python**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
-Tools: typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity |  | Total |
-|---|---:|
-| **Total** |  | **0** |
+| Severity | ruff | Total |
+|---|---:|---:|
+| 🔴 error | 1 | 1 |
+| **Total** | **1** | **1** |
 
 Scripts only (not built by `install-difx`): 46 Python and 0 shell scripts.
 
-## New since 2026-10-29 (0)
+## Changes
 
-None.
-
-## Fixed since 2026-10-29 (1)
-
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| libraries/python/difxdb/business/passaction.py | [56](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/python/difxdb/business/passaction.py#L56) | 🔴 error | ruff | `F821` | Undefined name `passName` |
-
-</details>
+First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>0 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| ruff | `F821` | 🔴 error | 1 |
 
 </details>
 
 ## By file
+
+<details><summary><code>libraries/python/difxdb/business/passaction.py</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [56](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/python/difxdb/business/passaction.py#L56) | 🔴 error | ruff | `F821` | Undefined name `passName` |
+
+</details>

@@ -3,37 +3,44 @@
 
 [Static Analysis](Static-Analysis) › utilities › **pcalutils**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-30.  
-Tools: typos (typos-cli 1.51.1).
+Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity |  | Total |
-|---|---:|
-| **Total** |  | **0** |
+| Severity | ruff | Total |
+|---|---:|---:|
+| 🔴 error | 2 | 2 |
+| **Total** | **2** | **2** |
 
 Scripts only (not built by `install-difx`): 2 Python and 0 shell scripts.
 
-## New since 2026-10-29 (0)
+## Changes
 
-None.
-
-## Fixed since 2026-10-29 (2)
-
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| utilities/pcalutils/pcal2delay | [134](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/pcalutils/pcal2delay#L134) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
-| utilities/pcalutils/pccor.py | [74](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/pcalutils/pccor.py#L74) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
-
-</details>
+First analysed run on this branch; nothing to compare.
 
 ## By check
 
-<details><summary>0 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
+| ruff | `invalid-syntax` | 🔴 error | 2 |
 
 </details>
 
 ## By file
+
+<details><summary><code>utilities/pcalutils/pcal2delay</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [134](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/pcalutils/pcal2delay#L134) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
+
+</details>
+
+<details><summary><code>utilities/pcalutils/pccor.py</code> — 1 error</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [74](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/pcalutils/pccor.py#L74) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
+
+</details>
