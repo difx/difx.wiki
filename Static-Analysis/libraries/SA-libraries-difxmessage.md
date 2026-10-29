@@ -6,12 +6,12 @@
 Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 0 | 4 | 0 | 0 | 4 |
-| 🟠 warning | 0 | 6 | 0 | 0 | 0 | 0 | 6 |
-| ⚪ style | 0 | 6 | 8 | 0 | 0 | 13 | 27 |
-| **Total** | **0** | **12** | **8** | **4** | **0** | **13** | **37** |
+| Severity | clang-tidy | cppcheck | ruff | typos | Total |
+|---|---:|---:|---:|---:|---:|
+| 🔴 error | 0 | 0 | 4 | 0 | 4 |
+| 🟠 warning | 6 | 0 | 0 | 0 | 6 |
+| ⚪ style | 6 | 8 | 0 | 13 | 27 |
+| **Total** | **12** | **8** | **4** | **13** | **37** |
 
 20 compiled files, 24 C/C++ sources and headers, 12 Python and 1 shell scripts, 50 tracked files analysed.
 
@@ -183,7 +183,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/sendtransient.c#L43) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc&gt;4' is always true |
+| [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/sendtransient.c#L43) ↳ [28](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/sendtransient.c#L28 "Assuming that condition 'argc&lt;5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc&gt;4' is always true |
 
 </details>
 
@@ -191,7 +191,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/testdifxmessagereceive.c#L117) | ⚪ style | cppcheck | `shadowVariable` | Local variable 't' shadows outer variable |
+| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/testdifxmessagereceive.c#L117) ↳ [72](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/difxmessage/utils/testdifxmessagereceive.c#L72 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 't' shadows outer variable |
 
 </details>
 

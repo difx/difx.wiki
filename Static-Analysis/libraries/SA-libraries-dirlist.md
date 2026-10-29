@@ -6,13 +6,13 @@
 Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 1 | 0 | 0 | 1 |
-| 🟠 warning | 0 | 6 | 5 | 0 | 0 | 11 |
-| 🔵 performance | 0 | 4 | 2 | 0 | 0 | 6 |
-| ⚪ style | 0 | 0 | 32 | 0 | 7 | 39 |
-| **Total** | **0** | **10** | **40** | **0** | **7** | **57** |
+| Severity | clang-tidy | cppcheck | typos | Total |
+|---|---:|---:|---:|---:|
+| 🔴 error | 0 | 1 | 0 | 1 |
+| 🟠 warning | 6 | 5 | 0 | 11 |
+| 🔵 performance | 4 | 2 | 0 | 6 |
+| ⚪ style | 0 | 32 | 7 | 39 |
+| **Total** | **10** | **40** | **7** | **57** |
 
 17 compiled files, 27 C/C++ sources and headers, 0 Python and 1 shell scripts, 42 tracked files analysed.
 
@@ -58,10 +58,10 @@ First analysed run on this branch; nothing to compare.
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
-| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
-| [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L73) | 🔴 error | cppcheck | `nullPointerArithmeticOutOfMemory` | If memory allocation fail: pointer addition with NULL pointer. |
-| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L76) | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
+| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) ↳ [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L68 "Assignment 'data=(unsigned char\*)malloc(MaxSize)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
+| [70](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L70) ↳ [62](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L62 "Assignment 'in=fopen(argv\[1\],'r')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
+| [73](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L73) ↳ [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L68 "Assignment 'data=(unsigned char\*)malloc(MaxSize)', assigned value is 0") | 🔴 error | cppcheck | `nullPointerArithmeticOutOfMemory` | If memory allocation fail: pointer addition with NULL pointer. |
+| [76](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L76) ↳ [62](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/utils/calcsig.c#L62 "Assignment 'in=fopen(argv\[1\],'r')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
 
 </details>
 
@@ -74,11 +74,11 @@ First analysed run on this branch; nothing to compare.
 | [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the parameter 'value' is copied for each invocation but only used as a const reference; consider making it a const reference |
 | [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L29) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'value' should be passed by const reference. |
 | [43](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L43) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [104](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L104) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
-| [164](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L164) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
+| [104](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L104) ↳ [90](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L90 "Assuming that condition 'str\[i\]&gt;' '' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
+| [164](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L164) ↳ [150](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L150 "Assuming that condition 'str\[i\]&gt;' '' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'str\[i\]=='}'' is always false |
 | [288](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L288) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
 | [393](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L393) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
-| [400](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L400) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
+| [400](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L400) ↳ [393](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/dirlist_datum_mark6.cpp#L393 "state is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
 
 </details>
 
@@ -115,7 +115,7 @@ First analysed run on this branch; nothing to compare.
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [135](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L135) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'state' is never read |
-| [137](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L137) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
+| [137](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L137) ↳ [135](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L135 "state is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'state' is reassigned a value before the old one has been used. |
 | [206](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L206) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
 | [217](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/parse.cpp#L217) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
 
@@ -171,8 +171,8 @@ First analysed run on this branch; nothing to compare.
 |---|---|---|---|---|
 | [34](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L34) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
 | [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'v' can be declared as pointer to const |
-| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L121) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
-| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L131) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| [121](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L121) ↳ [34](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L34 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'v' shadows outer variable |
+| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L131) ↳ [33](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/libraries/dirlist/src/old_dirlist.cpp#L33 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
 
 </details>
 

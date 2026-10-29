@@ -6,11 +6,11 @@
 Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | ruff | shellcheck | Total |
-|---|---:|---:|---:|
-| 🔴 error | 0 | 2 | 2 |
-| 🟠 warning | 0 | 50 | 50 |
-| **Total** | **0** | **52** | **52** |
+| Severity | shellcheck | Total |
+|---|---:|---:|
+| 🔴 error | 2 | 2 |
+| 🟠 warning | 50 | 50 |
+| **Total** | **52** | **52** |
 
 Scripts only (not built by `install-difx`): 2 Python and 8 shell scripts.
 

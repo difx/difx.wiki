@@ -6,12 +6,12 @@
 Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 🟠 warning | 15 | 80 | 10 | 0 | 0 | 0 | 105 |
-| 🔵 performance | 0 | 33 | 21 | 0 | 0 | 0 | 54 |
-| ⚪ style | 0 | 6 | 705 | 0 | 0 | 91 | 802 |
-| **Total** | **15** | **119** | **736** | **0** | **0** | **91** | **961** |
+| Severity | compiler | clang-tidy | cppcheck | typos | Total |
+|---|---:|---:|---:|---:|---:|
+| 🟠 warning | 15 | 80 | 10 | 0 | 105 |
+| 🔵 performance | 0 | 33 | 21 | 0 | 54 |
+| ⚪ style | 0 | 6 | 705 | 91 | 802 |
+| **Total** | **15** | **119** | **736** | **91** | **961** |
 
 47 compiled files, 89 C/C++ sources and headers, 5 Python and 1 shell scripts, 175 tracked files analysed.
 
@@ -81,7 +81,7 @@ First analysed run on this branch; nothing to compare.
 | [77](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L77) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'directory' should be passed by const reference. |
 | [137](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L137) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
 | [147](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L147) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [149](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L149) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
+| [149](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L149) ↳ [137](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L137 "v is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
 | [463](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L463) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 | [481](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L481) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 | [713](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L713) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
@@ -130,9 +130,9 @@ First analysed run on this branch; nothing to compare.
 | [1846](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L1846) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recBandPolName' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
 | [1879](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L1879) | ⚪ style | typos | `typo` | `soruce` should be `source, spruce` |
 | [2018](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2018) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2428](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2428) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'fqId' shadows outer variable |
-| [2449](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2449) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'fqId' shadows outer variable |
-| [2517](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2517) | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antennaSetup' is redundant or there is possible null pointer dereference: antennaSetup. |
+| [2428](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2428) ↳ [2203](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2203 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'fqId' shadows outer variable |
+| [2449](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2449) ↳ [2203](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2203 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'fqId' shadows outer variable |
+| [2517](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2517) ↳ [2519](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L2519 "Assuming that condition 'antennaSetup' is not redundant") | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antennaSetup' is redundant or there is possible null pointer dereference: antennaSetup. |
 | [3198](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2difx.cpp#L3198) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
 
 </details>
@@ -341,7 +341,7 @@ First analysed run on this branch; nothing to compare.
 | [495](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L495) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [507](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L507) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [522](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L522) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [524](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L524) | 🟠 warning | cppcheck | `identicalInnerCondition` | Identical inner 'if' condition is always true. |
+| [524](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L524) ↳ [522](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L522 "outer condition: n!=0") | 🟠 warning | cppcheck | `identicalInnerCondition` | Identical inner 'if' condition is always true. |
 | [541](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L541) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [547](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L547) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [556](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L556) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
@@ -353,7 +353,7 @@ First analysed run on this branch; nothing to compare.
 | [708](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L708) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [712](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L712) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [717](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L717) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [765](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L765) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [765](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L765) ↳ [447](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L447 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
 | [816](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L816) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [826](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L826) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [924](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L924) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
@@ -366,19 +366,19 @@ First analysed run on this branch; nothing to compare.
 | [1056](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1056) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
 | [1060](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1060) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [1341](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1341) | 🟠 warning | clang-tidy | `bugprone-string-literal-with-embedded-nul` | truncated string literal with embedded NUL character |
-| [1345](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1345) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [1370](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1370) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [1398](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1398) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [1445](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1445) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [1505](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1505) | ⚪ style | cppcheck | `shadowArgument` | Local variable 'v' shadows outer argument |
+| [1345](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1345) ↳ [1214](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1214 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [1370](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1370) ↳ [1214](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1214 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [1398](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1398) ↳ [1214](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1214 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [1445](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1445) ↳ [1214](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1214 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [1505](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1505) ↳ [1489](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1489 "Shadowed declaration") | ⚪ style | cppcheck | `shadowArgument` | Local variable 'v' shadows outer argument |
 | [1545](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1545) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vif' can be declared as pointer to const |
 | [1670](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1670) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the const qualified parameter 'chanLink' is copied for each invocation; consider making it a reference |
 | [1670](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1670) | 🔵 performance | cppcheck | `passedByValue` | Function parameter 'chanLink' should be passed by const reference. |
 | [1675](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L1675) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 | [2120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2120) | ⚪ style | typos | `typo` | `assignemnt` should be `assignment` |
 | [2372](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2372) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'thread' can be declared as pointer to const |
-| [2513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2513) | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antModeIncompleteFile==0' is redundant or there is possible null pointer dereference: antModeIncompleteFile. |
-| [2521](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2521) | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antModeIncompleteFile==0' is redundant or there is possible null pointer dereference: antModeIncompleteFile. |
+| [2513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2513) ↳ [2509](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2509 "Assuming that condition 'antModeIncompleteFile==0' is not redundant") | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antModeIncompleteFile==0' is redundant or there is possible null pointer dereference: antModeIncompleteFile. |
+| [2521](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2521) ↳ [2509](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2509 "Assuming that condition 'antModeIncompleteFile==0' is not redundant") | 🟠 warning | cppcheck | `nullPointerRedundantCheck` | Either the condition 'antModeIncompleteFile==0' is redundant or there is possible null pointer dereference: antModeIncompleteFile. |
 | [2579](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2579) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [2588](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2588) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [2600](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vexload.cpp#L2600) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
@@ -494,10 +494,10 @@ First analysed run on this branch; nothing to compare.
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [124](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L124) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
-| [164](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L164) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
-| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L165) | ⚪ style | cppcheck | `shadowFunction` | Local variable 'usage' shadows outer function |
+| [164](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L164) ↳ [151](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L151 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'p' shadows outer variable |
+| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L165) ↳ [38](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L38 "Shadowed declaration") | ⚪ style | cppcheck | `shadowFunction` | Local variable 'usage' shadows outer function |
 | [191](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L191) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
-| [332](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L332) | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
+| [332](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L332) ↳ [324](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vexpeek.cpp#L324 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
 
 </details>
 
@@ -509,7 +509,7 @@ First analysed run on this branch; nothing to compare.
 | [234](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L234) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
 | [246](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L246) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
 | [257](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L257) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [275](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L275) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'first' is always true |
+| [275](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L275) ↳ [268](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L268 "Assignment 'first=true', assigned value is 1") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'first' is always true |
 | [277](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L277) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
 | [277](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L277) | ⚪ style | cppcheck | `unreadVariable` | Variable 'first' is assigned a value that is never used. |
 | [440](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vexdatamodel/vex_setup.cpp#L440) | 🔵 performance | clang-tidy | `performance-unnecessary-value-param` | the const qualified parameter 'streamLink' is copied for each invocation; consider making it a reference |
@@ -528,10 +528,10 @@ First analysed run on this branch; nothing to compare.
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [32](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L32) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find_first_of' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [138](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L138) | ⚪ style | cppcheck | `shadowVariable` | Local variable 'a' shadows outer variable |
-| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L165) | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
+| [138](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L138) ↳ [45](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L45 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'a' shadows outer variable |
+| [165](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L165) ↳ [44](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L44 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
 | [197](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L197) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: check phase center names for legality" |
-| [237](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L237) | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
+| [237](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L237) ↳ [44](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/sanitycheck.cpp#L44 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 's' shadows outer variable |
 
 </details>
 
@@ -543,7 +543,7 @@ First analysed run on this branch; nothing to compare.
 | [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L111) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L131) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 | [210](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L210) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [351](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L351) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| [351](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L351) ↳ [145](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/vex2v2d.cpp#L145 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
 
 </details>
 
@@ -553,7 +553,7 @@ First analysed run on this branch; nothing to compare.
 |---|---|---|---|---|
 | [53](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L53) | ⚪ style | typos | `typo` | `statment` should be `statement` |
 | [67](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L67) | ⚪ style | typos | `typo` | `documention` should be `documentation` |
-| [195](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L195) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'blk==0' is always true |
+| [195](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L195) ↳ [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L190 "Assuming that condition 'blk!=0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'blk==0' is always true |
 | [224](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L224) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
 | [271](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
 | [307](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_put.c#L307) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
@@ -919,9 +919,9 @@ _… 144 more not shown._
 | [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
 | [1468](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L1468) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'lowl' can be declared as pointer to const |
 | [1479](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'block' can be declared as pointer to const |
-| [3958](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3958) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=0' is always true |
-| [3958](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3958) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=-1' is always false |
-| [4127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L4127) | ⚪ style | cppcheck | `redundantAssignment` | Variable '\*value' is reassigned a value before the old one has been used. |
+| [3958](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=0' is always true |
+| [3958](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=-1' is always false |
+| [4127](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L4127) ↳ [4126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/vex/vex_util.c#L4126 "\*value is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable '\*value' is reassigned a value before the old one has been used. |
 
 </details>
 
@@ -939,7 +939,7 @@ _… 144 more not shown._
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [106](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/makejobs.cpp#L106) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: verify modes are compatible" |
-| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/makejobs.cpp#L117) | ⚪ style | cppcheck | `redundantAssignment` | Variable 'corrSetup1' is assigned an expression that holds the same value. |
+| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/makejobs.cpp#L117) ↳ [111](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/vex2difx/src/makejobs.cpp#L111 "Assuming that condition 'corrSetup1==corrSetup2' is not redundant") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'corrSetup1' is assigned an expression that holds the same value. |
 
 </details>
 

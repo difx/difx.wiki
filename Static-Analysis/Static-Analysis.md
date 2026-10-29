@@ -23,7 +23,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New (first run) | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [mpifxcorr](SA-mpifxcorr) | 27 | 7 | 9 | 418 | 53 | 3 | 465 | 948 |  |  |
+| [mpifxcorr](SA-mpifxcorr) | 27 | 7 | 9 | 419 | 53 | 3 | 465 | 949 |  |  |
 
 ## Applications
 
@@ -71,10 +71,10 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4393** findings in 38 components and script directories: 337 error, 1912 warning, 135 performance, 34 portability, 1975 style.
+**4394** findings in 38 components and script directories: 337 error, 1913 warning, 135 performance, 34 portability, 1975 style.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-10-29 | `4b8043120c` | 4393 | 337 | 1912 |  |  |
+| 2026-10-29 | `4b8043120c` | 4394 | 337 | 1913 |  |  |
