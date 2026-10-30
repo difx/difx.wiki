@@ -3,19 +3,23 @@
 
 [Static Analysis](Static-Analysis) › sites › **USNO**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | ruff | Total |
-|---|---:|---:|
-| 🔴 error | 2 | 2 |
-| **Total** | **2** | **2** |
+| Severity | ruff | shellcheck | Total |
+|---|---:|---:|---:|
+| 🔴 error | 2 | 0 | 2 |
+| **Total** | **2** | **0** | **2** |
 
 Scripts only (not built by `install-difx`): 2 Python and 1 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -33,7 +37,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/USNO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| [39](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/USNO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -41,6 +45,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [150](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/USNO/openSWIN.py#L150) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (6 syntax errors in file; Python 2?) |
+| [150](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/USNO/openSWIN.py#L150) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (6 syntax errors in file; Python 2?) |
 
 </details>

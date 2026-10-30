@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › sites › **ASKAP**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | shellcheck | Total |
@@ -14,9 +14,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 25 Python and 7 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -37,10 +41,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [521](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/calibrateFRB.py#L521) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
-| [521](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/calibrateFRB.py#L521) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
-| [526](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/calibrateFRB.py#L526) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
-| [526](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/calibrateFRB.py#L526) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
+| [521](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/calibrateFRB.py#L521) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
+| [521](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/calibrateFRB.py#L521) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
+| [526](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/calibrateFRB.py#L526) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
+| [526](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/calibrateFRB.py#L526) | 🔴 error | ruff | `F821` | Undefined name `imagebase` |
 
 </details>
 
@@ -48,10 +52,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [7](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/getRFISubScale.py#L7) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
-| [10](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/getRFISubScale.py#L10) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
-| [14](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/getRFISubScale.py#L14) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
-| [41](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/getRFISubScale.py#L41) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
+| [7](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/getRFISubScale.py#L7) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
+| [10](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/getRFISubScale.py#L10) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
+| [14](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/getRFISubScale.py#L14) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
+| [41](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/getRFISubScale.py#L41) | 🔴 error | ruff | `F821` | Undefined name `RunTimeError` |
 
 </details>
 
@@ -59,8 +63,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [227](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/mergeOversampledDiFX.py#L227) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [229](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/mergeOversampledDiFX.py#L229) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [227](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/mergeOversampledDiFX.py#L227) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [229](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/mergeOversampledDiFX.py#L229) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -68,9 +72,9 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [7](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/scripts/rundifx.sh#L7) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [10](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/scripts/rundifx.sh#L10) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
-| [27](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/scripts/rundifx.sh#L27) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
+| [7](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/scripts/rundifx.sh#L7) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [10](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/scripts/rundifx.sh#L10) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
+| [27](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/scripts/rundifx.sh#L27) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
 
 </details>
 
@@ -78,7 +82,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [117](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/vcraft2obs.py#L117) | 🔴 error | ruff | `F821` | Undefined name `vcraftheader` |
+| [117](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/vcraft2obs.py#L117) | 🔴 error | ruff | `F821` | Undefined name `vcraftheader` |
 
 </details>
 
@@ -86,20 +90,20 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [68](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L68) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [75](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L75) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [81](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L81) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [89](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L89) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [97](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L97) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [106](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L106) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [113](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L113) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [118](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L118) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [120](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L120) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [123](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L123) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L126) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [136](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L136) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
-| [184](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L184) | 🟠 warning | ruff | `F632` | Use `!=` to compare constant literals |
-| [274](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/runallimages.py#L274) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [68](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L68) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [75](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L75) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [81](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L81) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [89](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L89) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [97](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L97) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [106](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L106) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [113](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L113) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [118](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L118) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [120](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L120) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [123](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L123) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [126](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L126) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [136](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L136) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
+| [184](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L184) | 🟠 warning | ruff | `F632` | Use `!=` to compare constant literals |
+| [274](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/runallimages.py#L274) | 🟠 warning | ruff | `F632` | Use `==` to compare constant literals |
 
 </details>
 
@@ -107,7 +111,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [23](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/scripts/FRB_search.sh#L23) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
-| [30](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/sites/ASKAP/scripts/FRB_search.sh#L30) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
+| [23](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/scripts/FRB_search.sh#L23) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
+| [30](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/sites/ASKAP/scripts/FRB_search.sh#L30) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
 
 </details>

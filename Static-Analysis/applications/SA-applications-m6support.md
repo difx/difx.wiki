@@ -3,20 +3,24 @@
 
 [Static Analysis](Static-Analysis) › applications › **m6support**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | shellcheck | Total |
-|---|---:|---:|
-| 🔴 error | 2 | 2 |
-| 🟠 warning | 50 | 50 |
-| **Total** | **52** | **52** |
+| Severity | ruff | shellcheck | Total |
+|---|---:|---:|---:|
+| 🔴 error | 0 | 2 | 2 |
+| 🟠 warning | 0 | 50 | 50 |
+| **Total** | **0** | **52** | **52** |
 
 Scripts only (not built by `install-difx`): 2 Python and 8 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -45,36 +49,36 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [97](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L97) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [98](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L98) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [102](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L102) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [142](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L142) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [143](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L143) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [144](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L144) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [145](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L145) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [163](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L163) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
-| [167](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L167) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'done' (or quote to make it literal). |
-| [175](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [194](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L194) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [201](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L201) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [203](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L203) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [213](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L213) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [214](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L214) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk0 appears unused. Verify use (or export if used externally). |
-| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk1 appears unused. Verify use (or export if used externally). |
-| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk2 appears unused. Verify use (or export if used externally). |
-| [215](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk3 appears unused. Verify use (or export if used externally). |
-| [216](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk4 appears unused. Verify use (or export if used externally). |
-| [216](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk5 appears unused. Verify use (or export if used externally). |
-| [216](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk6 appears unused. Verify use (or export if used externally). |
-| [216](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk7 appears unused. Verify use (or export if used externally). |
-| [264](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L264) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
-| [269](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L269) | 🟠 warning | shellcheck | `SC2154` | n is referenced but not assigned. |
-| [276](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L276) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [280](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L280) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [281](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L281) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [296](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L296) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
-| [342](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammer.sh#L342) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [97](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L97) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [98](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L98) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [102](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L102) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [142](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L142) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [143](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L143) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [144](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L144) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [145](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L145) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [163](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L163) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [167](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L167) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'done' (or quote to make it literal). |
+| [175](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [194](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L194) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [201](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L201) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [203](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L203) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [213](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L213) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [214](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L214) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [215](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk0 appears unused. Verify use (or export if used externally). |
+| [215](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk1 appears unused. Verify use (or export if used externally). |
+| [215](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk2 appears unused. Verify use (or export if used externally). |
+| [215](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2034` | disk3 appears unused. Verify use (or export if used externally). |
+| [216](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk4 appears unused. Verify use (or export if used externally). |
+| [216](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk5 appears unused. Verify use (or export if used externally). |
+| [216](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk6 appears unused. Verify use (or export if used externally). |
+| [216](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L216) | 🟠 warning | shellcheck | `SC2034` | disk7 appears unused. Verify use (or export if used externally). |
+| [264](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L264) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
+| [269](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L269) | 🟠 warning | shellcheck | `SC2154` | n is referenced but not assigned. |
+| [276](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L276) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [280](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L280) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [281](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L281) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [296](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L296) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [342](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammer.sh#L342) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
 
 </details>
 
@@ -82,10 +86,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [13](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammerplot.sh#L13) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [15](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammerplot.sh#L15) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammerplot.sh#L16) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [29](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/hammerplot.sh#L29) | 🔴 error | shellcheck | `SC2145` | Argument mixes string and array. Use \* or separate argument. |
+| [13](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammerplot.sh#L13) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [15](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammerplot.sh#L15) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [16](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammerplot.sh#L16) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [29](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/hammerplot.sh#L29) | 🔴 error | shellcheck | `SC2145` | Argument mixes string and array. Use \* or separate argument. |
 
 </details>
 
@@ -93,17 +97,17 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [61](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L61) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [67](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L67) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [89](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L89) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L93) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [98](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L98) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [99](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L99) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [100](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L100) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [101](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L101) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [102](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L102) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [103](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L103) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [139](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/prep-one-scan.sh#L139) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [61](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L61) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [67](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L67) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [89](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L89) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [93](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L93) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [98](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L98) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [99](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L99) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [100](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L100) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [101](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L101) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [102](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L102) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [103](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L103) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [139](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/prep-one-scan.sh#L139) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
 
 </details>
 
@@ -111,11 +115,11 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/set-read-ahead.sh#L12) | 🟠 warning | shellcheck | `SC2034` | default appears unused. Verify use (or export if used externally). |
-| [13](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/set-read-ahead.sh#L13) | 🟠 warning | shellcheck | `SC2034` | faster appears unused. Verify use (or export if used externally). |
-| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/set-read-ahead.sh#L26) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/set-read-ahead.sh#L42) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
-| [42](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/set-read-ahead.sh#L42) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [12](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/set-read-ahead.sh#L12) | 🟠 warning | shellcheck | `SC2034` | default appears unused. Verify use (or export if used externally). |
+| [13](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/set-read-ahead.sh#L13) | 🟠 warning | shellcheck | `SC2034` | faster appears unused. Verify use (or export if used externally). |
+| [26](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/set-read-ahead.sh#L26) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [42](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/set-read-ahead.sh#L42) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
+| [42](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/set-read-ahead.sh#L42) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
 
 </details>
 
@@ -123,7 +127,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [13](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/fillerfrac.sh#L13) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [13](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/fillerfrac.sh#L13) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
 
 </details>
 
@@ -131,6 +135,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/m6support/glitchplot.sh#L26) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [26](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/m6support/glitchplot.sh#L26) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
 
 </details>

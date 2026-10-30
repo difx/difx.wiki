@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **espresso**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,9 +13,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 26 Python and 0 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -34,8 +38,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [690](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espresso.py#L690) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [691](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espresso.py#L691) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [690](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espresso.py#L690) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [691](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espresso.py#L691) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -43,8 +47,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [426](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espressolaunch.py#L426) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [427](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espressolaunch.py#L427) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [426](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espressolaunch.py#L426) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [427](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espressolaunch.py#L427) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -52,8 +56,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espressoprep.py#L190) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [191](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espressoprep.py#L191) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [190](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espressoprep.py#L190) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [191](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espressoprep.py#L191) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -61,7 +65,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [624](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/espressolib.py#L624) | 🔴 error | ruff | `F821` | Undefined name `time` |
+| [624](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/espressolib.py#L624) | 🔴 error | ruff | `F821` | Undefined name `time` |
 
 </details>
 
@@ -69,7 +73,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [104](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/mk5scans.py#L104) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [104](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/mk5scans.py#L104) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -77,6 +81,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [89](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/espresso/polswapfreqDiFX.py#L89) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (7 syntax errors in file; Python 2?) |
+| [89](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/espresso/polswapfreqDiFX.py#L89) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (7 syntax errors in file; Python 2?) |
 
 </details>

@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **vis2screen**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,9 +13,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 20 Python and 0 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -34,7 +38,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [249](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/vis2screen/plotDiFXPCal.py#L249) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
+| [249](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/vis2screen/plotDiFXPCal.py#L249) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
 
 </details>
 
@@ -42,7 +46,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [152](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/vis2screen/removeNonzoomAutosDiFX.py#L152) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [152](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/vis2screen/removeNonzoomAutosDiFX.py#L152) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -50,7 +54,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/vis2screen/removeZerovalAutoDiFX.py#L37) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [37](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/vis2screen/removeZerovalAutoDiFX.py#L37) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -58,6 +62,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [59](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/vis2screen/stripantennaDiFX.py#L59) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [59](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/vis2screen/stripantennaDiFX.py#L59) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>

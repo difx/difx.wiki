@@ -3,21 +3,25 @@
 
 [Static Analysis](Static-Analysis) › utilities › **misc**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 2 | 0 | 0 | 2 |
-| 🟠 warning | 0 | 0 | 1 | 0 | 1 |
-| ⚪ style | 3 | 0 | 0 | 22 | 25 |
-| **Total** | **3** | **2** | **1** | **22** | **28** |
+| Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 🔴 error | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
+| 🟠 warning | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
+| ⚪ style | 0 | 0 | 3 | 0 | 0 | 22 | 25 |
+| **Total** | **0** | **0** | **3** | **2** | **1** | **22** | **28** |
 
 1 compiled files, 1 C/C++ sources and headers, 11 Python and 1 shell scripts, 41 tracked files analysed.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -39,7 +43,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [21](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
+| [21](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -47,7 +51,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [131](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
+| [131](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -55,7 +59,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [6](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/update_eop#L6) | 🟠 warning | shellcheck | `SC2034` | COMMAND appears unused. Verify use (or export if used externally). |
+| [6](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/update_eop#L6) | 🟠 warning | shellcheck | `SC2034` | COMMAND appears unused. Verify use (or export if used externally). |
 
 </details>
 
@@ -63,13 +67,13 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
-| [93](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
-| [147](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L147) | ⚪ style | typos | `typo` | `exluded` should be `excluded, exuded` |
-| [288](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L288) | ⚪ style | typos | `typo` | `remeber` should be `remember` |
-| [501](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L501) | ⚪ style | typos | `typo` | `defintion` should be `definition` |
-| [688](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L688) | ⚪ style | typos | `typo` | `sceen` should be `scene, seen, screen, scheme` |
-| [689](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/pcList.pl#L689) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [93](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [93](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [147](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L147) | ⚪ style | typos | `typo` | `exluded` should be `excluded, exuded` |
+| [288](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L288) | ⚪ style | typos | `typo` | `remeber` should be `remember` |
+| [501](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L501) | ⚪ style | typos | `typo` | `defintion` should be `definition` |
+| [688](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L688) | ⚪ style | typos | `typo` | `sceen` should be `scene, seen, screen, scheme` |
+| [689](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/pcList.pl#L689) | ⚪ style | typos | `typo` | `recor` should be `record` |
 
 </details>
 
@@ -77,10 +81,10 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [274](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L274) | ⚪ style | typos | `typo` | `assiming` should be `assuming` |
-| [513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `Speficy` should be `Specify` |
-| [513](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
-| [515](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/vex2setup.pl#L515) | ⚪ style | typos | `typo` | `Specift` should be `Specify` |
+| [274](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/vex2setup.pl#L274) | ⚪ style | typos | `typo` | `assiming` should be `assuming` |
+| [513](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `Speficy` should be `Specify` |
+| [513](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
+| [515](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/vex2setup.pl#L515) | ⚪ style | typos | `typo` | `Specift` should be `Specify` |
 
 </details>
 
@@ -88,9 +92,9 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
-| [184](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
-| [238](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
+| [20](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
+| [184](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
+| [238](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
 
 </details>
 
@@ -98,8 +102,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [82](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m6modinit.py#L82) | ⚪ style | typos | `typo` | `LENGHT` should be `LENGTH` |
-| [221](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/m6modinit.py#L221) | ⚪ style | typos | `typo` | `partions` should be `partitions, portions` |
+| [82](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/m6modinit.py#L82) | ⚪ style | typos | `typo` | `LENGHT` should be `LENGTH` |
+| [221](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/m6modinit.py#L221) | ⚪ style | typos | `typo` | `partions` should be `partitions, portions` |
 
 </details>
 
@@ -107,8 +111,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [109](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/startcorr.pl#L109) | ⚪ style | typos | `typo` | `Exeriment` should be `Experiment` |
-| [290](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/startcorr.pl#L290) | ⚪ style | typos | `typo` | `reponse` should be `response` |
+| [109](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/startcorr.pl#L109) | ⚪ style | typos | `typo` | `Exeriment` should be `Experiment` |
+| [290](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/startcorr.pl#L290) | ⚪ style | typos | `typo` | `reponse` should be `response` |
 
 </details>
 
@@ -116,7 +120,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/addMark5b.pl#L37) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
+| [37](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/addMark5b.pl#L37) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
 
 </details>
 
@@ -124,7 +128,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/addVDIF.pl#L46) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
+| [46](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/addVDIF.pl#L46) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
 
 </details>
 
@@ -132,7 +136,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [18](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/clockshift.py#L18) | ⚪ style | typos | `typo` | `asssumed` should be `assumed` |
+| [18](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/clockshift.py#L18) | ⚪ style | typos | `typo` | `asssumed` should be `assumed` |
 
 </details>
 
@@ -140,7 +144,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [162](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/geteop.pl#L162) | ⚪ style | typos | `typo` | `reformated` should be `reformatted` |
+| [162](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/geteop.pl#L162) | ⚪ style | typos | `typo` | `reformated` should be `reformatted` |
 
 </details>
 
@@ -148,7 +152,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [19](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/updateDelay.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
+| [19](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/updateDelay.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
 
 </details>
 
@@ -156,7 +160,7 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/updateRate.pl#L16) | ⚪ style | typos | `typo` | `argment` should be `argument` |
+| [16](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/updateRate.pl#L16) | ⚪ style | typos | `typo` | `argment` should be `argument` |
 
 </details>
 
@@ -164,6 +168,6 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [19](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/utilities/misc/updateclocks.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
+| [19](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/utilities/misc/updateclocks.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
 
 </details>

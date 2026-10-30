@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **datasim**
 
-Branch **dev** @ [`4b8043120c`](https://github.com/difx/difx/commit/4b8043120c573e001c9477d194435929cce0991c) (2026-10-29), analysed 2026-10-29.  
+Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | shellcheck | Total |
@@ -14,9 +14,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 0 Python and 2 shell scripts.
 
-## Changes
+## New since 2026-10-29 (0)
 
-First analysed run on this branch; nothing to compare.
+None.
+
+## Fixed since 2026-10-29 (0)
+
+None.
 
 ## By check
 
@@ -44,28 +48,28 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [8](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L8) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [12](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L12) | 🟠 warning | shellcheck | `SC2034` | verb appears unused. Verify use (or export if used externally). |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L16) | 🔴 error | shellcheck | `SC2070` | -n doesn't work with unquoted arguments. Quote or use \[\[ \]\]. |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L16) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [16](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L16) | 🟠 warning | shellcheck | `SC1090` | ShellCheck can't follow non-constant source. Use a directive to specify location. |
-| [40](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L40) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [56](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L56) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [126](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L126) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [129](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L129) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [130](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L130) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [142](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L142) | 🟠 warning | shellcheck | `SC2034` | comment appears unused. Verify use (or export if used externally). |
-| [180](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L180) | 🟠 warning | shellcheck | `SC2034` | wdir appears unused. Verify use (or export if used externally). |
-| [182](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L182) | 🟠 warning | shellcheck | `SC2034` | sob appears unused. Verify use (or export if used externally). |
-| [189](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L189) | 🟠 warning | shellcheck | `SC2034` | scan appears unused. Verify use (or export if used externally). |
-| [190](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L190) | 🟠 warning | shellcheck | `SC2034` | hopsrc appears unused. Verify use (or export if used externally). |
-| [217](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L217) | 🟠 warning | shellcheck | `SC2206` | Quote to prevent word splitting/globbing, or split robustly with mapfile or read -a. |
-| [219](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L219) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [220](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L220) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [394](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L394) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [428](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L428) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [431](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L431) | 🟠 warning | shellcheck | `SC2206` | Quote to prevent word splitting/globbing, or split robustly with mapfile or read -a. |
-| [447](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/genv2dvex.sh#L447) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [8](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L8) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [12](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L12) | 🟠 warning | shellcheck | `SC2034` | verb appears unused. Verify use (or export if used externally). |
+| [16](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L16) | 🔴 error | shellcheck | `SC2070` | -n doesn't work with unquoted arguments. Quote or use \[\[ \]\]. |
+| [16](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L16) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [16](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L16) | 🟠 warning | shellcheck | `SC1090` | ShellCheck can't follow non-constant source. Use a directive to specify location. |
+| [40](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L40) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [56](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L56) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [126](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L126) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [129](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L129) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [130](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L130) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [142](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L142) | 🟠 warning | shellcheck | `SC2034` | comment appears unused. Verify use (or export if used externally). |
+| [180](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L180) | 🟠 warning | shellcheck | `SC2034` | wdir appears unused. Verify use (or export if used externally). |
+| [182](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L182) | 🟠 warning | shellcheck | `SC2034` | sob appears unused. Verify use (or export if used externally). |
+| [189](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L189) | 🟠 warning | shellcheck | `SC2034` | scan appears unused. Verify use (or export if used externally). |
+| [190](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L190) | 🟠 warning | shellcheck | `SC2034` | hopsrc appears unused. Verify use (or export if used externally). |
+| [217](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L217) | 🟠 warning | shellcheck | `SC2206` | Quote to prevent word splitting/globbing, or split robustly with mapfile or read -a. |
+| [219](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L219) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [220](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L220) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [394](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L394) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [428](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L428) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [431](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L431) | 🟠 warning | shellcheck | `SC2206` | Quote to prevent word splitting/globbing, or split robustly with mapfile or read -a. |
+| [447](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/genv2dvex.sh#L447) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
 
 </details>
 
@@ -73,8 +77,8 @@ First analysed run on this branch; nothing to compare.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [26](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/postproc.sh#L26) | 🔴 error | shellcheck | `SC2157` | Argument to -z is always false due to literal strings. |
-| [44](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/postproc.sh#L44) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
-| [50](https://github.com/difx/difx/blob/4b8043120c573e001c9477d194435929cce0991c/applications/datasim/scripts/postproc.sh#L50) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
+| [26](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/postproc.sh#L26) | 🔴 error | shellcheck | `SC2157` | Argument to -z is always false due to literal strings. |
+| [44](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/postproc.sh#L44) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
+| [50](https://github.com/difx/difx/blob/198d31f31760b12346ece2fb0606b2669793c5f8/applications/datasim/scripts/postproc.sh#L50) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
 
 </details>
