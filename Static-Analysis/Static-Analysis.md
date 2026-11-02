@@ -3,18 +3,18 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`198d31f317`](https://github.com/difx/difx/commit/198d31f31760b12346ece2fb0606b2669793c5f8) (2026-10-30), analysed 2026-10-30.  
+Branch **dev** @ [`529330c3b3`](https://github.com/difx/difx/commit/529330c3b3a54095c726f416fd7ae742932e5419) (2026-10-30), analysed 2026-10-30.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-10-29 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [codifio](SA-libraries-codifio) | 10 | 1 |  | 56 |  |  | 82 | 138 | 1 | 18 |
+| [codifio](SA-libraries-codifio) | 10 | 1 |  | 49 |  |  | 78 | 127 | 3 | 31 |
 | [difxio](SA-libraries-difxio) | 51 | 1 | 3 | 123 | 2 |  | 100 | 228 |  | 1 |
 | [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 4 | 6 |  |  | 27 | 37 |  |  |
 | [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 39 | 57 |  |  |
-| [mark5access](SA-libraries-mark5access) | 37 | 13 | 4 | 415 | 9 | 28 | 135 | 591 |  |  |
+| [mark5access](SA-libraries-mark5access) | 37 | 13 | 4 | 414 | 9 | 28 | 135 | 590 |  | 1 |
 | [mark6sg](SA-libraries-mark6sg) |  | 2 |  |  |  |  |  |  |  |  |
 | [python](SA-libraries-python) |  | 46 | 1 |  |  |  |  | 1 |  |  |
 | [vdifio](SA-libraries-vdifio) | 38 | 10 | 1 | 266 | 6 | 2 | 140 | 415 |  |  |
@@ -34,7 +34,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [difx2fits](SA-applications-difx2fits) | 29 | 7 | 2 | 149 | 5 | 1 | 122 | 279 |  |  |
 | [difx2mark4](SA-applications-difx2mark4) |  | 1 | 1 |  |  |  |  | 1 |  |  |
 | [difxcalc11](SA-applications-difxcalc11) |  | 1 | 3 | 3 |  |  |  | 6 |  |  |
-| [espresso](SA-applications-espresso) |  | 26 | 9 |  |  |  |  | 9 |  |  |
+| [espresso](SA-applications-espresso) |  | 26 | 9 |  |  |  | 5 | 14 | 5 |  |
 | [guiServer](SA-applications-guiServer) |  | 26 | 13 |  |  |  |  | 13 |  |  |
 | [m6support](SA-applications-m6support) |  | 10 | 2 | 50 |  |  |  | 52 |  |  |
 | [mk5daemon](SA-applications-mk5daemon) |  | 11 | 3 |  |  |  |  | 3 |  |  |
@@ -71,11 +71,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4301** findings in 38 components and script directories: 337 error, 1908 warning, 135 performance, 34 portability, 1887 style; 1 new and 19 fixed since 2026-10-29.
+**4294** findings in 38 components and script directories: 337 error, 1900 warning, 135 performance, 34 portability, 1888 style; 8 new and 33 fixed since 2026-10-29.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-10-30 | `198d31f317` | 4301 | 337 | 1908 | 1 | 19 |
+| 2026-10-30 | `529330c3b3` | 4294 | 337 | 1900 | 8 | 33 |
 | 2026-10-29 | `4b8043120c` | 4319 | 337 | 1913 |  |  |
