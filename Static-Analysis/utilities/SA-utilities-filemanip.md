@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **filemanip**
 
-Branch **dev** @ [`529330c3b3`](https://github.com/difx/difx/commit/529330c3b3a54095c726f416fd7ae742932e5419) (2026-10-30), analysed 2026-10-30.  
+Branch **dev** @ [`7c326575d0`](https://github.com/difx/difx/commit/7c326575d05c56853730b8add30a5a8a00e92e24) (2026-11-02), analysed 2026-11-02.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 7 Python and 0 shell scripts.
 
-## New since 2026-10-29 (0)
+## New since 2026-10-30 (0)
 
 None.
 
-## Fixed since 2026-10-29 (0)
+## Fixed since 2026-10-30 (0)
 
 None.
 
@@ -37,7 +37,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [52](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/changemk5filetime.py#L52) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [52](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/changemk5filetime.py#L52) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -45,7 +45,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [26](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/extract_second5B.py#L26) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (25 syntax errors in file; Python 2?) |
+| [26](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/extract_second5B.py#L26) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (25 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -53,7 +53,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/extract_second5Bbytes.py#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (25 syntax errors in file; Python 2?) |
+| [27](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/extract_second5Bbytes.py#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (25 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -61,7 +61,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [71](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/pylibMk5B.py#L71) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
+| [71](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/pylibMk5B.py#L71) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -69,7 +69,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [22](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/retime5B.py#L22) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (20 syntax errors in file; Python 2?) |
+| [22](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/retime5B.py#L22) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (20 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -77,6 +77,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/utilities/filemanip/xcorr5b.py#L37) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (32 syntax errors in file; Python 2?) |
+| [37](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/utilities/filemanip/xcorr5b.py#L37) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (32 syntax errors in file; Python 2?) |
 
 </details>

@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **espresso**
 
-Branch **dev** @ [`529330c3b3`](https://github.com/difx/difx/commit/529330c3b3a54095c726f416fd7ae742932e5419) (2026-10-30), analysed 2026-10-30.  
+Branch **dev** @ [`7c326575d0`](https://github.com/difx/difx/commit/7c326575d05c56853730b8add30a5a8a00e92e24) (2026-11-02), analysed 2026-11-02.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | typos | Total |
@@ -14,17 +14,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 0 compiled files, 0 C/C++ sources and headers, 26 Python and 0 shell scripts, 31 tracked files analysed.
 
-## New since 2026-10-29 (5)
+## New since 2026-10-30 (0)
 
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| applications/espresso/disk_exper.py | [25](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/disk_exper.py#L25) | ⚪ style | typos | `typo` | `progam` should be `program` |
-| applications/espresso/espresso.py | [282](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espresso.py#L282) | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
-| applications/espresso/espressolaunch.py | [108](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressolaunch.py#L108) | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
-| applications/espresso/plot_logtime.py | [36](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/plot_logtime.py#L36) | ⚪ style | typos | `typo` | `Xwindows` should be `X` |
-| applications/espresso/polswapfreqDiFX.py | [132](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/polswapfreqDiFX.py#L132) | ⚪ style | typos | `typo` | `visbility` should be `visibility` |
+None.
 
-## Fixed since 2026-10-29 (0)
+## Fixed since 2026-10-30 (0)
 
 None.
 
@@ -42,23 +36,23 @@ None.
 
 ## By file
 
-<details><summary><code>applications/espresso/espresso.py</code> — 2 error, 1 style, 1 new</summary>
+<details><summary><code>applications/espresso/espresso.py</code> — 2 error, 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [282](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espresso.py#L282) 🆕 | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
-| [690](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espresso.py#L690) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [691](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espresso.py#L691) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [282](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espresso.py#L282) | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
+| [690](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espresso.py#L690) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [691](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espresso.py#L691) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
-<details><summary><code>applications/espresso/espressolaunch.py</code> — 2 error, 1 style, 1 new</summary>
+<details><summary><code>applications/espresso/espressolaunch.py</code> — 2 error, 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [108](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressolaunch.py#L108) 🆕 | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
-| [426](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressolaunch.py#L426) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [427](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressolaunch.py#L427) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [108](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressolaunch.py#L108) | ⚪ style | typos | `typo` | `enviroment` should be `environment` |
+| [426](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressolaunch.py#L426) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [427](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressolaunch.py#L427) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -66,17 +60,17 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [190](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressoprep.py#L190) | 🔴 error | ruff | `F821` | Undefined name `parser` |
-| [191](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressoprep.py#L191) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [190](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressoprep.py#L190) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [191](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressoprep.py#L191) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
-<details><summary><code>applications/espresso/polswapfreqDiFX.py</code> — 1 error, 1 style, 1 new</summary>
+<details><summary><code>applications/espresso/polswapfreqDiFX.py</code> — 1 error, 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [89](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/polswapfreqDiFX.py#L89) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (7 syntax errors in file; Python 2?) |
-| [132](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/polswapfreqDiFX.py#L132) 🆕 | ⚪ style | typos | `typo` | `visbility` should be `visibility` |
+| [89](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/polswapfreqDiFX.py#L89) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (7 syntax errors in file; Python 2?) |
+| [132](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/polswapfreqDiFX.py#L132) | ⚪ style | typos | `typo` | `visbility` should be `visibility` |
 
 </details>
 
@@ -84,7 +78,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [624](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/espressolib.py#L624) | 🔴 error | ruff | `F821` | Undefined name `time` |
+| [624](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/espressolib.py#L624) | 🔴 error | ruff | `F821` | Undefined name `time` |
 
 </details>
 
@@ -92,22 +86,22 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [104](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/mk5scans.py#L104) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [104](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/mk5scans.py#L104) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
-<details><summary><code>applications/espresso/disk_exper.py</code> — 1 style, 1 new</summary>
+<details><summary><code>applications/espresso/disk_exper.py</code> — 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [25](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/disk_exper.py#L25) 🆕 | ⚪ style | typos | `typo` | `progam` should be `program` |
+| [25](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/disk_exper.py#L25) | ⚪ style | typos | `typo` | `progam` should be `program` |
 
 </details>
 
-<details><summary><code>applications/espresso/plot_logtime.py</code> — 1 style, 1 new</summary>
+<details><summary><code>applications/espresso/plot_logtime.py</code> — 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [36](https://github.com/difx/difx/blob/529330c3b3a54095c726f416fd7ae742932e5419/applications/espresso/plot_logtime.py#L36) 🆕 | ⚪ style | typos | `typo` | `Xwindows` should be `X` |
+| [36](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/espresso/plot_logtime.py#L36) | ⚪ style | typos | `typo` | `Xwindows` should be `X` |
 
 </details>
