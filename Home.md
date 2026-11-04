@@ -16,6 +16,8 @@ These pages are for developers and users of the DiFX Correlator.
 
 [[Static Analysis|Static-Analysis]]: Static-analysis results (compiler warnings, clang-tidy, cppcheck, ruff, shellcheck, typos) for the dev branch
 
+[[Code Review|Code-Review]]: Claude Review for the dev branch
+
 [[Change Log|changelog]]: A history of the changes made with each DiFX release (maintained since DiFX2.0)
 
 🔖  [[Plans for the next release | nextrelease]]: A listing of tests and changes to be completed before the next DiFX release
