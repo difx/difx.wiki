@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › sites › **USNO**
 
-Branch **dev** @ [`36a750de9a`](https://github.com/difx/difx/commit/36a750de9a2a1b09dd047adbc66321db27d337e8) (2026-11-04), analysed 2026-11-06.  
+Branch **dev** @ [`0cb4ab6f64`](https://github.com/difx/difx/commit/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a) (2026-11-07), analysed 2026-11-07.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | shellcheck | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 2 Python and 1 shell scripts.
 
-## New since 2026-11-02 (0)
+## New since 2026-11-06 (0)
 
 None.
 
-## Fixed since 2026-11-02 (0)
+## Fixed since 2026-11-06 (0)
 
 None.
 
@@ -37,7 +37,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/sites/USNO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| [39](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/USNO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -45,6 +45,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [150](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/sites/USNO/openSWIN.py#L150) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (6 syntax errors in file; Python 2?) |
+| [150](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/USNO/openSWIN.py#L150) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (6 syntax errors in file; Python 2?) |
 
 </details>
