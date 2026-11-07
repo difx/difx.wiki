@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › libraries › **mark6sg**
 
-Branch **dev** @ [`7c326575d0`](https://github.com/difx/difx/commit/7c326575d05c56853730b8add30a5a8a00e92e24) (2026-11-02), analysed 2026-11-02.  
+Branch **dev** @ [`36a750de9a`](https://github.com/difx/difx/commit/36a750de9a2a1b09dd047adbc66321db27d337e8) (2026-11-04), analysed 2026-11-06.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -12,11 +12,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 2 Python and 0 shell scripts.
 
-## New since 2026-10-30 (0)
+## New since 2026-11-02 (0)
 
 None.
 
-## Fixed since 2026-10-30 (0)
+## Fixed since 2026-11-02 (0)
 
 None.
 

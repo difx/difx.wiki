@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **guiServer**
 
-Branch **dev** @ [`7c326575d0`](https://github.com/difx/difx/commit/7c326575d05c56853730b8add30a5a8a00e92e24) (2026-11-02), analysed 2026-11-02.  
+Branch **dev** @ [`36a750de9a`](https://github.com/difx/difx/commit/36a750de9a2a1b09dd047adbc66321db27d337e8) (2026-11-04), analysed 2026-11-06.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 26 Python and 0 shell scripts.
 
-## New since 2026-10-30 (0)
+## New since 2026-11-02 (0)
 
 None.
 
-## Fixed since 2026-10-30 (0)
+## Fixed since 2026-11-02 (0)
 
 None.
 
@@ -38,11 +38,11 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [83](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/delayCalculator.py#L83) | 🔴 error | ruff | `F821` | Undefined name `os` |
-| [91](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/delayCalculator.py#L91) | 🔴 error | ruff | `F821` | Undefined name `os` |
-| [95](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/delayCalculator.py#L95) | 🔴 error | ruff | `F821` | Undefined name `os` |
-| [99](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/delayCalculator.py#L99) | 🔴 error | ruff | `F821` | Undefined name `os` |
-| [103](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/delayCalculator.py#L103) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [83](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/delayCalculator.py#L83) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [91](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/delayCalculator.py#L91) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [95](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/delayCalculator.py#L95) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [99](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/delayCalculator.py#L99) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [103](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/delayCalculator.py#L103) | 🔴 error | ruff | `F821` | Undefined name `os` |
 
 </details>
 
@@ -50,8 +50,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [210](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXMessages#L210) | 🔴 error | ruff | `F821` | Undefined name `tmpStr` |
-| [338](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXMessages#L338) | 🔴 error | ruff | `F821` | Undefined name `tmpStr` |
+| [210](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXMessages#L210) | 🔴 error | ruff | `F821` | Undefined name `tmpStr` |
+| [338](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXMessages#L338) | 🔴 error | ruff | `F821` | Undefined name `tmpStr` |
 
 </details>
 
@@ -59,7 +59,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [2414](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXControl.py#L2414) | 🔴 error | ruff | `F821` | Undefined name `DifxCommand` |
+| [2414](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXControl.py#L2414) | 🔴 error | ruff | `F821` | Undefined name `DifxCommand` |
 
 </details>
 
@@ -67,7 +67,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [148](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXJobControl#L148) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [148](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXJobControl#L148) | 🔴 error | ruff | `F821` | Undefined name `os` |
 
 </details>
 
@@ -75,7 +75,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [87](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXQueue.py#L87) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (8 syntax errors in file; Python 2?) |
+| [87](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXQueue.py#L87) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (8 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -83,7 +83,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [56](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXls#L56) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [56](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXls#L56) | 🔴 error | ruff | `F821` | Undefined name `os` |
 
 </details>
 
@@ -91,7 +91,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [51](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXmkdir#L51) | 🔴 error | ruff | `F821` | Undefined name `os` |
+| [51](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXmkdir#L51) | 🔴 error | ruff | `F821` | Undefined name `os` |
 
 </details>
 
@@ -99,6 +99,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [41](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/applications/guiServer/pythonClient/DiFXrunQueue.py#L41) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (36 syntax errors in file; Python 2?) |
+| [41](https://github.com/difx/difx/blob/36a750de9a2a1b09dd047adbc66321db27d337e8/applications/guiServer/pythonClient/DiFXrunQueue.py#L41) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (36 syntax errors in file; Python 2?) |
 
 </details>
