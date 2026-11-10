@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › sites › **Haystack**
 
-Branch **dev** @ [`0cb4ab6f64`](https://github.com/difx/difx/commit/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a) (2026-11-07), analysed 2026-11-07.  
+Branch **dev** @ [`31a3fae5fe`](https://github.com/difx/difx/commit/31a3fae5fe928dcb6024989c7f3b24494060e447) (2026-11-09), analysed 2026-11-10.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | shellcheck | Total |
@@ -14,11 +14,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 9 Python and 9 shell scripts.
 
-## New since 2026-11-06 (0)
+## New since 2026-11-07 (0)
 
 None.
 
-## Fixed since 2026-11-06 (0)
+## Fixed since 2026-11-07 (0)
 
 None.
 
@@ -51,8 +51,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [147](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-track-antab.py#L147) | 🔴 error | ruff | `F821` | Undefined name `ant` |
-| [147](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-track-antab.py#L147) | 🔴 error | ruff | `F821` | Undefined name `ant` |
+| [147](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-track-antab.py#L147) | 🔴 error | ruff | `F821` | Undefined name `ant` |
+| [147](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-track-antab.py#L147) | 🔴 error | ruff | `F821` | Undefined name `ant` |
 
 </details>
 
@@ -60,86 +60,86 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [139](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L139) | 🟠 warning | shellcheck | `SC2034` | EXALMA appears unused. Verify use (or export if used externally). |
-| [199](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L199) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [241](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L241) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [254](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L254) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [256](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L256) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [258](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L258) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [260](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L260) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [262](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L262) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [264](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L264) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [266](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L266) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [268](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L268) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [270](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L270) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [280](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L280) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [283](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L283) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [308](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L308) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [315](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L315) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [318](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L318) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [324](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L324) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [332](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L332) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [376](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L376) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [391](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L391) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [405](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L405) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [418](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L418) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [429](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L429) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [430](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L430) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [431](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L431) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [434](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L434) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [444](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L444) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [460](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L460) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [478](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L478) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [495](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L495) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [496](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L496) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [499](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L499) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [502](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L502) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [505](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L505) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [511](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L511) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [512](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L512) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [515](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L515) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [518](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L518) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [524](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L524) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [525](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L525) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [528](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L528) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [531](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L531) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [540](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L540) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [541](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L541) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [544](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L544) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [547](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L547) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [550](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L550) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [556](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L556) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [557](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L557) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [560](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L560) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [563](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L563) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [566](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L566) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [618](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L618) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [619](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L619) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [619](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L619) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [620](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L620) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [620](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L620) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [625](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L625) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [635](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L635) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [636](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L636) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [648](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L648) | 🟠 warning | shellcheck | `SC2154` | evs is referenced but not assigned. |
-| [650](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L650) | 🟠 warning | shellcheck | `SC2154` | ers is referenced but not assigned (did you mean 'vers'?). |
-| [660](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L660) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [663](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L663) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [664](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L664) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [682](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L682) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [697](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L697) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [704](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L704) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [716](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L716) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [718](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L718) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [721](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L721) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [723](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L723) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [739](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L739) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [747](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L747) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [749](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L749) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [749](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L749) | 🟠 warning | shellcheck | `SC2154` | targ is referenced but not assigned. |
-| [767](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L767) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [776](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L776) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [796](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-tarballs.sh#L796) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [139](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L139) | 🟠 warning | shellcheck | `SC2034` | EXALMA appears unused. Verify use (or export if used externally). |
+| [199](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L199) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [241](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L241) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [254](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L254) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [256](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L256) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [258](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L258) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [260](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L260) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [262](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L262) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [264](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L264) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [266](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L266) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [268](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L268) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [270](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L270) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [280](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L280) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [283](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L283) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [308](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L308) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [315](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L315) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [318](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L318) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [324](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L324) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [332](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L332) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [376](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L376) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [391](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L391) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [405](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L405) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [418](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L418) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [429](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L429) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [430](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L430) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [431](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L431) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [434](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L434) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [444](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L444) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [460](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L460) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [478](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L478) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [495](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L495) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [496](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L496) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [499](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L499) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [502](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L502) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [505](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L505) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [511](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L511) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [512](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L512) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [515](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L515) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [518](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L518) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [524](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L524) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [525](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L525) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [528](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L528) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [531](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L531) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [540](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L540) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [541](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L541) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [544](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L544) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [547](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L547) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [550](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L550) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [556](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L556) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [557](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L557) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [560](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L560) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [563](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L563) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [566](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L566) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [618](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L618) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [619](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L619) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [619](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L619) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [620](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L620) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [620](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L620) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [625](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L625) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [635](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L635) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [636](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L636) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [648](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L648) | 🟠 warning | shellcheck | `SC2154` | evs is referenced but not assigned. |
+| [650](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L650) | 🟠 warning | shellcheck | `SC2154` | ers is referenced but not assigned (did you mean 'vers'?). |
+| [660](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L660) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [663](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L663) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [664](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L664) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [682](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L682) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [697](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L697) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [704](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L704) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [716](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L716) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [718](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L718) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [721](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L721) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [723](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L723) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [739](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L739) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [747](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L747) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [749](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L749) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [749](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L749) | 🟠 warning | shellcheck | `SC2154` | targ is referenced but not assigned. |
+| [767](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L767) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [776](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L776) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [796](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-tarballs.sh#L796) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
 
 </details>
 
@@ -147,22 +147,22 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L15) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [17](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L17) | 🔴 error | shellcheck | `SC2144` | -f doesn't work with globs. Use a for loop. |
-| [21](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L21) | 🟠 warning | shellcheck | `SC2010` | Don't use ls \| grep. Use a glob or a for loop with a condition to allow non-alphanumeric filenames. |
-| [36](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L36) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [37](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L37) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [41](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | proj is referenced but not assigned. |
-| [41](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | targ is referenced but not assigned. |
-| [41](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | class is referenced but not assigned. |
-| [48](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L48) | 🟠 warning | shellcheck | `SC2154` | subv is referenced but not assigned. |
-| [56](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L56) | 🟠 warning | shellcheck | `SC2154` | clobs is referenced but not assigned (did you mean 'clogs'?). |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | exp is referenced but not assigned (did you mean 'expn'?). |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | vers is referenced but not assigned. |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | ctry is referenced but not assigned. |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | stry is referenced but not assigned. |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | iter is referenced but not assigned. |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | relv is referenced but not assigned. |
+| [15](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L15) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [17](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L17) | 🔴 error | shellcheck | `SC2144` | -f doesn't work with globs. Use a for loop. |
+| [21](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L21) | 🟠 warning | shellcheck | `SC2010` | Don't use ls \| grep. Use a glob or a for loop with a condition to allow non-alphanumeric filenames. |
+| [36](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L36) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [37](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L37) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [41](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | proj is referenced but not assigned. |
+| [41](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | targ is referenced but not assigned. |
+| [41](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L41) | 🟠 warning | shellcheck | `SC2154` | class is referenced but not assigned. |
+| [48](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L48) | 🟠 warning | shellcheck | `SC2154` | subv is referenced but not assigned. |
+| [56](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L56) | 🟠 warning | shellcheck | `SC2154` | clobs is referenced but not assigned (did you mean 'clogs'?). |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | exp is referenced but not assigned (did you mean 'expn'?). |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | vers is referenced but not assigned. |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | ctry is referenced but not assigned. |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | stry is referenced but not assigned. |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | iter is referenced but not assigned. |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-release-check.sh#L75) | 🟠 warning | shellcheck | `SC2154` | relv is referenced but not assigned. |
 
 </details>
 
@@ -170,7 +170,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [36](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ancien/basedelete.py#L36) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
+| [36](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ancien/basedelete.py#L36) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -178,7 +178,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [45](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ancien/genmachines#L45) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (77 syntax errors in file; Python 2?) |
+| [45](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ancien/genmachines#L45) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (77 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -186,7 +186,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [30](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ancien/haystartdifx#L30) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (36 syntax errors in file; Python 2?) |
+| [30](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ancien/haystartdifx#L30) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (36 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -194,18 +194,18 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [67](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L67) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [72](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L72) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [77](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L77) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [82](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L82) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [87](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L87) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [97](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L97) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'then' (or quote to make it literal). |
-| [124](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L124) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [124](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L124) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
-| [133](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L133) | 🟠 warning | shellcheck | `SC2154` | jobs is referenced but not assigned (for output from commands, use "$(jobs ...)" ). |
-| [158](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L158) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'then' (or quote to make it literal). |
-| [178](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L178) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [230](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-jsgrind.sh#L230) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [67](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L67) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [72](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L72) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [77](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L77) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [82](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L82) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [87](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L87) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [97](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L97) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'then' (or quote to make it literal). |
+| [124](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L124) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [124](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L124) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
+| [133](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L133) | 🟠 warning | shellcheck | `SC2154` | jobs is referenced but not assigned (for output from commands, use "$(jobs ...)" ). |
+| [158](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L158) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'then' (or quote to make it literal). |
+| [178](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L178) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [230](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-jsgrind.sh#L230) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
 
 </details>
 
@@ -213,13 +213,13 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L20) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [43](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L43) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [44](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L44) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [46](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L46) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [65](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L65) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [75](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L75) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [81](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive.sh#L81) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
+| [20](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L20) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [43](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L43) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [44](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L44) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [46](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L46) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [65](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L65) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [75](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L75) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [81](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive.sh#L81) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
 
 </details>
 
@@ -227,12 +227,12 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [17](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L17) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [42](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L42) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [63](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L63) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [64](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L64) | 🟠 warning | shellcheck | `SC2034` | fn appears unused. Verify use (or export if used externally). |
-| [76](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L76) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
-| [82](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L82) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [17](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L17) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [42](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L42) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [63](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L63) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [64](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L64) | 🟠 warning | shellcheck | `SC2034` | fn appears unused. Verify use (or export if used externally). |
+| [76](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L76) | 🟠 warning | shellcheck | `SC2154` | ehtc is referenced but not assigned. |
+| [82](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-postdrive_mixedmode.sh#L82) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
 
 </details>
 
@@ -240,11 +240,11 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [10](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-antab.sh#L10) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [72](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-antab.sh#L72) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [84](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-antab.sh#L84) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [129](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-antab.sh#L129) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [130](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-antab.sh#L130) | 🟠 warning | shellcheck | `SC2154` | antablines is referenced but not assigned. |
+| [10](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-antab.sh#L10) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [72](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-antab.sh#L72) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [84](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-antab.sh#L84) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [129](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-antab.sh#L129) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [130](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-antab.sh#L130) | 🟠 warning | shellcheck | `SC2154` | antablines is referenced but not assigned. |
 
 </details>
 
@@ -252,10 +252,10 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [6](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-aeditjob.sh#L6) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [11](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-aeditjob.sh#L11) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [11](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-aeditjob.sh#L11) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [16](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-aeditjob.sh#L16) | 🟠 warning | shellcheck | `SC2063` | Grep uses regex, but this looks like a glob. |
+| [6](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-aeditjob.sh#L6) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [11](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-aeditjob.sh#L11) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [11](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-aeditjob.sh#L11) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [16](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-aeditjob.sh#L16) | 🟠 warning | shellcheck | `SC2063` | Grep uses regex, but this looks like a glob. |
 
 </details>
 
@@ -263,8 +263,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [10](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-pathfix.sh#L10) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [16](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/ehtc-pathfix.sh#L16) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [10](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-pathfix.sh#L10) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [16](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/ehtc-pathfix.sh#L16) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
 
 </details>
 
@@ -272,7 +272,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [51](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/meta-aa-2021.sh#L51) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
-| [109](https://github.com/difx/difx/blob/0cb4ab6f6485eb03d2eb0658ed2a281c95746e1a/sites/Haystack/ehtc/meta-aa-2021.sh#L109) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'done' (or quote to make it literal). |
+| [51](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/meta-aa-2021.sh#L51) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+| [109](https://github.com/difx/difx/blob/31a3fae5fe928dcb6024989c7f3b24494060e447/sites/Haystack/ehtc/meta-aa-2021.sh#L109) | 🟠 warning | shellcheck | `SC1010` | Use semicolon or linefeed before 'done' (or quote to make it literal). |
 
 </details>
