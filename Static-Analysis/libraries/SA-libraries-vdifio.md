@@ -6,707 +6,350 @@
 Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 🟠 warning | 21 | 188 | 57 | 0 | 0 | 0 | 266 |
-| 🔵 performance | 0 | 6 | 0 | 0 | 0 | 0 | 6 |
-| 🟣 portability | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
-| ⚪ style | 15 | 1 | 99 | 0 | 0 | 25 | 140 |
-| **Total** | **36** | **195** | **159** | **0** | **0** | **25** | **415** |
+| Severity | ruff | shellcheck | typos | Total |
+|---|---:|---:|---:|---:|
+| ⚪ style | 0 | 0 | 25 | 25 |
+| **Total** | **0** | **0** | **25** | **25** |
 
-38 compiled files, 45 C/C++ sources and headers, 9 Python and 1 shell scripts, 70 tracked files analysed.
+0 compiled files, 45 C/C++ sources and headers, 9 Python and 1 shell scripts, 70 tracked files analysed.
 
 ## New since 2026-11-10 (0)
 
 None.
 
-## Fixed since 2026-11-10 (0)
+## Fixed since 2026-11-10 (390)
 
-None.
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| libraries/vdifio/src/cornerturners.c | [8641](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/cornerturners.c#L8641) ↳ [8635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/cornerturners.c#L8635 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
+| libraries/vdifio/src/dateutils.c | [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/dateutils.c#L40) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
+| libraries/vdifio/src/dateutils.c | [41](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/dateutils.c#L41) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
+| libraries/vdifio/src/vdifbuffer.c | [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
+| libraries/vdifio/src/vdifbuffer.c | [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
+| libraries/vdifio/src/vdifbuffer.c | [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh3' can be declared as pointer to const |
+| libraries/vdifio/src/vdifbuffer.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L124) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
+| libraries/vdifio/src/vdifbuffer.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L124) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
+| libraries/vdifio/src/vdiffile.c | [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L83) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| libraries/vdifio/src/vdiffile.c | [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L83) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
+| libraries/vdifio/src/vdiffile.c | [117](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L117) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh0' can be declared as pointer to const |
+| libraries/vdifio/src/vdiffile.c | [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L143) ↳ [128](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L128 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/src/vdiffile.c | [250](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L250) | ⚪ style | cppcheck | `truncLongCastAssignment` | int result is assigned to long long variable. If the variable is long long to avoid loss of information, then you have loss of information. |
+| libraries/vdifio/src/vdiffile.c | [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L303) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'vh0' is never read |
+| libraries/vdifio/src/vdiffile.c | [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L303) | ⚪ style | cppcheck | `unreadVariable` | Variable 'vh0' is assigned a value that is never used. |
+| libraries/vdifio/src/vdiffile.c | [307](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L307) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh' can be declared as pointer to const |
+| libraries/vdifio/src/vdiffilereader.c | [126](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L126) ↳ [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L120 "Assignment 'fillpattern_=(unsigned char\*)malloc(2\*rd-&gt;details.frameSize)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fillpattern_ |
+| libraries/vdifio/src/vdiffilereader.c | [197](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L197) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
+| libraries/vdifio/src/vdiffilereader.c | [197](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L197) | 🟠 warning | compiler | `Wsign-compare` | operand of ‘?:’ changes signedness from ‘int’ to ‘size_t’ {aka ‘long unsigned int’} due to unsignedness of other operand |
+| libraries/vdifio/src/vdiffilereader.c | [205](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L205) | 🟣 portability | cppcheck | `arithOperationsOnVoidPointer` | 'buf' is of type 'void \*'. When using void pointers in calculations, the behaviour is undefined. |
+| libraries/vdifio/src/vdiffilereader.c | [211](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L211) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘uint_fast32_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/src/vdiffilereader.c | [321](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L321) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘uint_fast32_t’ {aka ‘long unsigned int’} |
+| libraries/vdifio/src/vdiffilereader.c | [574](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L574) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/src/vdiffilereader.c | [611](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L611) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/src/vdiffilereader.c | [635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L635) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
+| libraries/vdifio/src/vdiffilereader.c | [635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L635) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
+| libraries/vdifio/src/vdifio.c | [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L73) | ⚪ style | cppcheck | `constParameter` | Parameter 'stationid' can be declared as const array |
+| libraries/vdifio/src/vdifio.c | [188](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L188) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
+| libraries/vdifio/src/vdifio.c | [298](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L298) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'. |
+| libraries/vdifio/src/vdifio.c | [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L329) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [330](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L330) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [331](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L331) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [338](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L338) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [339](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L339) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [340](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L340) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [394](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L394) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 6) requires 'unsigned int' but the argument type is 'signed int'. |
+| libraries/vdifio/src/vdifio.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 8) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 9) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/src/vdifio.c | [447](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L447) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 6) requires 'unsigned int' but the argument type is 'signed int'. |
+| libraries/vdifio/src/vdifio.h | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L49) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [50](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L50) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [51](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L51) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [52](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L52) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [53](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L53) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L54) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L55) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L56) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L57) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L58) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L59) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [60](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L60) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L61) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [62](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L62) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L63) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/src/vdifio.h | [323](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L323) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '\*' is a garbage value |
+| libraries/vdifio/src/vdifio.h | [330](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L330) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '+' is a garbage value |
+| libraries/vdifio/src/vdifio.h | [332](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L332) | 🟠 warning | clang-tidy | `clang-analyzer-core.uninitialized.UndefReturn` | Undefined or garbage value returned to caller |
+| libraries/vdifio/src/vdifmux.c | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L112) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ |
+| libraries/vdifio/src/vdifmux.c | [919](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L919) ↳ [508](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L508 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| libraries/vdifio/utils/captureUDPVDIF.c | [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L122) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/captureUDPVDIF.c | [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L172) ↳ [147](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L147 "wtd.filename is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'wtd.filename' is reassigned a value before the old one has been used. |
+| libraries/vdifio/utils/checkVDIF.c | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L89) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesPerMark6Block’ |
+| libraries/vdifio/utils/checkVDIF.c | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L89) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesPerMark6Block' is assigned a value that is never used. |
+| libraries/vdifio/utils/checkVDIF.c | [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/checkVDIF.c | [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/checkVDIF.c | [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L297) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
+| libraries/vdifio/utils/checkVDIF.c | [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L297) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
+| libraries/vdifio/utils/checkVDIF.c | [349](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L349) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/checkVDIF.c | [365](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L365) ↳ [363](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L363 "Assuming that condition 'lastSecond&gt;=0' is not redundant") | 🟠 warning | cppcheck | `integerOverflowCond` | Either the condition 'lastSecond&gt;=0' is redundant or there is signed integer overflow for expression 'lastSecond-1'. |
+| libraries/vdifio/utils/checkVDIF.c | [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L367) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/checkVDIF.c | [404](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L404) ↳ [182](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L182 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/cleanVDIF.c | [50](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L50) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/cleanVDIF.c | [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L70) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'input==NULL' is always false |
+| libraries/vdifio/utils/cleanVDIF.c | [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L79) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/cleanVDIF.c | [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L79) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/cleanVDIF.c | [90](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L90) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/cleanVDIF.c | [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L93) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/cleanVDIF.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L97) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/cleanVDIF.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/cleanVDIF.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/cleanVDIF.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/cleanVDIF.c | [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/cleanVDIF.c | [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L134) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/cleanVDIF.c | [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L134) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/cleanVDIF.c | [147](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L147) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/cleanVDIF.c | [154](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L154) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| libraries/vdifio/utils/countVDIFPackets.c | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L49) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/countVDIFPackets.c | [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L84) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/countVDIFPackets.c | [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L88) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/extractSingleVDIFThread.c | [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L61) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L54 "Assuming that condition 'argc!=5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc==5' is always true |
+| libraries/vdifio/utils/extractSingleVDIFThread.c | [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L83) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/extractSingleVDIFThread.c | [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L83) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/extractSingleVDIFThread.c | [96](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L96) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/extractSingleVDIFThread.c | [100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L100) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L48) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'pch' can be declared as pointer to const |
+| libraries/vdifio/utils/extractVDIFThreads.c | [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L57) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/extractVDIFThreads.c | [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L84) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'input==NULL' is always false |
+| libraries/vdifio/utils/extractVDIFThreads.c | [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L104) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/extractVDIFThreads.c | [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L104) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/extractVDIFThreads.c | [116](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L116) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/extractVDIFThreads.c | [119](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L119) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [125](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L125) ↳ [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L71 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'writebuffer' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/extractVDIFThreads.c | [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/extractVDIFThreads.c | [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/extractVDIFThreads.c | [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/extractVDIFThreads.c | [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L159) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/extractVDIFThreads.c | [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L159) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/extractVDIFThreads.c | [182](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L182) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [211](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L211) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L228) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/extractVDIFThreads.c | [245](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L245) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| libraries/vdifio/utils/fakemultiVDIF.c | [51](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L51) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/fakemultiVDIF.c | [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L84) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/fakemultiVDIF.c | [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L84) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/fakemultiVDIF.c | [103](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L103) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/fakemultiVDIF.c | [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/fakemultiVDIF.c | [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/fakemultiVDIF.c | [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/fakemultiVDIF.c | [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/fakemultiVDIF.c | [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L138) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/fakemultiVDIF.c | [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L138) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/filterVDIF.c | [191](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L191) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/utils/filterVDIF.c | [206](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L206) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/utils/generateVDIF.c | [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [107](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L107) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L219) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L228) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L233) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [242](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L242) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [285](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L285) ↳ [281](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L281 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'timestr' |
+| libraries/vdifio/utils/generateVDIF.c | [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L367) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| libraries/vdifio/utils/generateVDIF.c | [554](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L554) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'memsize' is never read |
+| libraries/vdifio/utils/generateVDIF.c | [554](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L554) | ⚪ style | cppcheck | `unreadVariable` | Variable 'memsize' is assigned a value that is never used. |
+| libraries/vdifio/utils/generateVDIF.c | [642](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L642) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘uint64_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/utils/generateVDIF.c | [683](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L683) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/generateVDIF.c | [683](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L683) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
+| libraries/vdifio/utils/generateVDIF.c | [685](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L685) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/generateVDIF.c | [685](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L685) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
+| libraries/vdifio/utils/generateVDIF.c | [749](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L749) ↳ [53](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L53 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'phase' shadows outer variable |
+| libraries/vdifio/utils/generateVDIF.c | [762](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L762) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'log' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [764](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L764) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'log' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [772](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L772) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'tim' can be declared as pointer to const |
+| libraries/vdifio/utils/generateVDIF.c | [819](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L819) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [821](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L821) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [823](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L823) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/generateVDIF.c | [832](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L832) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'f' can be declared as pointer to const |
+| libraries/vdifio/utils/generateVDIF.c | [1058](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1058) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'y' is never read |
+| libraries/vdifio/utils/generateVDIF.c | [1058](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1058) | ⚪ style | cppcheck | `unreadVariable` | Variable 'y' is assigned a value that is never used. |
+| libraries/vdifio/utils/generateVDIF.c | [1086](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1086) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [1088](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1088) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [1098](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1098) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [1100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1100) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
+| libraries/vdifio/utils/generateVDIF.c | [1184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1184) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/generateVDIF.c | [1184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1184) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
+| libraries/vdifio/utils/invalidateVDIFPackets.c | [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L85) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/invalidateVDIFPackets.c | [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L85) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/invalidateVDIFPackets.c | [100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L100) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/invalidateVDIFPackets.c | [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L104) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L72) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'threadindexmap' can be declared as pointer to const |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [78](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L78) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L150) | ⚪ style | cppcheck | `constVariable` | Variable 'bitmask' can be declared as const array |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [202](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L202) ↳ [200](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L200 "Assignment 'threadindexmap=(int\*)malloc(numthreads\*sizeof(int))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: threadindexmap |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [255](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L255) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [279](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L279) ↳ [271](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L271 "Assignment 'threadbuffers=(char\*\*)malloc(numthreads\*sizeof(char\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: threadbuffers |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [280](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L280) ↳ [272](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L272 "Assignment 'bufferframefull=(int\*\*)malloc(numthreads\*sizeof(int\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: bufferframefull |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [282](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L282) ↳ [272](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L272 "Assignment 'bufferframefull=(int\*\*)malloc(numthreads\*sizeof(int\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: bufferframefull |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [327](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L327) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'copyword' is never read |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [327](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L327) | ⚪ style | cppcheck | `unreadVariable` | Variable 'copyword' is assigned a value that is never used. |
+| libraries/vdifio/utils/multi2singlethreadVDIF.c | [353](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L353) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/vdifio/utils/padVDIF.c | [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L88) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/padVDIF.c | [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L88) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/padVDIF.c | [110](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L110) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/padVDIF.c | [114](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L114) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/peekVDIF.c | [10](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L10) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'd' can be declared as pointer to const |
+| libraries/vdifio/utils/peekVDIF.c | [42](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L42) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
+| libraries/vdifio/utils/peekVDIF.c | [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Although the value stored to 't' is used in the enclosing expression, the value is never actually read from 't' |
+| libraries/vdifio/utils/peekVDIF.c | [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
+| libraries/vdifio/utils/peekVDIF.c | [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) | ⚪ style | cppcheck | `unreadVariable` | Variable 't' is assigned a value that is never used. |
+| libraries/vdifio/utils/peekVDIF.c | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'l' is never read |
+| libraries/vdifio/utils/peekVDIF.c | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
+| libraries/vdifio/utils/peekVDIF.c | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) | ⚪ style | cppcheck | `unreadVariable` | Variable 'l' is assigned a value that is never used. |
+| libraries/vdifio/utils/peekVDIF.c | [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L58) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/peekVDIF.c | [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L58) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/peekVDIF.c | [152](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L152) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'd' |
+| libraries/vdifio/utils/printVDIF.c | [46](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L46) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/printVDIF.c | [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L63) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
+| libraries/vdifio/utils/printVDIF.c | [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L63) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIF.c | [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L70) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framemjd' is never read |
+| libraries/vdifio/utils/printVDIF.c | [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framemjd' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIF.c | [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L71) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framesecond' is never read |
+| libraries/vdifio/utils/printVDIF.c | [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L71) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesecond' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIF.c | [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L72) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framenumber' is never read |
+| libraries/vdifio/utils/printVDIF.c | [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L72) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framenumber' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIF.c | [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L73) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'frameinvalid' is never read |
+| libraries/vdifio/utils/printVDIF.c | [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L73) | ⚪ style | cppcheck | `unreadVariable` | Variable 'frameinvalid' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIF.c | [77](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L77) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
+| libraries/vdifio/utils/printVDIF.c | [80](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L80) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
+| libraries/vdifio/utils/printVDIFgaps.c | [94](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L94) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/printVDIFgaps.c | [94](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L94) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/printVDIFgaps.c | [118](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L118) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
+| libraries/vdifio/utils/printVDIFgaps.c | [118](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L118) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
+| libraries/vdifio/utils/printVDIFgaps.c | [149](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L149) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFgaps.c | [155](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L155) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFgaps.c | [161](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L161) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFgaps.c | [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L172) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFgaps.c | [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L172) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 6) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFgaps.c | [195](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L195) ↳ [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L73 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/printVDIFheader.c | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L89) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesPerMark6Block’ |
+| libraries/vdifio/utils/printVDIFheader.c | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L89) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesPerMark6Block' is assigned a value that is never used. |
+| libraries/vdifio/utils/printVDIFheader.c | [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L233) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/printVDIFheader.c | [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L233) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/printVDIFheader.c | [302](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L302) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
+| libraries/vdifio/utils/printVDIFheader.c | [302](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L302) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
+| libraries/vdifio/utils/printVDIFheader.c | [341](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L341) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
+| libraries/vdifio/utils/printVDIFheader.c | [380](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L380) ↳ [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L122 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/reorderVDIF.c | [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L65) ↳ [64](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L64 "Assuming condition is false") ↳ [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L58 "Assignment 'buffer=(char\*)malloc(buffer_size)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: buffer |
+| libraries/vdifio/utils/splitVDIFbygap.c | [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L56) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'h' can be declared as pointer to const |
+| libraries/vdifio/utils/splitVDIFbygap.c | [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L143) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/splitVDIFbygap.c | [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L143) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/splitVDIFbygap.c | [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L176) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/splitVDIFbygap.c | [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L176) ↳ [175](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L175 "Assignment 'jnq=fopen('/tmp/jnq.vdif','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: jnq |
+| libraries/vdifio/utils/splitVDIFbygap.c | [252](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L252) ↳ [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L219 "Assuming that condition 'mjdSecond!=lastMjdSecond' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'mjdSecond&lt;lastMjdSecond' is always false |
+| libraries/vdifio/utils/splitVDIFbygap.c | [259](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L259) ↳ [75](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L75 "'out' initialized to a null pointer value") | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
+| libraries/vdifio/utils/splitVDIFbygap.c | [273](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L273) ↳ [109](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L109 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/stripVDIF.c | [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L59) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
+| libraries/vdifio/utils/stripVDIF.c | [111](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L111) ↳ [101](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L101 "Assuming that condition 'narg&gt;5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'narg&gt;5' is always false |
+| libraries/vdifio/utils/vdif2to8.c | [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| libraries/vdifio/utils/vdif2to8.c | [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| libraries/vdifio/utils/vdif2to8.c | [152](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L152) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
+| libraries/vdifio/utils/vdif2to8.c | [234](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L234) ↳ [201](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L201 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/vdif2to8.c | [239](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L239) ↳ [213](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L213 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| libraries/vdifio/utils/vdifChanSelect.c | [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifChanSelect.c | [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifChanSelect.c | [75](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L75) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L79) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slashptr' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifChanSelect.c | [81](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L81) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘totalsent’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L85) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘concat’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [87](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L87) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘server’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L88) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘port’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L89) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘window_size’ set but not used |
+| libraries/vdifio/utils/vdifChanSelect.c | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L112) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [113](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L113) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'outfile' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [160](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L160) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'window_size' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [168](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L168) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'port' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [183](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L183) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'server' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [188](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L188) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'concat' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [221](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L221) ↳ [210](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L210 "Assuming condition is false") ↳ [203](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L203 "Assuming that condition 'strlen(outdir)==0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'strlen(outdir)&gt;0' is always true |
+| libraries/vdifio/utils/vdifChanSelect.c | [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L228) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'totalsent' is never read |
+| libraries/vdifio/utils/vdifChanSelect.c | [351](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L351) ↳ [341](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L341 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf' |
+| libraries/vdifio/utils/vdifChanSelect.c | [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L367) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'bzero' is deprecated; 'memset' should be used instead |
+| libraries/vdifio/utils/vdifChanSelect.c | [382](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L382) ↳ [355](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L355 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'obuf' |
+| libraries/vdifio/utils/vdifChanSelect.c | [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L490) ↳ [209](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L209 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'header' |
+| libraries/vdifio/utils/vdifChanSelect.c | [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L490) ↳ [355](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L355 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'pout' |
+| libraries/vdifio/utils/vdifChanSelect.c | [499](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L499) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/vdifio/utils/vdifChanSelect.c | [525](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L525) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'channels' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifChanSelect.c | [538](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L538) ↳ [309](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L309 "You might need to cast the function pointer here") | ⚪ style | cppcheck | `constParameterCallback` | Parameter 'shift' can be declared as pointer to const. However it seems that 'extract4chan32_2bit' is a callback function, if 'shift' is declared with const you might also need to cast function pointer(s). |
+| libraries/vdifio/utils/vdifChanSelect.c | [544](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L544) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'in64' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L48) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [95](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L95) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
+| libraries/vdifio/utils/vdifLinear2circular.c | [95](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L95) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘sfa’ set but not used |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘ratio’ |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'mean' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'stddev' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'scratch' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'avPower' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `unreadVariable` | Variable 'ratio' is assigned a value that is never used. |
+| libraries/vdifio/utils/vdifLinear2circular.c | [99](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L99) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slashptr' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [121](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L121) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'outfile' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L129) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L138) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L143) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| libraries/vdifio/utils/vdifLinear2circular.c | [226](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L226) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [315](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L315) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| libraries/vdifio/utils/vdifLinear2circular.c | [317](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L317) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'sfa' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L329) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'unpacked==NULL' is always false |
+| libraries/vdifio/utils/vdifLinear2circular.c | [334](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L334) ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Assignment 'rotated=malloc(nchan\*sizeof(struct Ipp32fc\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: rotated |
+| libraries/vdifio/utils/vdifLinear2circular.c | [335](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L335) ↳ [334](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L334 "Assuming condition is false") ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Assignment 'rotated=malloc(nchan\*sizeof(struct Ipp32fc\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: rotated |
+| libraries/vdifio/utils/vdifLinear2circular.c | [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [340](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L340 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'avPower' |
+| libraries/vdifio/utils/vdifLinear2circular.c | [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [338](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L338 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'mean' |
+| libraries/vdifio/utils/vdifLinear2circular.c | [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'rotated' |
+| libraries/vdifio/utils/vdifLinear2circular.c | [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [339](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L339 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'stddev' |
+| libraries/vdifio/utils/vdifLinear2circular.c | [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [320](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L320 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'unpacked' |
+| libraries/vdifio/utils/vdifLinear2circular.c | [478](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L478) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482) ↳ [478](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L478 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
+| libraries/vdifio/utils/vdifLinear2circular.c | [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
+| libraries/vdifio/utils/vdifLinear2circular.c | [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483) ↳ [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
+| libraries/vdifio/utils/vdifLinear2circular.c | [534](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L534) ↳ [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
+| libraries/vdifio/utils/vdifLinear2circular.c | [557](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L557) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
+| libraries/vdifio/utils/vdifLinear2circular.c | [579](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L579) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ins' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [619](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L619) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ins' can be declared as pointer to const |
+| libraries/vdifio/utils/vdifLinear2circular.c | [678](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L678) ↳ [656](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L656 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| libraries/vdifio/utils/vdifLinear2circular.c | [734](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L734) ↳ [716](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L716 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
+| libraries/vdifio/utils/vdifMeanRMS.c | [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L55) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L54 "Assignment 'reg=(struct StatsRegister\*)calloc(1,sizeof(struct StatsRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
+
+_… 90 more not shown._
+
+</details>
 
 ## By check
 
-<details><summary>45 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| cppcheck | `nullPointerArithmeticOutOfMemory` | 🔴 error | 1 |
-| clang-tidy | `clang-analyzer-deadcode.DeadStores` | 🟠 warning | 45 |
-| clang-tidy | `bugprone-macro-parentheses` | 🟠 warning | 45 |
-| clang-tidy | `clang-analyzer-unix.Stream` | 🟠 warning | 36 |
-| cppcheck | `invalidPrintfArgType_sint` | 🟠 warning | 27 |
-| compiler | `Wsign-compare` | 🟠 warning | 20 |
-| cppcheck | `nullPointerOutOfMemory` | 🟠 warning | 19 |
-| clang-tidy | `clang-analyzer-unix.Malloc` | 🟠 warning | 18 |
-| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 12 |
-| clang-tidy | `bugprone-unsafe-functions` | 🟠 warning | 9 |
-| clang-tidy | `clang-analyzer-unix.Errno` | 🟠 warning | 7 |
-| clang-tidy | `bugprone-integer-division` | 🟠 warning | 5 |
-| cppcheck | `nullPointerOutOfResources` | 🟠 warning | 4 |
-| clang-tidy | `bugprone-signal-handler` | 🟠 warning | 4 |
-| cppcheck | `invalidPrintfArgType_uint` | 🟠 warning | 3 |
-| clang-tidy | `misc-redundant-expression` | 🟠 warning | 3 |
-| cppcheck | `integerOverflowCond` | 🟠 warning | 3 |
-| clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | 🟠 warning | 2 |
-| clang-tidy | `clang-analyzer-core.uninitialized.UndefReturn` | 🟠 warning | 1 |
-| clang-tidy | `clang-analyzer-core.uninitialized.Assign` | 🟠 warning | 1 |
-| compiler | `Wtype-limits` | 🟠 warning | 1 |
-| cppcheck | `shiftTooManyBits` | 🟠 warning | 1 |
-| clang-tidy | `performance-type-promotion-in-math-fn` | 🔵 performance | 6 |
-| cppcheck | `arithOperationsOnVoidPointer` | 🟣 portability | 1 |
-| cppcheck | `invalidPrintfArgType_uint` | 🟣 portability | 1 |
-| cppcheck | `constVariablePointer` | ⚪ style | 35 |
-| cppcheck | `unreadVariable` | ⚪ style | 27 |
 | typos | `typo` | ⚪ style | 25 |
-| compiler | `Wunused-but-set-variable` | ⚪ style | 10 |
-| cppcheck | `knownConditionTrueFalse` | ⚪ style | 9 |
-| cppcheck | `redundantAssignment` | ⚪ style | 5 |
-| compiler | `Wunused-variable` | ⚪ style | 5 |
-| cppcheck | `shadowVariable` | ⚪ style | 4 |
-| cppcheck | `constVariable` | ⚪ style | 3 |
-| cppcheck | `constParameterPointer` | ⚪ style | 3 |
-| cppcheck | `duplicateExpression` | ⚪ style | 3 |
-| cppcheck | `unusedVariable` | ⚪ style | 2 |
-| cppcheck | `multiCondition` | ⚪ style | 2 |
-| cppcheck | `truncLongCastAssignment` | ⚪ style | 1 |
-| cppcheck | `constParameter` | ⚪ style | 1 |
-| clang-tidy | `readability-misleading-indentation` | ⚪ style | 1 |
-| cppcheck | `constParameterCallback` | ⚪ style | 1 |
-| cppcheck | `shadowArgument` | ⚪ style | 1 |
-| cppcheck | `unsignedPositive` | ⚪ style | 1 |
-| cppcheck | `clarifyCondition` | ⚪ style | 1 |
 
 </details>
 
 ## By file
 
-<details><summary><code>libraries/vdifio/utils/vdifPhase.c</code> — 1 error, 7 warning, 5 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L57) | ⚪ style | typos | `typo` | `argumemt` should be `argument` |
-| [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L65) | ⚪ style | typos | `typo` | `dota` should be `data` |
-| [68](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L68) | ⚪ style | typos | `typo` | `dota` should be `data` |
-| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L71) | ⚪ style | typos | `typo` | `dota` should be `data` |
-| [115](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L115) ↳ [105](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L105 "Storing uninitialized value") | 🟠 warning | clang-tidy | `clang-analyzer-core.uninitialized.Assign` | Assigned value is garbage or undefined |
-| [115](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L115) ↳ [105](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L105 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Use of memory allocated with size zero |
-| [153](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L153) ↳ [91](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L91 "Shadowed declaration") | ⚪ style | cppcheck | `shadowArgument` | Local variable 'f' shadows outer argument |
-| [375](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L375) ↳ [373](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L373 "Assignment 'readBuffer=(char\*)malloc(frameSize)', assigned value is 0") | 🔴 error | cppcheck | `nullPointerArithmeticOutOfMemory` | If memory allocation fail: pointer addition with NULL pointer. |
-| [494](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L494) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [494](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L494) ↳ [491](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L491 "Assignment 'out=fopen('spec.vdifPhase','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| [496](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L496) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [496](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L496) ↳ [491](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L491 "Assignment 'out=fopen('spec.vdifPhase','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| [525](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L525) ↳ [389](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L389 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifLinear2circular.c</code> — 22 warning, 17 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L48) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [95](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L95) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
-| [95](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L95) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘sfa’ set but not used |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'mean' can be declared as pointer to const |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'stddev' can be declared as pointer to const |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'scratch' can be declared as pointer to const |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'avPower' can be declared as pointer to const |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘ratio’ |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L97) | ⚪ style | cppcheck | `unreadVariable` | Variable 'ratio' is assigned a value that is never used. |
-| [99](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L99) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slashptr' can be declared as pointer to const |
-| [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
-| [121](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L121) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'outfile' is never read |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L129) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L138) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L143) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [226](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L226) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
-| [315](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L315) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [317](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L317) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'sfa' is never read |
-| [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L329) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'unpacked==NULL' is always false |
-| [334](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L334) ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Assignment 'rotated=malloc(nchan\*sizeof(struct Ipp32fc\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: rotated |
-| [335](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L335) ↳ [334](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L334 "Assuming condition is false") ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Assignment 'rotated=malloc(nchan\*sizeof(struct Ipp32fc\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: rotated |
-| [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [340](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L340 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'avPower' |
-| [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [338](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L338 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'mean' |
-| [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L328 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'rotated' |
-| [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [339](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L339 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'stddev' |
-| [384](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L384) ↳ [320](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L320 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'unpacked' |
-| [478](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L478) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482) ↳ [478](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L478 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
-| [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483) ↳ [482](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L482 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
-| [534](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L534) ↳ [483](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L483 "status is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'status' is reassigned a value before the old one has been used. |
-| [557](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L557) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [579](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L579) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ins' can be declared as pointer to const |
-| [619](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L619) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ins' can be declared as pointer to const |
-| [678](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L678) ↳ [656](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L656 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-| [734](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L734) ↳ [716](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifLinear2circular.c#L716 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifStateCount.c</code> — 22 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L57) ↳ [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L56 "Assignment 'reg=(struct StateCountRegister\*)calloc(1,sizeof(struct StateCountRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L58) ↳ [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L56 "Assignment 'reg=(struct StateCountRegister\*)calloc(1,sizeof(struct StateCountRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L59) ↳ [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L56 "Assignment 'reg=(struct StateCountRegister\*)calloc(1,sizeof(struct StateCountRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [60](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L60) ↳ [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L56 "Assignment 'reg=(struct StateCountRegister\*)calloc(1,sizeof(struct StateCountRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [107](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L107) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [117](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L117) | ⚪ style | cppcheck | `unsignedPositive` | Unsigned expression 'i' can't be negative so it is unnecessary to test it. |
-| [117](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L117) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&gt;= 0’ is always true |
-| [128](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L128) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L137) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [161](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L161) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [170](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L170) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [265](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L265) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [348](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L348) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [354](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L354) ↳ [424](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L424 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L490) ↳ [497](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L497 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'data' |
-| [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L490) ↳ [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L79 "Memory is allocated") ↳ [467](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L467 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'regs' |
-| [513](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L513) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [515](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L515) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [515](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L515) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-| [519](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L519) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [521](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L521) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [521](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L521) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-| [538](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L538) ↳ [464](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifStateCount.c#L464 "Null pointer value stored to 'out'") | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/generateVDIF.c</code> — 18 warning, 6 performance, 9 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [107](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L107) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L219) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L228) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L233) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [242](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L242) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [285](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L285) ↳ [281](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L281 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'timestr' |
-| [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L367) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [385](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L385) | ⚪ style | typos | `typo` | `seperate` should be `separate` |
-| [554](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L554) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'memsize' is never read |
-| [554](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L554) | ⚪ style | cppcheck | `unreadVariable` | Variable 'memsize' is assigned a value that is never used. |
-| [642](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L642) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘uint64_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [683](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L683) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [683](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L683) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
-| [685](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L685) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [685](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L685) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
-| [749](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L749) ↳ [53](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L53 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'phase' shadows outer variable |
-| [762](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L762) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'log' promotes float to double |
-| [764](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L764) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'log' promotes float to double |
-| [772](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L772) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'tim' can be declared as pointer to const |
-| [819](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L819) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [821](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L821) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [823](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L823) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [832](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L832) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'f' can be declared as pointer to const |
-| [1058](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1058) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'y' is never read |
-| [1058](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1058) | ⚪ style | cppcheck | `unreadVariable` | Variable 'y' is assigned a value that is never used. |
-| [1086](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1086) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
-| [1088](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1088) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
-| [1098](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1098) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
-| [1100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1100) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'sqrt' promotes float to double |
-| [1184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1184) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'status' is never read |
-| [1184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L1184) | ⚪ style | cppcheck | `unreadVariable` | Variable 'status' is assigned a value that is never used. |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdifio.h</code> — 18 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L49) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [50](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L50) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [51](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L51) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [52](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L52) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [53](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L53) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L54) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L55) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L56) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L57) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L58) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L59) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [60](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L60) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L61) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [62](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L62) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L63) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [323](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L323) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '\*' is a garbage value |
-| [330](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L330) | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '+' is a garbage value |
-| [332](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L332) | 🟠 warning | clang-tidy | `clang-analyzer-core.uninitialized.UndefReturn` | Undefined or garbage value returned to caller |
-| [511](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L511) | ⚪ style | typos | `typo` | `erroneusly` should be `erroneously` |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifMeanRMS.c</code> — 18 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L55) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L54 "Assignment 'reg=(struct StatsRegister\*)calloc(1,sizeof(struct StatsRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L56) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L54 "Assignment 'reg=(struct StatsRegister\*)calloc(1,sizeof(struct StatsRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L57) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L54 "Assignment 'reg=(struct StatsRegister\*)calloc(1,sizeof(struct StatsRegister))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: reg |
-| [121](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L121) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'd' is never read |
-| [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L122) ↳ [121](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L121 "d is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'd' is reassigned a value before the old one has been used. |
-| [197](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L197) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [208](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L208) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [211](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L211) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [286](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L286) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [292](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L292) ↳ [338](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L338 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [380](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L380) ↳ [378](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L378 "Null pointer value stored to 'out'") | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [406](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L406) ↳ [413](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L413 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'data' |
-| [406](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L406) ↳ [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L72 "Memory is allocated") ↳ [383](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L383 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'regs' |
-| [429](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L429) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-| [435](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L435) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [437](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L437) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [437](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifMeanRMS.c#L437) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifChanSelect.c</code> — 16 warning, 12 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [75](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L75) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
-| [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L79) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slashptr' can be declared as pointer to const |
-| [81](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L81) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘totalsent’ set but not used |
-| [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L85) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘concat’ set but not used |
-| [87](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L87) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘server’ set but not used |
-| [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L88) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘port’ set but not used |
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L89) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘window_size’ set but not used |
-| [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L112) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
-| [113](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L113) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'outfile' is never read |
-| [160](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L160) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'window_size' is never read |
-| [168](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L168) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'port' is never read |
-| [183](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L183) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'server' is never read |
-| [188](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L188) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'concat' is never read |
-| [221](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L221) ↳ [210](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L210 "Assuming condition is false") ↳ [203](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L203 "Assuming that condition 'strlen(outdir)==0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'strlen(outdir)&gt;0' is always true |
-| [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L228) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
-| [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'totalsent' is never read |
-| [351](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L351) ↳ [341](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L341 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'buf' |
-| [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L367) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'bzero' is deprecated; 'memset' should be used instead |
-| [382](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L382) ↳ [355](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L355 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'obuf' |
-| [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L490) ↳ [209](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L209 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'header' |
-| [490](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L490) ↳ [355](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L355 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'pout' |
-| [499](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L499) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-| [525](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L525) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'channels' can be declared as pointer to const |
-| [526](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L526) | ⚪ style | typos | `typo` | `explict` should be `explicit` |
-| [538](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L538) ↳ [309](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L309 "You might need to cast the function pointer here") | ⚪ style | cppcheck | `constParameterCallback` | Parameter 'shift' can be declared as pointer to const. However it seems that 'extract4chan32_2bit' is a callback function, if 'shift' is declared with const you might also need to cast function pointer(s). |
-| [544](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L544) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'in64' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifSwapSideband.c</code> — 15 warning, 5 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L47) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L59) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L59) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L59) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [128](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L128) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘ftmp’ |
-| [128](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L128) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: ftmp |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L129) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
-| [132](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L132) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slashptr' can be declared as pointer to const |
-| [153](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L153) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'first' is never read |
-| [154](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L154) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'outfile' is never read |
-| [162](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L162) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [167](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L167) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [222](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L222) ↳ [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L219 "Assuming condition is false") ↳ [213](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L213 "Assuming that condition 'strlen(outdir)==0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'strlen(outdir)&gt;0' is always true |
-| [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
-| [335](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L335) ↳ [331](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L331 "Assuming that condition 'nchan&gt;16' is not redundant") | 🟠 warning | cppcheck | `integerOverflowCond` | Either the condition 'nchan&gt;16' is redundant or there is signed integer overflow for expression '1&lt;&lt;(nchan\*2)'. |
-| [335](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L335) ↳ [331](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L331 "Assuming that condition 'nchan&gt;16' is not redundant") | 🟠 warning | cppcheck | `shiftTooManyBits` | Shifting 32-bit value by 32 bits is undefined behaviour. See condition at line 331. |
-| [335](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L335) ↳ [331](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L331 "Assuming that condition 'nchan&gt;16' is not redundant") | 🟠 warning | cppcheck | `integerOverflowCond` | Either the condition 'nchan&gt;16' is redundant or there is signed integer overflow for expression '(1&lt;&lt;(nchan\*2))-1'. |
-| [466](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSwapSideband.c#L466) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/extractVDIFThreads.c</code> — 13 warning, 5 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L48) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'pch' can be declared as pointer to const |
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L57) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L84) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'input==NULL' is always false |
-| [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L104) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L104) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [116](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L116) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [119](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L119) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-| [125](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L125) ↳ [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L71 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'writebuffer' |
-| [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L150) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L159) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L159) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [182](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L182) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [211](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L211) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L228) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [245](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractVDIFThreads.c#L245) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/cleanVDIF.c</code> — 11 warning, 4 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [50](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L50) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L70) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'input==NULL' is always false |
-| [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L79) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L79) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [90](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L90) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L93) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L97) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L124) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L134) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L134) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [147](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L147) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [154](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/cleanVDIF.c#L154) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdifio.c</code> — 11 warning, 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L73) | ⚪ style | cppcheck | `constParameter` | Parameter 'stationid' can be declared as const array |
-| [188](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L188) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'header' can be declared as pointer to const |
-| [298](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L298) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'. |
-| [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L329) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [330](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L330) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [331](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L331) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [338](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L338) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [339](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L339) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [340](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L340) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [394](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L394) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 6) requires 'unsigned int' but the argument type is 'signed int'. |
-| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 8) requires 'int' but the argument type is 'unsigned int'. |
-| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L431) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 9) requires 'int' but the argument type is 'unsigned int'. |
-| [447](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.c#L447) | 🟠 warning | cppcheck | `invalidPrintfArgType_uint` | %u in format string (no. 6) requires 'unsigned int' but the argument type is 'signed int'. |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/printVDIFgaps.c</code> — 9 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [94](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L94) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [94](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L94) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [118](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L118) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
-| [118](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L118) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
-| [149](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L149) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-| [155](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L155) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| [161](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L161) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L172) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L172) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 6) requires 'int' but the argument type is 'unsigned int'. |
-| [195](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L195) ↳ [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFgaps.c#L73 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/peekVDIF.c</code> — 8 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [10](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L10) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'd' can be declared as pointer to const |
-| [42](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L42) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
-| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Although the value stored to 't' is used in the enclosing expression, the value is never actually read from 't' |
-| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) | ⚪ style | cppcheck | `unreadVariable` | Variable 't' is assigned a value that is never used. |
-| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L47) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'l' is never read |
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) | ⚪ style | cppcheck | `unreadVariable` | Variable 'l' is assigned a value that is never used. |
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L49) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Assignment 'data=(unsigned char\*)malloc(100000000+1000)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
-| [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L58) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L58) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [152](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L152) ↳ [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/peekVDIF.c#L40 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'd' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdiffilereader.c</code> — 7 warning, 1 portability, 8 style</summary>
+<details><summary><code>libraries/vdifio/src/vdiffilereader.c</code> — 6 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [33](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L33) | ⚪ style | typos | `typo` | `erroneusly` should be `erroneously` |
-| [126](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L126) ↳ [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L120 "Assignment 'fillpattern_=(unsigned char\*)malloc(2\*rd-&gt;details.frameSize)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: fillpattern_ |
-| [197](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L197) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘size_t’ {aka ‘long unsigned int’} |
-| [197](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L197) | 🟠 warning | compiler | `Wsign-compare` | operand of ‘?:’ changes signedness from ‘int’ to ‘size_t’ {aka ‘long unsigned int’} due to unsignedness of other operand |
-| [205](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L205) | 🟣 portability | cppcheck | `arithOperationsOnVoidPointer` | 'buf' is of type 'void \*'. When using void pointers in calculations, the behaviour is undefined. |
-| [211](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L211) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘uint_fast32_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [321](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L321) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘uint_fast32_t’ {aka ‘long unsigned int’} |
 | [394](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L394) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
 | [403](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L403) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
 | [404](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L404) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
 | [426](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L426) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
 | [427](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L427) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
-| [574](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L574) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [611](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L611) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L635) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
-| [635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffilereader.c#L635) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdifSplitThreads.c</code> — 7 warning, 1 portability, 4 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L15) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L16) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L54) | ⚪ style | compiler | `Wunused-but-set-variable` | variable ‘t0’ set but not used |
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L57) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'dotptr' can be declared as pointer to const |
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L57) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'fptr' can be declared as pointer to const |
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L59) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [67](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L67) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [76](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L76) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L122) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'bufsize' is never read |
-| [127](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L127) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L137) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 't0' is never read |
-| [298](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifSplitThreads.c#L298) | 🟠 warning | clang-tidy | `bugprone-signal-handler` | standard function 'fprintf' may not be asynchronous-safe; calling it from a signal handler may be dangerous |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/printVDIF.c</code> — 7 warning, 6 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L46) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L63) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [63](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L63) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L70) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framemjd' is never read |
-| [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L70) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framemjd' is assigned a value that is never used. |
-| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L71) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framesecond' is never read |
-| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L71) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesecond' is assigned a value that is never used. |
-| [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L72) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'framenumber' is never read |
-| [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L72) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framenumber' is assigned a value that is never used. |
-| [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L73) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'frameinvalid' is never read |
-| [73](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L73) | ⚪ style | cppcheck | `unreadVariable` | Variable 'frameinvalid' is assigned a value that is never used. |
-| [77](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L77) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [80](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIF.c#L80) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/checkVDIF.c</code> — 7 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L89) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesPerMark6Block' is assigned a value that is never used. |
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L89) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesPerMark6Block’ |
-| [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L229) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L297) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
-| [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L297) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
-| [349](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L349) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| [365](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L365) ↳ [363](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L363 "Assuming that condition 'lastSecond&gt;=0' is not redundant") | 🟠 warning | cppcheck | `integerOverflowCond` | Either the condition 'lastSecond&gt;=0' is redundant or there is signed integer overflow for expression 'lastSecond-1'. |
-| [367](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L367) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| [404](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L404) ↳ [182](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/checkVDIF.c#L182 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/fakemultiVDIF.c</code> — 7 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [51](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L51) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L84) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L84) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [103](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L103) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [129](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L129) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L138) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/fakemultiVDIF.c#L138) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/multi2singlethreadVDIF.c</code> — 6 warning, 5 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L72) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'threadindexmap' can be declared as pointer to const |
-| [78](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L78) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [150](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L150) | ⚪ style | cppcheck | `constVariable` | Variable 'bitmask' can be declared as const array |
-| [202](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L202) ↳ [200](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L200 "Assignment 'threadindexmap=(int\*)malloc(numthreads\*sizeof(int))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: threadindexmap |
-| [255](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L255) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [279](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L279) ↳ [271](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L271 "Assignment 'threadbuffers=(char\*\*)malloc(numthreads\*sizeof(char\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: threadbuffers |
-| [280](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L280) ↳ [272](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L272 "Assignment 'bufferframefull=(int\*\*)malloc(numthreads\*sizeof(int\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: bufferframefull |
-| [282](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L282) ↳ [272](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L272 "Assignment 'bufferframefull=(int\*\*)malloc(numthreads\*sizeof(int\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: bufferframefull |
-| [327](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L327) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'copyword' is never read |
-| [327](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L327) | ⚪ style | cppcheck | `unreadVariable` | Variable 'copyword' is assigned a value that is never used. |
-| [353](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/multi2singlethreadVDIF.c#L353) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/splitVDIFbygap.c</code> — 6 warning, 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L56) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'h' can be declared as pointer to const |
-| [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L143) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L143) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L176) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L176) ↳ [175](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L175 "Assignment 'jnq=fopen('/tmp/jnq.vdif','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: jnq |
-| [252](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L252) ↳ [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L219 "Assuming that condition 'mjdSecond!=lastMjdSecond' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'mjdSecond&lt;lastMjdSecond' is always false |
-| [259](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L259) ↳ [75](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L75 "'out' initialized to a null pointer value") | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 4th parameter expecting 'nonnull' |
-| [273](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L273) ↳ [109](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/splitVDIFbygap.c#L109 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/printVDIFheader.c</code> — 5 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L89) | ⚪ style | cppcheck | `unreadVariable` | Variable 'framesPerMark6Block' is assigned a value that is never used. |
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L89) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘framesPerMark6Block’ |
-| [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L233) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L233) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [302](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L302) | 🟠 warning | clang-tidy | `misc-redundant-expression` | operator has equivalent nested operands |
-| [302](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L302) | ⚪ style | cppcheck | `duplicateExpression` | Same expression 'header-&gt;extended1!=0' found multiple times in chain of '\|\|' operators. |
-| [341](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L341) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| [380](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L380) ↳ [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/printVDIFheader.c#L122 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vdif2to8.c</code> — 5 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L120) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [152](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L152) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [234](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L234) ↳ [201](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L201 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [239](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L239) ↳ [213](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdif2to8.c#L213 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdiffile.c</code> — 3 warning, 8 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L83) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L83) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
-| [117](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L117) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh0' can be declared as pointer to const |
-| [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L143) ↳ [128](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L128 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [250](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L250) | ⚪ style | cppcheck | `truncLongCastAssignment` | int result is assigned to long long variable. If the variable is long long to avoid loss of information, then you have loss of information. |
-| [275](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L275) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
-| [277](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L277) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
-| [278](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L278) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
-| [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L303) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'vh0' is never read |
-| [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L303) | ⚪ style | cppcheck | `unreadVariable` | Variable 'vh0' is assigned a value that is never used. |
-| [307](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L307) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/extractSingleVDIFThread.c</code> — 3 warning, 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L61) ↳ [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L54 "Assuming that condition 'argc!=5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc==5' is always true |
-| [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L83) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [83](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L83) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [96](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L96) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/extractSingleVDIFThread.c#L100) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/invalidateVDIFPackets.c</code> — 3 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L85) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L85) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [100](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L100) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/invalidateVDIFPackets.c#L104) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/padVDIF.c</code> — 3 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L88) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'readbytes' is never read |
-| [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L88) | ⚪ style | cppcheck | `unreadVariable` | Variable 'readbytes' is assigned a value that is never used. |
-| [110](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L110) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [114](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/padVDIF.c#L114) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/vsum.c</code> — 2 warning, 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L47) | ⚪ style | typos | `typo` | `filetimes` should be `lifetimes` |
-| [98](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L98) ↳ [95](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L95 "Assignment 'vh=(struct vdif_header\*)malloc(sum.frameSize)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: vh |
-| [98](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L98) ↳ [96](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L96 "Assignment 'in=fopen(fileName,'r')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: in |
-| [289](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L289) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: slot |
-| [289](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L289) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘slot’ |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/countVDIFPackets.c</code> — 2 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L49) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L84) | 🟠 warning | clang-tidy | `bugprone-unsafe-functions` | function 'rewind' has no error detection; 'fseek' should be used instead |
-| [88](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/countVDIFPackets.c#L88) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Errno` | Value of 'errno' was not checked and may be overwritten by function 'feof' |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/filterVDIF.c</code> — 2 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L37) | ⚪ style | typos | `typo` | `specfied` should be `specified` |
-| [191](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L191) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
-| [206](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L206) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdifmux.c</code> — 1 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L112) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ |
-| [919](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L919) ↳ [508](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifmux.c#L508 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'i' shadows outer variable |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/cornerturners.c</code> — 1 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [8641](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/cornerturners.c#L8641) ↳ [8635](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/cornerturners.c#L8635 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/reorderVDIF.c</code> — 1 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L65) ↳ [64](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L64 "Assuming condition is false") ↳ [58](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/reorderVDIF.c#L58 "Assignment 'buffer=(char\*)malloc(buffer_size)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: buffer |
-
-</details>
-
-<details><summary><code>libraries/vdifio/src/vdifbuffer.c</code> — 5 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L27) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh3' can be declared as pointer to const |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L124) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh1' can be declared as pointer to const |
-| [124](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifbuffer.c#L124) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'vh2' can be declared as pointer to const |
 
 </details>
 
@@ -722,41 +365,24 @@ None.
 
 </details>
 
-<details><summary><code>libraries/vdifio/utils/vmux.c</code> — 4 style</summary>
+<details><summary><code>libraries/vdifio/utils/vdifPhase.c</code> — 4 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [433](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L433) ↳ [408](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L408 "first condition") | ⚪ style | cppcheck | `multiCondition` | Expression is always true because 'else if' condition is opposite to previous condition at line 408. |
-| [473](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L473) | ⚪ style | cppcheck | `clarifyCondition` | Boolean result is used in bitwise operation. Clarify expression with parentheses. |
-| [492](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L492) ↳ [488](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L488 "first condition") | ⚪ style | cppcheck | `multiCondition` | Expression is always true because 'else if' condition is opposite to previous condition at line 488. |
-| [566](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vmux.c#L566) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition '!prealign' is always false |
+| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L57) | ⚪ style | typos | `typo` | `argumemt` should be `argument` |
+| [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L65) | ⚪ style | typos | `typo` | `dota` should be `data` |
+| [68](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L68) | ⚪ style | typos | `typo` | `dota` should be `data` |
+| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifPhase.c#L71) | ⚪ style | typos | `typo` | `dota` should be `data` |
 
 </details>
 
-<details><summary><code>libraries/vdifio/src/dateutils.c</code> — 2 style</summary>
+<details><summary><code>libraries/vdifio/src/vdiffile.c</code> — 3 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/dateutils.c#L40) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart1' can be declared as const array |
-| [41](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/dateutils.c#L41) | ⚪ style | cppcheck | `constVariable` | Variable 'monstart2' can be declared as const array |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/captureUDPVDIF.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L122) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L172) ↳ [147](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/captureUDPVDIF.c#L147 "wtd.filename is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'wtd.filename' is reassigned a value before the old one has been used. |
-
-</details>
-
-<details><summary><code>libraries/vdifio/utils/stripVDIF.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L59) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'header' can be declared as pointer to const |
-| [111](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L111) ↳ [101](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/stripVDIF.c#L101 "Assuming that condition 'narg&gt;5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'narg&gt;5' is always false |
+| [275](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L275) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
+| [277](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L277) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
+| [278](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdiffile.c#L278) | ⚪ style | typos | `typo` | `seeked` should be `sought` |
 
 </details>
 
@@ -768,10 +394,50 @@ None.
 
 </details>
 
+<details><summary><code>libraries/vdifio/src/vdifio.h</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [511](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/src/vdifio.h#L511) | ⚪ style | typos | `typo` | `erroneusly` should be `erroneously` |
+
+</details>
+
+<details><summary><code>libraries/vdifio/utils/filterVDIF.c</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/filterVDIF.c#L37) | ⚪ style | typos | `typo` | `specfied` should be `specified` |
+
+</details>
+
+<details><summary><code>libraries/vdifio/utils/generateVDIF.c</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [385](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/generateVDIF.c#L385) | ⚪ style | typos | `typo` | `seperate` should be `separate` |
+
+</details>
+
+<details><summary><code>libraries/vdifio/utils/vdifChanSelect.c</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [526](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdifChanSelect.c#L526) | ⚪ style | typos | `typo` | `explict` should be `explicit` |
+
+</details>
+
 <details><summary><code>libraries/vdifio/utils/vdiffold</code> — 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [20](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vdiffold#L20) | ⚪ style | typos | `typo` | `powre` should be `power` |
+
+</details>
+
+<details><summary><code>libraries/vdifio/utils/vsum.c</code> — 1 style</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/vdifio/utils/vsum.c#L47) | ⚪ style | typos | `typo` | `filetimes` should be `lifetimes` |
 
 </details>

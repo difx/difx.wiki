@@ -9,17 +9,26 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 🔴 error | 0 | 0 | 1 | 3 | 0 | 0 | 4 |
-| 🟠 warning | 28 | 108 | 279 | 0 | 0 | 0 | 415 |
-| 🔵 performance | 0 | 9 | 0 | 0 | 0 | 0 | 9 |
+| 🟠 warning | 28 | 109 | 281 | 0 | 0 | 0 | 418 |
+| 🔵 performance | 0 | 12 | 0 | 0 | 0 | 0 | 12 |
 | 🟣 portability | 0 | 0 | 28 | 0 | 0 | 0 | 28 |
-| ⚪ style | 0 | 1 | 120 | 0 | 0 | 14 | 135 |
-| **Total** | **28** | **118** | **428** | **3** | **0** | **14** | **591** |
+| ⚪ style | 0 | 1 | 122 | 0 | 0 | 14 | 137 |
+| **Total** | **28** | **122** | **432** | **3** | **0** | **14** | **599** |
 
-37 compiled files, 48 C/C++ sources and headers, 12 Python and 1 shell scripts, 85 tracked files analysed.
+38 compiled files, 48 C/C++ sources and headers, 12 Python and 1 shell scripts, 85 tracked files analysed.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-10 (8)
 
-None.
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L48) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [60](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L60) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L65) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L70) ↳ [68](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L68 "Assignment 'buffer=(unsigned char\*)malloc(S-&gt;bufferSize)', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: buffer |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [76](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L76) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L85) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L104) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
+| libraries/mark5access/mark5access/mark6gather_mark5b.c | [190](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L190) ↳ [171](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L171 "Assignment 'sumThread=(pthread_t\*)malloc(G-&gt;nFile\*sizeof(pthread_t))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sumThread |
 
 ## Fixed since 2026-11-10 (0)
 
@@ -33,7 +42,7 @@ None.
 |---|---|---|---:|
 | ruff | `invalid-syntax` | 🔴 error | 3 |
 | cppcheck | `nullPointerArithmeticOutOfMemory` | 🔴 error | 1 |
-| cppcheck | `nullPointerOutOfMemory` | 🟠 warning | 267 |
+| cppcheck | `nullPointerOutOfMemory` | 🟠 warning | 269 |
 | clang-tidy | `clang-analyzer-unix.Malloc` | 🟠 warning | 24 |
 | compiler | `Wsign-compare` | 🟠 warning | 21 |
 | clang-tidy | `clang-analyzer-core.CallAndMessage` | 🟠 warning | 16 |
@@ -42,8 +51,8 @@ None.
 | clang-tidy | `clang-analyzer-deadcode.DeadStores` | 🟠 warning | 11 |
 | clang-tidy | `clang-analyzer-unix.Stream` | 🟠 warning | 8 |
 | compiler | `Wcpp` | 🟠 warning | 7 |
+| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 6 |
 | clang-tidy | `clang-analyzer-core.uninitialized.Assign` | 🟠 warning | 5 |
-| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 5 |
 | cppcheck | `invalidPrintfArgType_sint` | 🟠 warning | 4 |
 | cppcheck | `nullPointerOutOfResources` | 🟠 warning | 4 |
 | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | 🟠 warning | 3 |
@@ -54,11 +63,11 @@ None.
 | cppcheck | `nullPointer` | 🟠 warning | 1 |
 | clang-tidy | `bugprone-macro-parentheses` | 🟠 warning | 1 |
 | clang-tidy | `performance-type-promotion-in-math-fn` | 🔵 performance | 8 |
-| clang-tidy | `performance-no-int-to-ptr` | 🔵 performance | 1 |
+| clang-tidy | `performance-no-int-to-ptr` | 🔵 performance | 4 |
 | cppcheck | `invalidPointerCast` | 🟣 portability | 22 |
 | cppcheck | `arithOperationsOnVoidPointer` | 🟣 portability | 5 |
 | cppcheck | `invalidPrintfArgType_sint` | 🟣 portability | 1 |
-| cppcheck | `constVariablePointer` | ⚪ style | 39 |
+| cppcheck | `constVariablePointer` | ⚪ style | 41 |
 | cppcheck | `unusedStructMember` | ⚪ style | 30 |
 | typos | `typo` | ⚪ style | 14 |
 | cppcheck | `unreadVariable` | ⚪ style | 12 |
@@ -807,6 +816,21 @@ None.
 | [175](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L175) ↳ [172](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L172 "Assignment 'data=(double\*\*)malloc(nif\*sizeof(double\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: data |
 | [233](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L233) ↳ [230](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L230 "Assignment 'cdata=(double\*\*)malloc(nif\*sizeof(double\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: cdata |
 | [330](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L330) ↳ [146](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/examples/m5fold.c#L146 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+
+</details>
+
+<details><summary><code>libraries/mark5access/mark5access/mark6gather_mark5b.c</code> — 3 warning, 3 performance, 2 style, 8 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L48) 🆕 | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
+| [60](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L60) 🆕 | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L65) 🆕 | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [70](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L70) ↳ [68](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L68 "Assignment 'buffer=(unsigned char\*)malloc(S-&gt;bufferSize)', assigned value is 0") 🆕 | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: buffer |
+| [76](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L76) 🆕 | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L85) 🆕 | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L104) 🆕 | ⚪ style | cppcheck | `constVariablePointer` | Variable 'p' can be declared as pointer to const |
+| [190](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L190) ↳ [171](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/mark5access/mark5access/mark6gather_mark5b.c#L171 "Assignment 'sumThread=(pthread_t\*)malloc(G-&gt;nFile\*sizeof(pthread_t))', assigned value is 0") 🆕 | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: sumThread |
 
 </details>
 

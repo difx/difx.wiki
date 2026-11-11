@@ -6,17 +6,83 @@
 Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | ruff | shellcheck | Total |
-|---|---:|---:|---:|
-| 🔴 error | 0 | 2 | 2 |
-| 🟠 warning | 0 | 50 | 50 |
-| **Total** | **0** | **52** | **52** |
+| Severity | ruff | shellcheck | typos | Total |
+|---|---:|---:|---:|---:|
+| 🔴 error | 0 | 2 | 0 | 2 |
+| 🟠 warning | 0 | 50 | 0 | 50 |
+| ⚪ style | 0 | 0 | 64 | 64 |
+| **Total** | **0** | **52** | **64** | **116** |
 
-Scripts only (not built by `install-difx`): 2 Python and 8 shell scripts.
+0 compiled files, 43 C/C++ sources and headers, 2 Python and 8 shell scripts, 57 tracked files analysed.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-10 (64)
 
-None.
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| applications/m6support/hammerplot.sh | [86](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L86) | ⚪ style | typos | `typo` | `als` should be `also` |
+| applications/m6support/hammerplot.sh | [90](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L90) | ⚪ style | typos | `typo` | `als` should be `also` |
+| applications/m6support/m6scmodule.h | [78](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/m6scmodule.h#L78) | ⚪ style | typos | `typo` | `debuggging` should be `debugging` |
+| applications/m6support/per_file.c | [325](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L325) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/per_file.c | [747](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L747) | ⚪ style | typos | `typo` | `chck` should be `check` |
+| applications/m6support/per_file.c | [750](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L750) | ⚪ style | typos | `typo` | `chck` should be `check` |
+| applications/m6support/per_file.c | [751](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L751) | ⚪ style | typos | `typo` | `chck` should be `check` |
+| applications/m6support/per_file.c | [752](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L752) | ⚪ style | typos | `typo` | `chck` should be `check` |
+| applications/m6support/per_file.c | [778](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L778) | ⚪ style | typos | `typo` | `chck` should be `check` |
+| applications/m6support/prep-one-scan.sh | [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L85) | ⚪ style | typos | `typo` | `agressive` should be `aggressive` |
+| applications/m6support/prep-one-scan.sh | [87](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L87) | ⚪ style | typos | `typo` | `agressive` should be `aggressive` |
+| applications/m6support/sg_access.c | [356](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/sg_access.c#L356) | ⚪ style | typos | `typo` | `verison` should be `version` |
+| applications/m6support/sg_access.h | [196](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/sg_access.h#L196) | ⚪ style | typos | `typo` | `Alernatively` should be `Alternatively` |
+| applications/m6support/vdif_time_main.c | [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdif_time_main.c#L65) | ⚪ style | typos | `typo` | `preceed` should be `precede, proceed` |
+| applications/m6support/vdifopt.c | [103](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifopt.c#L103) | ⚪ style | typos | `typo` | `parm` should be `param, pram, parma` |
+| applications/m6support/vdiforr.c | [190](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L190) | ⚪ style | typos | `typo` | `Clos` should be `Close` |
+| applications/m6support/vdiforr.c | [195](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L195) | ⚪ style | typos | `typo` | `clos` should be `close` |
+| applications/m6support/vdiforr.c | [198](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L198) | ⚪ style | typos | `typo` | `clos` should be `close` |
+| applications/m6support/vdiforr.c | [199](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L199) | ⚪ style | typos | `typo` | `clos` should be `close` |
+| applications/m6support/vdifpar.c | [163](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L163) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifpar.c | [224](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L224) | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| applications/m6support/vdifpar.c | [296](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L296) | ⚪ style | typos | `typo` | `seaching` should be `searching, reaching, teaching` |
+| applications/m6support/vdifpar.c | [696](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L696) | ⚪ style | typos | `typo` | `anthing` should be `anything` |
+| applications/m6support/vdifpar.c | [795](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L795) | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| applications/m6support/vdifpar.c | [919](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L919) | ⚪ style | typos | `typo` | `implmented` should be `implemented` |
+| applications/m6support/vdifprc.c | [173](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifprc.c#L173) | ⚪ style | typos | `typo` | `allo` should be `allow` |
+| applications/m6support/vdifrex.c | [127](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifrex.c#L127) | ⚪ style | typos | `typo` | `accep` should be `accept` |
+| applications/m6support/vdifseq.c | [30](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L30) | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| applications/m6support/vdifseq.c | [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L32) | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| applications/m6support/vdifseq.c | [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L297) | ⚪ style | typos | `typo` | `thier` should be `their` |
+| applications/m6support/vdifseq.c | [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L303) | ⚪ style | typos | `typo` | `thier` should be `their` |
+| applications/m6support/vdifseq.c | [471](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L471) | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| applications/m6support/vdifseq.c | [474](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L474) | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+| applications/m6support/vdifseq.c | [556](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L556) | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+| applications/m6support/vdifsg2.c | [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L49) | ⚪ style | typos | `typo` | `earler` should be `earlier` |
+| applications/m6support/vdifsg2.c | [113](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L113) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsg2.c | [125](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L125) | ⚪ style | typos | `typo` | `earler` should be `earlier` |
+| applications/m6support/vdifsg2.c | [208](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L208) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsg2.c | [421](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L421) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsg2.c | [440](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L440) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsg2.c | [447](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L447) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsg2.c | [1602](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1602) | ⚪ style | typos | `typo` | `existant` should be `existent` |
+| applications/m6support/vdifsg2.c | [1629](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1629) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsg2.c | [1630](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1630) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsg2.c | [1693](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1693) | ⚪ style | typos | `typo` | `uncessary` should be `unnecessary` |
+| applications/m6support/vdifsg2.c | [1795](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1795) | ⚪ style | typos | `typo` | `shft` should be `shift, shaft` |
+| applications/m6support/vdifsg2.h | [200](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.h#L200) | ⚪ style | typos | `typo` | `currrent` should be `current` |
+| applications/m6support/vdifsig.h | [30](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsig.h#L30) | ⚪ style | typos | `typo` | `mutices` should be `mutexes` |
+| applications/m6support/vdifsp2.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsp2.c#L97) | ⚪ style | typos | `typo` | `thr` should be `the` |
+| applications/m6support/vdifsup.c | [259](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L259) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsup.c | [281](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L281) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsup.c | [344](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L344) | ⚪ style | typos | `typo` | `Anc` should be `And` |
+| applications/m6support/vdifsup.c | [402](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L402) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsup.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L431) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsup.c | [445](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L445) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdifsup.c | [446](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L446) | ⚪ style | typos | `typo` | `anc` should be `and` |
+| applications/m6support/vdiftst.c | [312](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L312) | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| applications/m6support/vdiftst.c | [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L328) | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| applications/m6support/vdiftst.c | [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L329) | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| applications/m6support/vdiftst.c | [360](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L360) | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| applications/m6support/vdiftst.c | [429](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L429) | ⚪ style | typos | `typo` | `arrangment` should be `arrangement` |
+| applications/m6support/vdifuse-doc.txt | [34](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse-doc.txt#L34) | ⚪ style | typos | `typo` | `necesary` should be `necessary` |
+| applications/m6support/vdifuse.c | [46](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse.c#L46) | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+| applications/m6support/vdifuse.h | [370](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse.h#L370) | ⚪ style | typos | `typo` | `utilties` should be `utilities` |
 
 ## Fixed since 2026-11-10 (0)
 
@@ -24,7 +90,7 @@ None.
 
 ## By check
 
-<details><summary>12 distinct checks</summary>
+<details><summary>13 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
@@ -40,6 +106,7 @@ None.
 | shellcheck | `SC2154` | 🟠 warning | 1 |
 | shellcheck | `SC2164` | 🟠 warning | 1 |
 | shellcheck | `SC3037` | 🟠 warning | 1 |
+| typos | `typo` | ⚪ style | 64 |
 
 </details>
 
@@ -82,7 +149,7 @@ None.
 
 </details>
 
-<details><summary><code>applications/m6support/hammerplot.sh</code> — 1 error, 3 warning</summary>
+<details><summary><code>applications/m6support/hammerplot.sh</code> — 1 error, 3 warning, 2 style, 2 new</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
@@ -90,15 +157,19 @@ None.
 | [15](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L15) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
 | [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L16) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
 | [29](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L29) | 🔴 error | shellcheck | `SC2145` | Argument mixes string and array. Use \* or separate argument. |
+| [86](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L86) 🆕 | ⚪ style | typos | `typo` | `als` should be `also` |
+| [90](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/hammerplot.sh#L90) 🆕 | ⚪ style | typos | `typo` | `als` should be `also` |
 
 </details>
 
-<details><summary><code>applications/m6support/prep-one-scan.sh</code> — 11 warning</summary>
+<details><summary><code>applications/m6support/prep-one-scan.sh</code> — 11 warning, 2 style, 2 new</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L61) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
 | [67](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L67) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [85](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L85) 🆕 | ⚪ style | typos | `typo` | `agressive` should be `aggressive` |
+| [87](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L87) 🆕 | ⚪ style | typos | `typo` | `agressive` should be `aggressive` |
 | [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L89) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
 | [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L93) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
 | [98](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/prep-one-scan.sh#L98) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
@@ -136,5 +207,205 @@ None.
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
 | [26](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/glitchplot.sh#L26) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] \|\| \[ q \] as \[ p -o q \] is not well defined. |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifsg2.c</code> — 12 style, 12 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L49) 🆕 | ⚪ style | typos | `typo` | `earler` should be `earlier` |
+| [113](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L113) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [125](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L125) 🆕 | ⚪ style | typos | `typo` | `earler` should be `earlier` |
+| [208](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L208) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [421](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L421) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [440](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L440) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [447](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L447) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [1602](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1602) 🆕 | ⚪ style | typos | `typo` | `existant` should be `existent` |
+| [1629](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1629) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [1630](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1630) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [1693](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1693) 🆕 | ⚪ style | typos | `typo` | `uncessary` should be `unnecessary` |
+| [1795](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.c#L1795) 🆕 | ⚪ style | typos | `typo` | `shft` should be `shift, shaft` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifseq.c</code> — 7 style, 7 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [30](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L30) 🆕 | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L32) 🆕 | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| [297](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L297) 🆕 | ⚪ style | typos | `typo` | `thier` should be `their` |
+| [303](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L303) 🆕 | ⚪ style | typos | `typo` | `thier` should be `their` |
+| [471](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L471) 🆕 | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| [474](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L474) 🆕 | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+| [556](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifseq.c#L556) 🆕 | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifsup.c</code> — 7 style, 7 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [259](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L259) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [281](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L281) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [344](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L344) 🆕 | ⚪ style | typos | `typo` | `Anc` should be `And` |
+| [402](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L402) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L431) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [445](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L445) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [446](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsup.c#L446) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+
+</details>
+
+<details><summary><code>applications/m6support/per_file.c</code> — 6 style, 6 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [325](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L325) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+| [747](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L747) 🆕 | ⚪ style | typos | `typo` | `chck` should be `check` |
+| [750](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L750) 🆕 | ⚪ style | typos | `typo` | `chck` should be `check` |
+| [751](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L751) 🆕 | ⚪ style | typos | `typo` | `chck` should be `check` |
+| [752](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L752) 🆕 | ⚪ style | typos | `typo` | `chck` should be `check` |
+| [778](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/per_file.c#L778) 🆕 | ⚪ style | typos | `typo` | `chck` should be `check` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifpar.c</code> — 6 style, 6 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [163](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L163) 🆕 | ⚪ style | typos | `typo` | `anc` should be `and` |
+| [224](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L224) 🆕 | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| [296](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L296) 🆕 | ⚪ style | typos | `typo` | `seaching` should be `searching, reaching, teaching` |
+| [696](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L696) 🆕 | ⚪ style | typos | `typo` | `anthing` should be `anything` |
+| [795](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L795) 🆕 | ⚪ style | typos | `typo` | `hierachy` should be `hierarchy` |
+| [919](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifpar.c#L919) 🆕 | ⚪ style | typos | `typo` | `implmented` should be `implemented` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdiftst.c</code> — 5 style, 5 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [312](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L312) 🆕 | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| [328](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L328) 🆕 | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| [329](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L329) 🆕 | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| [360](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L360) 🆕 | ⚪ style | typos | `typo` | `ofo` should be `of` |
+| [429](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiftst.c#L429) 🆕 | ⚪ style | typos | `typo` | `arrangment` should be `arrangement` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdiforr.c</code> — 4 style, 4 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [190](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L190) 🆕 | ⚪ style | typos | `typo` | `Clos` should be `Close` |
+| [195](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L195) 🆕 | ⚪ style | typos | `typo` | `clos` should be `close` |
+| [198](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L198) 🆕 | ⚪ style | typos | `typo` | `clos` should be `close` |
+| [199](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdiforr.c#L199) 🆕 | ⚪ style | typos | `typo` | `clos` should be `close` |
+
+</details>
+
+<details><summary><code>applications/m6support/m6scmodule.h</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [78](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/m6scmodule.h#L78) 🆕 | ⚪ style | typos | `typo` | `debuggging` should be `debugging` |
+
+</details>
+
+<details><summary><code>applications/m6support/sg_access.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [356](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/sg_access.c#L356) 🆕 | ⚪ style | typos | `typo` | `verison` should be `version` |
+
+</details>
+
+<details><summary><code>applications/m6support/sg_access.h</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [196](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/sg_access.h#L196) 🆕 | ⚪ style | typos | `typo` | `Alernatively` should be `Alternatively` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdif_time_main.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [65](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdif_time_main.c#L65) 🆕 | ⚪ style | typos | `typo` | `preceed` should be `precede, proceed` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifopt.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [103](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifopt.c#L103) 🆕 | ⚪ style | typos | `typo` | `parm` should be `param, pram, parma` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifprc.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [173](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifprc.c#L173) 🆕 | ⚪ style | typos | `typo` | `allo` should be `allow` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifrex.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [127](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifrex.c#L127) 🆕 | ⚪ style | typos | `typo` | `accep` should be `accept` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifsg2.h</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [200](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsg2.h#L200) 🆕 | ⚪ style | typos | `typo` | `currrent` should be `current` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifsig.h</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [30](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsig.h#L30) 🆕 | ⚪ style | typos | `typo` | `mutices` should be `mutexes` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifsp2.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifsp2.c#L97) 🆕 | ⚪ style | typos | `typo` | `thr` should be `the` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifuse-doc.txt</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [34](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse-doc.txt#L34) 🆕 | ⚪ style | typos | `typo` | `necesary` should be `necessary` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifuse.c</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [46](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse.c#L46) 🆕 | ⚪ style | typos | `typo` | `heirarchy` should be `hierarchy` |
+
+</details>
+
+<details><summary><code>applications/m6support/vdifuse.h</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [370](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/m6support/vdifuse.h#L370) 🆕 | ⚪ style | typos | `typo` | `utilties` should be `utilities` |
 
 </details>

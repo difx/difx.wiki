@@ -6,34 +6,40 @@
 Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 0 | 2 | 0 | 0 | 2 |
-| 🟠 warning | 0 | 0 | 0 | 0 | 1 | 0 | 1 |
-| ⚪ style | 0 | 0 | 3 | 0 | 0 | 22 | 25 |
-| **Total** | **0** | **0** | **3** | **2** | **1** | **22** | **28** |
+| Severity | ruff | shellcheck | typos | Total |
+|---|---:|---:|---:|---:|
+| 🔴 error | 2 | 0 | 0 | 2 |
+| 🟠 warning | 0 | 1 | 0 | 1 |
+| ⚪ style | 0 | 0 | 22 | 22 |
+| **Total** | **2** | **1** | **22** | **25** |
 
-1 compiled files, 1 C/C++ sources and headers, 11 Python and 1 shell scripts, 41 tracked files analysed.
+0 compiled files, 1 C/C++ sources and headers, 11 Python and 1 shell scripts, 41 tracked files analysed.
 
 ## New since 2026-11-10 (0)
 
 None.
 
-## Fixed since 2026-11-10 (0)
+## Fixed since 2026-11-10 (3)
 
-None.
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| utilities/misc/m5fb_makeheader.c | [20](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
+| utilities/misc/m5fb_makeheader.c | [184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
+| utilities/misc/m5fb_makeheader.c | [238](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
+
+</details>
 
 ## By check
 
-<details><summary>5 distinct checks</summary>
+<details><summary>3 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
 | ruff | `invalid-syntax` | 🔴 error | 2 |
 | shellcheck | `SC2034` | 🟠 warning | 1 |
 | typos | `typo` | ⚪ style | 22 |
-| cppcheck | `constParameterPointer` | ⚪ style | 2 |
-| cppcheck | `constVariablePointer` | ⚪ style | 1 |
 
 </details>
 
@@ -85,16 +91,6 @@ None.
 | [513](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `Speficy` should be `Specify` |
 | [513](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
 | [515](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/vex2setup.pl#L515) | ⚪ style | typos | `typo` | `Specift` should be `Specify` |
-
-</details>
-
-<details><summary><code>utilities/misc/m5fb_makeheader.c</code> — 3 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
-| [184](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
-| [238](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
 
 </details>
 

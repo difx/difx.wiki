@@ -6,17 +6,34 @@
 Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
-| Severity | shellcheck | Total |
-|---|---:|---:|
-| 🔴 error | 8 | 8 |
-| 🟠 warning | 17 | 17 |
-| **Total** | **25** | **25** |
+| Severity | shellcheck | typos | Total |
+|---|---:|---:|---:|
+| 🔴 error | 8 | 0 | 8 |
+| 🟠 warning | 17 | 0 | 17 |
+| ⚪ style | 0 | 15 | 15 |
+| **Total** | **25** | **15** | **40** |
 
-Scripts only (not built by `install-difx`): 0 Python and 2 shell scripts.
+0 compiled files, 10 C/C++ sources and headers, 0 Python and 2 shell scripts, 25 tracked files analysed.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-10 (15)
 
-None.
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| applications/datasim/src/Makefile.am | [4](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/Makefile.am#L4) | ⚪ style | typos | `typo` | `specificed` should be `specified` |
+| applications/datasim/src/datasim.cpp | [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L54) | ⚪ style | typos | `typo` | `seperated` should be `separated` |
+| applications/datasim/src/datasim.cpp | [356](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L356) | ⚪ style | typos | `typo` | `devide` should be `divide, device` |
+| applications/datasim/src/datasim.cpp | [450](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L450) | ⚪ style | typos | `typo` | `nubmer` should be `number` |
+| applications/datasim/src/datasim.cpp | [462](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L462) | ⚪ style | typos | `typo` | `containting` should be `containing` |
+| applications/datasim/src/subband.cpp | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L112) | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+| applications/datasim/src/subband.cpp | [223](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L223) | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+| applications/datasim/src/subband.cpp | [538](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L538) | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
+| applications/datasim/src/subband.cpp | [539](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L539) | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
+| applications/datasim/src/subband.h | [169](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.h#L169) | ⚪ style | typos | `typo` | `sise` should be `size, sisal` |
+| applications/datasim/src/subband.h | [178](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.h#L178) | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+| applications/datasim/src/util.cpp | [218](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/util.cpp#L218) | ⚪ style | typos | `typo` | `covereage` should be `coverage` |
+| applications/datasim/src/util.cpp | [353](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/util.cpp#L353) | ⚪ style | typos | `typo` | `lenth` should be `length` |
+| applications/datasim/src/vdifzipper.cpp | [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/vdifzipper.cpp#L71) | ⚪ style | typos | `typo` | `singal` should be `signal, single` |
+| applications/datasim/src/vdifzipper.cpp | [92](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/vdifzipper.cpp#L92) | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
 
 ## Fixed since 2026-11-10 (0)
 
@@ -24,7 +41,7 @@ None.
 
 ## By check
 
-<details><summary>11 distinct checks</summary>
+<details><summary>12 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
@@ -39,6 +56,7 @@ None.
 | shellcheck | `SC2124` | 🟠 warning | 1 |
 | shellcheck | `SC2166` | 🟠 warning | 1 |
 | shellcheck | `SC1090` | 🟠 warning | 1 |
+| typos | `typo` | ⚪ style | 15 |
 
 </details>
 
@@ -80,5 +98,62 @@ None.
 | [26](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/scripts/postproc.sh#L26) | 🔴 error | shellcheck | `SC2157` | Argument to -z is always false due to literal strings. |
 | [44](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/scripts/postproc.sh#L44) | 🟠 warning | shellcheck | `SC2164` | Use 'pushd ... \|\| exit' or 'pushd ... \|\| return' in case pushd fails. |
 | [50](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/scripts/postproc.sh#L50) | 🟠 warning | shellcheck | `SC2164` | Use 'popd ... \|\| exit' or 'popd ... \|\| return' in case popd fails. |
+
+</details>
+
+<details><summary><code>applications/datasim/src/datasim.cpp</code> — 4 style, 4 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [54](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L54) 🆕 | ⚪ style | typos | `typo` | `seperated` should be `separated` |
+| [356](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L356) 🆕 | ⚪ style | typos | `typo` | `devide` should be `divide, device` |
+| [450](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L450) 🆕 | ⚪ style | typos | `typo` | `nubmer` should be `number` |
+| [462](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/datasim.cpp#L462) 🆕 | ⚪ style | typos | `typo` | `containting` should be `containing` |
+
+</details>
+
+<details><summary><code>applications/datasim/src/subband.cpp</code> — 4 style, 4 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L112) 🆕 | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+| [223](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L223) 🆕 | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+| [538](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L538) 🆕 | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
+| [539](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.cpp#L539) 🆕 | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
+
+</details>
+
+<details><summary><code>applications/datasim/src/subband.h</code> — 2 style, 2 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [169](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.h#L169) 🆕 | ⚪ style | typos | `typo` | `sise` should be `size, sisal` |
+| [178](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/subband.h#L178) 🆕 | ⚪ style | typos | `typo` | `threshhold` should be `threshold` |
+
+</details>
+
+<details><summary><code>applications/datasim/src/util.cpp</code> — 2 style, 2 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [218](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/util.cpp#L218) 🆕 | ⚪ style | typos | `typo` | `covereage` should be `coverage` |
+| [353](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/util.cpp#L353) 🆕 | ⚪ style | typos | `typo` | `lenth` should be `length` |
+
+</details>
+
+<details><summary><code>applications/datasim/src/vdifzipper.cpp</code> — 2 style, 2 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/vdifzipper.cpp#L71) 🆕 | ⚪ style | typos | `typo` | `singal` should be `signal, single` |
+| [92](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/vdifzipper.cpp#L92) 🆕 | ⚪ style | typos | `typo` | `bandwitdh` should be `bandwidth` |
+
+</details>
+
+<details><summary><code>applications/datasim/src/Makefile.am</code> — 1 style, 1 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [4](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/datasim/src/Makefile.am#L4) 🆕 | ⚪ style | typos | `typo` | `specificed` should be `specified` |
 
 </details>
