@@ -3,15 +3,15 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`31a3fae5fe`](https://github.com/difx/difx/commit/31a3fae5fe928dcb6024989c7f3b24494060e447) (2026-11-09), analysed 2026-11-10.  
+Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-07 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [codifio](SA-libraries-codifio) | 10 | 1 |  | 46 |  |  | 71 | 117 |  |  |
-| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 93 | 2 | 24 | 50 | 170 | 42 | 48 |
+| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 55 | 2 | 1 | 24 | 83 | 1 | 88 |
 | [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 4 | 6 |  |  | 27 | 37 |  |  |
 | [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 39 | 57 |  |  |
 | [mark5access](SA-libraries-mark5access) | 37 | 13 | 4 | 415 | 9 | 28 | 135 | 591 |  |  |
@@ -21,13 +21,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## mpifxcorr
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-07 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [mpifxcorr](SA-mpifxcorr) | 27 | 7 | 9 | 419 | 53 | 3 | 424 | 908 |  |  |
+| [mpifxcorr](SA-mpifxcorr) | 27 | 7 | 9 | 419 | 53 | 3 | 423 | 907 |  | 1 |
 
 ## Applications
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-07 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [calc](SA-applications-calc) |  | 1 |  |  |  |  |  |  |  |  |
 | [datasim](SA-applications-datasim) |  | 2 | 8 | 17 |  |  |  | 25 |  |  |
@@ -40,11 +40,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [mk5daemon](SA-applications-mk5daemon) |  | 11 | 3 |  |  |  |  | 3 |  |  |
 | [polconvert](SA-applications-polconvert) |  | 22 | 145 | 66 |  |  |  | 211 |  |  |
 | [pydifx](SA-applications-pydifx) |  | 33 | 21 |  |  |  |  | 21 |  |  |
-| [vex2difx](SA-applications-vex2difx) | 47 | 6 |  | 83 | 21 |  | 700 | 804 |  | 102 |
+| [vex2difx](SA-applications-vex2difx) | 47 | 6 |  | 83 | 21 |  | 700 | 804 |  |  |
 
 ## Utilities
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-07 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [autozoom](SA-utilities-autozoom) |  | 6 | 2 |  |  |  |  | 2 |  |  |
 | [bench](SA-utilities-bench) |  | 2 | 2 |  |  |  |  | 2 |  |  |
@@ -60,7 +60,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## Sites
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-07 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [ASKAP](SA-sites-ASKAP) |  | 32 | 12 | 18 |  |  |  | 30 |  |  |
 | [Haystack](SA-sites-Haystack) |  | 18 | 7 | 132 |  |  |  | 139 |  |  |
@@ -71,12 +71,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4079** findings in 38 components and script directories: 335 error, 1846 warning, 102 performance, 58 portability, 1738 style; 42 new and 150 fixed since 2026-11-07.
+**3991** findings in 38 components and script directories: 335 error, 1808 warning, 102 performance, 35 portability, 1711 style; 1 new and 89 fixed since 2026-11-10.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-11-11 | `957e9e6f39` | 3991 | 335 | 1808 | 1 | 89 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |
 | 2026-11-07 | `0cb4ab6f64` | 4187 | 335 | 1880 | 18 | 125 |
 | 2026-11-06 | `36a750de9a` | 4294 | 337 | 1900 | 0 | 0 |

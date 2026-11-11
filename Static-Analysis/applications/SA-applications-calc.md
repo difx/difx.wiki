@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **calc**
 
-Branch **dev** @ [`31a3fae5fe`](https://github.com/difx/difx/commit/31a3fae5fe928dcb6024989c7f3b24494060e447) (2026-11-09), analysed 2026-11-10.  
+Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -12,11 +12,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 1 Python and 0 shell scripts.
 
-## New since 2026-11-07 (0)
+## New since 2026-11-10 (0)
 
 None.
 
-## Fixed since 2026-11-07 (0)
+## Fixed since 2026-11-10 (0)
 
 None.
 
