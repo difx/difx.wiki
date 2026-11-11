@@ -15,33 +15,33 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 4 | 6 |  |  | 27 | 37 |  |  |
 | [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 39 | 57 |  |  |
 | [mark5access](SA-libraries-mark5access) | 38 | 13 | 4 | 418 | 12 | 28 | 137 | 599 | 8 |  |
-| [mark6meta](SA-libraries-mark6meta) | 6 |  | 2 | 2 | 82 | 1 | 25 | 112 | 112 |  |
+| [mark6meta](SA-libraries-mark6meta) | 6 |  |  | 7 | 105 | 1 | 25 | 138 | 138 |  |
 | [mark6sg](SA-libraries-mark6sg) | 10 | 2 | 2 | 72 |  | 18 | 57 | 149 | 149 |  |
 | [python](SA-libraries-python) |  | 46 | 1 |  |  |  |  | 1 |  |  |
-| [vdifio](SA-libraries-vdifio) |  | 10 |  |  |  |  | 25 | 25 |  | 390 |
+| [vdifio](SA-libraries-vdifio) | 40 | 10 | 2 | 273 | 9 | 2 | 141 | 427 | 18 | 6 |
 
 ## mpifxcorr
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [mpifxcorr](SA-mpifxcorr) |  | 7 | 4 |  |  |  | 46 | 50 |  | 858 |
+| [mpifxcorr](SA-mpifxcorr) | 29 | 7 | 9 | 442 | 53 | 3 | 440 | 947 | 40 | 1 |
 
 ## Applications
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [calc](SA-applications-calc) |  | 1 |  |  |  |  |  |  |  |  |
-| [datasim](SA-applications-datasim) |  | 2 | 8 | 17 |  |  | 15 | 40 | 15 |  |
-| [difx2fits](SA-applications-difx2fits) |  | 7 | 2 |  |  |  | 32 | 34 |  | 245 |
+| [datasim](SA-applications-datasim) | 5 | 2 | 9 | 65 | 13 |  | 48 | 135 | 110 |  |
+| [difx2fits](SA-applications-difx2fits) | 29 | 7 | 2 | 149 | 5 | 1 | 122 | 279 |  |  |
 | [difx2mark4](SA-applications-difx2mark4) |  | 1 | 1 |  |  |  |  | 1 |  |  |
 | [difxcalc11](SA-applications-difxcalc11) |  | 1 | 3 | 3 |  |  |  | 6 |  |  |
 | [espresso](SA-applications-espresso) |  | 26 | 9 |  |  |  | 5 | 14 |  |  |
 | [guiServer](SA-applications-guiServer) |  | 26 | 13 |  |  |  |  | 13 |  |  |
-| [m6support](SA-applications-m6support) |  | 10 | 2 | 50 |  |  | 64 | 116 | 64 |  |
+| [m6support](SA-applications-m6support) | 11 | 10 | 2 | 191 |  | 94 | 158 | 445 | 393 |  |
 | [mk5daemon](SA-applications-mk5daemon) |  | 11 | 3 |  |  |  |  | 3 |  |  |
 | [polconvert](SA-applications-polconvert) |  | 22 | 145 | 66 |  |  |  | 211 |  |  |
 | [pydifx](SA-applications-pydifx) |  | 33 | 21 |  |  |  |  | 21 |  |  |
-| [vex2difx](SA-applications-vex2difx) |  | 6 |  |  |  |  | 50 | 50 |  | 754 |
+| [vex2difx](SA-applications-vex2difx) | 47 | 6 |  | 83 | 21 |  | 700 | 804 |  |  |
 
 ## Utilities
 
@@ -52,7 +52,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [datagen5b](SA-utilities-datagen5b) |  | 2 | 2 |  |  |  |  | 2 |  |  |
 | [difxdb](SA-utilities-difxdb) |  | 13 | 1 |  |  |  |  | 1 |  |  |
 | [filemanip](SA-utilities-filemanip) |  | 7 | 6 |  |  |  |  | 6 |  |  |
-| [misc](SA-utilities-misc) |  | 12 | 2 | 1 |  |  | 22 | 25 |  | 3 |
+| [misc](SA-utilities-misc) | 1 | 12 | 2 | 1 |  |  | 25 | 28 |  |  |
 | [pcalutils](SA-utilities-pcalutils) |  | 2 | 2 |  |  |  |  | 2 |  |  |
 | [pulsar](SA-utilities-pulsar) |  | 2 | 1 |  |  |  |  | 1 |  |  |
 | [vdifsim](SA-utilities-vdifsim) |  | 2 |  |  |  |  |  |  |  |  |
@@ -72,13 +72,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**2090** findings in 39 components and script directories: 333 error, 968 warning, 102 performance, 48 portability, 639 style; 349 new and 2338 fixed since 2026-11-10.
+**4841** findings in 39 components and script directories: 339 error, 2109 warning, 226 performance, 148 portability, 2019 style; 857 new and 95 fixed since 2026-11-10.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-11 | `957e9e6f39` | 2090 | 333 | 968 | 349 | 2338 |
+| 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |
 | 2026-11-07 | `0cb4ab6f64` | 4187 | 335 | 1880 | 18 | 125 |
 | 2026-11-06 | `36a750de9a` | 4294 | 337 | 1900 | 0 | 0 |
