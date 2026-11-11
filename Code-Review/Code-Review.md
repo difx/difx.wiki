@@ -17,5 +17,9 @@ Claude reviewed the DiFX libraries, mpifxcorr and the main applications for seri
 | [vex2difx](Review-vex2difx) | 5 of 5 | 46 | 46 |  |  |  |  |  |
 | [mark5access](Review-mark5access) | 4 of 4 | 32 | 32 |  |  |  |  |  |
 | [misc](Review-misc) | 1 of 1 | 3 | 3 |  |  |  |  |  |
+| [mark6sg](Review-mark6sg) | 1 of 1 | 10 | 10 |  |  |  |  |  |
+| [mark6meta](Review-mark6meta) | 1 of 1 | 10 | 10 |  |  |  |  |  |
+| [datasim](Review-datasim) | 1 of 1 | 9 | 9 |  |  |  |  |  |
+| [m6support](Review-m6support) | 2 of 2 | 20 | 20 |  |  |  |  |  |
 
 See also the [static-analysis results](Static-Analysis).
