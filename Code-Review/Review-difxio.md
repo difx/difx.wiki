@@ -61,7 +61,7 @@ The writer emits 'PHASED ARRAY CONNFIG FILE'. Both readers expect 'PHASED ARRAY 
 
 **Suggested fix:** writeDifxLine(out, "PHASED ARRAY CONFIG FILE", phasedarray[config->phasedArrayId].fileName); and remove the typos.toml exception.
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** _(Walter handling)_
 
 ---
 
@@ -94,7 +94,7 @@ The header documents phasedArrayId as '-1 if not phased array mode' (difx_input.
 
 **Same pattern at:** [`libraries/difxio/difxio/difx_config.c:359`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/difxio/difxio/difx_config.c#L359)
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** _(Walter handling)_
 
 ---
 
