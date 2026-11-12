@@ -103,6 +103,11 @@ ADACS checkout, or bring site-neutral versions across first).
 - [ ] LSB (unblocks the lsb, lsb-complex and dsb scenarios); complex double-sideband.
 - [ ] CODIF: per-format frame-validity hook, widen the `getMode` format gate, add the
       `datalengthbytes <= getMaxDataBytes` clamp first.
+- [ ] VGOS sideband flip (`vgosComplexFlip`, dev PR #132): applied in mark5access's VDIF complex
+      decoders, which the fused GPU decoder (`gpudecode.cu`) does not use, so `Mk5_GPUMode` refuses
+      such datastreams for now. Implement by negating the imaginary part during decode; test with
+      complex USB data labelled LSB plus the flip, which must match usb-complex (as the CPU path
+      does; needs the LSB item above first), and add that as a Synthetic scenario.
 - [ ] Multiple phase centres and pulsar binning: unsupported on the GPU without warning. Add a
       `NOT_SUPPORTED` guard at startup, then implement.
 - [ ] STA dumps when autocorrelations move into the XMAC: refuse explicitly (decided 2026-08-28).
