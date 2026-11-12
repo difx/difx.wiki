@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **bench**
 
-Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
+Branch **dev** @ [`561046c57d`](https://github.com/difx/difx/commit/561046c57d669f0779ecdf52652c9162613399fd) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | shellcheck | Total |
@@ -38,7 +38,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [4](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/bench/samples/vstart.sh#L4) | 🔴 error | shellcheck | `SC2145` | Argument mixes string and array. Use \* or separate argument. |
-| [5](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/bench/samples/vstart.sh#L5) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [4](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/utilities/bench/samples/vstart.sh#L4) | 🔴 error | shellcheck | `SC2145` | Argument mixes string and array. Use \* or separate argument. |
+| [5](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/utilities/bench/samples/vstart.sh#L5) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
 
 </details>

@@ -3,7 +3,7 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
+Branch **dev** @ [`561046c57d`](https://github.com/difx/difx/commit/561046c57d669f0779ecdf52652c9162613399fd) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
@@ -11,20 +11,20 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-11 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [codifio](SA-libraries-codifio) | 10 | 1 |  | 46 |  |  | 71 | 117 |  |  |
-| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 53 | 2 | 1 | 23 | 80 |  | 3 |
-| [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 4 | 1 |  |  | 1 | 6 | 2 | 33 |
-| [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 29 | 47 | 1 | 11 |
-| [mark5access](SA-libraries-mark5access) | 38 | 13 | 4 | 418 | 12 | 28 | 137 | 599 |  |  |
+| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 51 | 2 | 1 | 23 | 78 |  | 5 |
+| [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 1 |  |  |  |  | 1 |  | 36 |
+| [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 28 | 46 |  | 11 |
+| [mark5access](SA-libraries-mark5access) | 38 | 13 | 4 | 419 | 12 | 28 | 137 | 600 | 1 |  |
 | [mark6meta](SA-libraries-mark6meta) | 6 |  |  | 7 | 105 | 1 | 25 | 138 |  |  |
 | [mark6sg](SA-libraries-mark6sg) | 10 | 2 | 2 | 72 |  | 18 | 57 | 149 |  |  |
 | [python](SA-libraries-python) |  | 46 | 1 |  |  |  |  | 1 |  |  |
-| [vdifio](SA-libraries-vdifio) | 40 | 10 | 1 | 229 | 10 | 2 | 103 | 345 | 2 | 84 |
+| [vdifio](SA-libraries-vdifio) | 40 | 10 | 1 | 226 | 10 | 2 | 101 | 340 | 2 | 89 |
 
 ## mpifxcorr
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-11 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [mpifxcorr](SA-mpifxcorr) | 29 | 7 | 9 | 442 | 53 | 3 | 440 | 947 |  |  |
+| [mpifxcorr](SA-mpifxcorr) | 29 | 7 | 9 | 439 | 53 | 3 | 441 | 945 | 8 | 10 |
 
 ## Applications
 
@@ -36,12 +36,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [difx2mark4](SA-applications-difx2mark4) |  | 1 | 1 |  |  |  |  | 1 |  |  |
 | [difxcalc11](SA-applications-difxcalc11) |  | 1 | 3 | 3 |  |  |  | 6 |  |  |
 | [espresso](SA-applications-espresso) |  | 25 |  |  |  |  | 1 | 1 |  | 13 |
-| [guiServer](SA-applications-guiServer) |  | 26 | 13 |  |  |  |  | 13 |  |  |
 | [m6support](SA-applications-m6support) | 11 | 10 | 2 | 191 |  | 94 | 158 | 445 |  |  |
 | [mk5daemon](SA-applications-mk5daemon) |  | 11 | 3 |  |  |  |  | 3 |  |  |
 | [polconvert](SA-applications-polconvert) |  | 22 | 145 | 66 |  |  |  | 211 |  |  |
 | [pydifx](SA-applications-pydifx) |  | 33 | 21 |  |  |  |  | 21 |  |  |
-| [vex2difx](SA-applications-vex2difx) | 47 | 7 |  | 83 | 21 |  | 700 | 804 |  |  |
+| [vex2difx](SA-applications-vex2difx) | 47 | 7 |  | 84 | 21 |  | 700 | 805 | 1 |  |
 
 ## Utilities
 
@@ -57,7 +56,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [pulsar](SA-utilities-pulsar) |  | 2 | 1 |  |  |  |  | 1 |  |  |
 | [vdifsim](SA-utilities-vdifsim) |  | 2 |  |  |  |  |  |  |  |  |
 | [vex2ovex](SA-utilities-vex2ovex) |  | 1 | 1 |  |  |  |  | 1 |  |  |
-| [vis2screen](SA-utilities-vis2screen) |  | 20 | 4 |  |  |  |  | 4 |  |  |
+| [vis2screen](SA-utilities-vis2screen) |  | 21 | 4 |  |  |  |  | 4 |  |  |
 
 ## Sites
 
@@ -72,13 +71,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4702** findings in 39 components and script directories: 329 error, 2058 warning, 227 performance, 148 portability, 1940 style; 5 new and 144 fixed since 2026-11-11.
+**4676** findings in 38 components and script directories: 313 error, 2051 warning, 227 performance, 148 portability, 1937 style; 12 new and 164 fixed since 2026-11-11.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-12 | `5213c867bc` | 4702 | 329 | 2058 | 5 | 144 |
+| 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |
 | 2026-11-07 | `0cb4ab6f64` | 4187 | 335 | 1880 | 18 | 125 |
