@@ -7,7 +7,6 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
 `adam-performance-gains` branch) and the open items in `mpifxcorr/GPU_MERGE_NOTES.md`.
 
 ## Minor improvements (not related to GPU per se)
-- Add a printout at the start of an mpifxcorr run that logs what options have been compiled in from the architecture.h.in
 - Mk5Mode's unpack buffer can overrun for KVN5B data. `Mode::Mode` sizes `unpackedarrays` before the sample
   granularity g is known (`2*recordedbandchan + 12` floats, plus some slack when a sample block is under 8 bits),
   and mark5access gives KVN5B `g = 32/nbitstream*decimation` (every other format, and the commented-out line
@@ -27,6 +26,16 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
    (b) opt-in gated implementation; (c) **science-level accuracy gate (fringe-fit S/N and
    image S/N) is a prerequisite, not a follow-up**. diffDiFX cannot validate FP16 at any
    threshold. Start (c) alongside (a).
+
+## Benchmark results on the wiki
+
+- Keep the [benchmarks page](benchmarks) current: headline FakeData results per system,
+  with a systems table and dated result rows (layout and rules on that page; how to run and
+  record them is in the `benchmark` skill). Started 2026-11-12 with the RTX 2070 desktop
+  (GPU and CPU). Still to add: the A100 (OzSTAR gina) GPU result and the EPYC 7543 CPU
+  results at a current commit. The cluster numbers in `tests/FakeData/BENCHMARKS.md` are
+  raw 20 s wall times from the sbatch scripts, not T5 - T1, so either measure T5 - T1 there
+  too or give them their own clearly labelled rows.
 
 ## Pending measurements (cluster)
 
