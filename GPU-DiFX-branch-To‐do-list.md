@@ -123,3 +123,4 @@ ADACS checkout, or bring site-neutral versions across first).
 - [ ] Tensor cores for the XMAC (needs an accuracy assessment).
 - [ ] cufftdx to fuse the FFT with the fractional-sample correction.
 - [ ] Overlap input H2D with compute across datastreams (worth <1% today).
+- [ ] Add a window overlap option (simple: 50% overlap Hanning window, more optimal: 25% overlap Tukey window). Implement with an optional overlap line in input file (defaults to 0), and optional window function line in the input file (defaults to top hat). Would allow zero padding (by 50% overlap, half-top-hat; but that would then really want ability to drop channels before averaging).
