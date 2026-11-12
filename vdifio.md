@@ -99,7 +99,10 @@ Return the number of seconds since VDIF Epoch
 int getVDIFEpoch(const vdif_header *header);
 ```
 
-Return the VDIF Epoch
+Return the VDIF Epoch. The Epoch is the number of half years since
+1 January 2000 (ie 0 = 2000-01-01, 1 = 2000-07-01, ...). It is stored as a
+7 bit field (following the 2026 amendment to the VDIF standard; previously
+6 bits), so values 0-127 cover dates up to the end of 2063.
 
 #### Functions to set just one value of a raw header
 
@@ -139,7 +142,7 @@ Set the number of bits per sample.
 void setVDIFEpoch(vdif_header *header, int epoch);
 ```
 
-Set the VDIF Epoch value directly.
+Set the VDIF Epoch value directly (0-127).
 
 ``` C
 void setVDIFFrameEpochSecOffset(vdif_header *header, int seconds);
@@ -163,7 +166,8 @@ int setVDIFEpochMJD(vdif_header *header, int mjd);
 ```
 
 Set the VDIF epoch to the largest value on or *before* the given MJD.
-Returns an error for dates before 2000.
+Returns an error for dates before 2000. The Epoch wraps (modulo 128)
+after 2063.
 
 ``` C
 int getVDIFEpochMJD(const vdif_header *header);
@@ -230,7 +234,8 @@ int setVDIFEpochTime(vdif_header *header, time_t time);
 ```
 
 Set the VDIF Epoch to the largest value on or *before* `time` (in Unix
-Epoch). Returns an error for times before 2000.
+Epoch). Returns an error for times before 2000. The Epoch wraps (modulo
+128) after 2063.
 
 ``` C
 int setVDIFFrameTime(vdif_header *header, time_t time);
