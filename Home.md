@@ -30,7 +30,7 @@ These pages are for developers and users of the DiFX Correlator.
 
 [[List of Users | users]]
 
-[[GPU-DiFX to do list | GPU-DiFX-branch-To%E2%80%90do-list]]
+[[GPU-DiFX to do list | https://github.com/difx/difx/wiki/GPU-DiFX-branch-To%E2%80%90do-list]]
 
 [[To-Do and Wish List | todo]]
 
