@@ -8,6 +8,14 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
 
 ## Minor improvements (not related to GPU per se)
 - Add a printout at the start of an mpifxcorr run that logs what options have been compiled in from the architecture.h.in
+- Mk5Mode's unpack buffer can overrun for KVN5B data. `Mode::Mode` sizes `unpackedarrays` before the sample
+  granularity g is known (`2*recordedbandchan + 12` floats, plus some slack when a sample block is under 8 bits),
+  and mark5access gives KVN5B `g = 32/nbitstream*decimation` (every other format, and the commented-out line
+  above it in `mark5_format_kvn5b.c`, uses `8/(nbitstream*decimation)`). With 1 bitstream it overruns by 4 samples
+  even at power-of-two channel counts, and by more with decimation or odd channel counts. Not a regression: Walter's
+  Sep 2026 version overruns by the same amount. VDIF, CODIF, Mark5B, D2K, Mark4 and VLBA were checked safe for
+  1-4096 channels. Fix: size the buffer from `samplestounpack` in `Mk5Mode` (or refuse to run when it doesn't
+  fit), and correct the KVN5B granularity in mark5access.
 
 ## Agreed order (next up)
 
