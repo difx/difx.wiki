@@ -3,43 +3,78 @@
 
 [Static Analysis](Static-Analysis) › libraries › **difxmessage**
 
-Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
+Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 🔴 error | 0 | 0 | 0 | 4 | 0 | 0 | 4 |
-| 🟠 warning | 0 | 6 | 0 | 0 | 0 | 0 | 6 |
-| ⚪ style | 0 | 6 | 8 | 0 | 0 | 13 | 27 |
-| **Total** | **0** | **12** | **8** | **4** | **0** | **13** | **37** |
+| 🔴 error | 0 | 0 | 1 | 3 | 0 | 0 | 4 |
+| 🟠 warning | 0 | 1 | 0 | 0 | 0 | 0 | 1 |
+| ⚪ style | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
+| **Total** | **0** | **1** | **1** | **3** | **0** | **1** | **6** |
 
 20 compiled files, 24 C/C++ sources and headers, 12 Python and 1 shell scripts, 50 tracked files analysed.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-11 (2)
 
-None.
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| libraries/difxmessage/utils/testdifxmessagereceive.c | [127](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L127) ↳ [72](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L72 "'t' declared without an initial value") | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '&lt;' is a garbage value |
+| libraries/difxmessage/utils/testdifxmessagereceive.c | [127](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L127) | 🔴 error | cppcheck | `legacyUninitvar` | Uninitialized variable: t |
 
-## Fixed since 2026-11-10 (0)
+## Fixed since 2026-11-11 (33)
 
-None.
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| libraries/difxmessage/ChangeLog | [104](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/ChangeLog#L104) | ⚪ style | typos | `typo` | `comatibility` should be `compatibility` |
+| libraries/difxmessage/ChangeLog | [148](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/ChangeLog#L148) | ⚪ style | typos | `typo` | `idenfied` should be `identified` |
+| libraries/difxmessage/difxmessage.h | [42](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage.h#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/difxmessage/difxmessage.h | [43](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage.h#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/difxmessage/difxmessage.h | [44](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage.h#L44) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/difxmessage/difxmessage.h | [56](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage.h#L56) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| libraries/difxmessage/difxmessage.h | [175](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage.h#L175) | ⚪ style | typos | `typo` | `adter` should be `after` |
+| libraries/difxmessage/difxmessage/difxmessage.c | [169](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxmessage.c#L169) | ⚪ style | typos | `typo` | `mechansim` should be `mechanism` |
+| libraries/difxmessage/difxmessage/difxmessageinit.c | [81](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxmessageinit.c#L81) | ⚪ style | typos | `typo` | `legitmate` should be `legitimate` |
+| libraries/difxmessage/difxmessage/difxmessageinit.c | [120](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxmessageinit.c#L120) | ⚪ style | typos | `typo` | `functionallity` should be `functionality` |
+| libraries/difxmessage/difxmessage/difxparse.c | [970](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxparse.c#L970) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [33](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L33) | ⚪ style | typos | `typo` | `Increse` should be `Increase` |
+| libraries/difxmessage/difxmessage/difxsend.c | [469](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L469) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [543](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L543) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [555](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L555) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [567](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L567) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [579](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L579) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
+| libraries/difxmessage/difxmessage/difxsend.c | [940](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'weight' can be declared as pointer to const |
+| libraries/difxmessage/difxmessage/difxsend.c | [1071](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L1071) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'weight' can be declared as pointer to const |
+| libraries/difxmessage/difxmessage/difxsend.c | [1430](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/difxmessage/difxsend.c#L1430) | ⚪ style | typos | `typo` | `indicies` should be `indices` |
+| libraries/difxmessage/mark5ipc.h | [27](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/mark5ipc.h#L27) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| libraries/difxmessage/mark5ipc/mark5lock.c | [192](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/mark5ipc/mark5lock.c#L192) | ⚪ style | typos | `typo` | `sempahore` should be `semaphore` |
+| libraries/difxmessage/mark5ipc/mark5lock.c | [305](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/mark5ipc/mark5lock.c#L305) | ⚪ style | typos | `typo` | `sempahore` should be `semaphore` |
+| libraries/difxmessage/utils/difxlog.c | [71](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/difxlog.c#L71) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 3rd parameter expecting 'nonnull' |
+| libraries/difxmessage/utils/difxlog.c | [101](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/difxlog.c#L101) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'wgtfmt' can be declared as pointer to const |
+| libraries/difxmessage/utils/errormon | [159](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/errormon#L159) | 🔴 error | ruff | `F821` | Undefined name `stdout` |
+| libraries/difxmessage/utils/mk6mon | [180](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/mk6mon#L180) | ⚪ style | typos | `typo` | `superseeded` should be `superseded` |
+| libraries/difxmessage/utils/sendsmart.c | [27](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/sendsmart.c#L27) | ⚪ style | cppcheck | `constVariable` | Variable 'vsn' can be declared as const array |
+| libraries/difxmessage/utils/sendtransient.c | [43](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/sendtransient.c#L43) ↳ [28](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/sendtransient.c#L28 "Assuming that condition 'argc&lt;5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc&gt;4' is always true |
+| libraries/difxmessage/utils/testdifxmessagereceive.c | [117](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L117) ↳ [72](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L72 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 't' shadows outer variable |
+| libraries/difxmessage/utils/testdifxmessagesend.c | [28](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagesend.c#L28) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| libraries/difxmessage/utils/testm5lock.c | [29](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testm5lock.c#L29) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| libraries/difxmessage/utils/testmachine.c | [38](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testmachine.c#L38) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+
+</details>
 
 ## By check
 
-<details><summary>11 distinct checks</summary>
+<details><summary>5 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| ruff | `F821` | 🔴 error | 3 |
+| ruff | `F821` | 🔴 error | 2 |
 | ruff | `invalid-syntax` | 🔴 error | 1 |
-| clang-tidy | `bugprone-macro-parentheses` | 🟠 warning | 4 |
-| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 2 |
-| typos | `typo` | ⚪ style | 13 |
-| clang-tidy | `readability-misleading-indentation` | ⚪ style | 6 |
-| cppcheck | `constVariablePointer` | ⚪ style | 3 |
-| cppcheck | `constParameterPointer` | ⚪ style | 2 |
-| cppcheck | `constVariable` | ⚪ style | 1 |
-| cppcheck | `knownConditionTrueFalse` | ⚪ style | 1 |
-| cppcheck | `shadowVariable` | ⚪ style | 1 |
+| cppcheck | `legacyUninitvar` | 🔴 error | 1 |
+| clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | 🟠 warning | 1 |
+| typos | `typo` | ⚪ style | 1 |
 
 </details>
 
@@ -49,9 +84,18 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [68](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/difxwatch#L68) | ⚪ style | typos | `typo` | `overriden` should be `overridden` |
-| [221](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/difxwatch#L221) | 🔴 error | ruff | `F821` | Undefined name `commands` |
-| [231](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/difxwatch#L231) | 🔴 error | ruff | `F821` | Undefined name `commands` |
+| [68](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/difxwatch#L68) | ⚪ style | typos | `typo` | `overriden` should be `overridden` |
+| [221](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/difxwatch#L221) | 🔴 error | ruff | `F821` | Undefined name `commands` |
+| [231](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/difxwatch#L231) | 🔴 error | ruff | `F821` | Undefined name `commands` |
+
+</details>
+
+<details><summary><code>libraries/difxmessage/utils/testdifxmessagereceive.c</code> — 1 error, 1 warning, 2 new</summary>
+
+| Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|
+| [127](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L127) 🆕 | 🔴 error | cppcheck | `legacyUninitvar` | Uninitialized variable: t |
+| [127](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L127) ↳ [72](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/testdifxmessagereceive.c#L72 "'t' declared without an initial value") 🆕 | 🟠 warning | clang-tidy | `clang-analyzer-core.UndefinedBinaryOperatorResult` | The left operand of '&lt;' is a garbage value |
 
 </details>
 
@@ -59,158 +103,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/drivemon#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (73 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/errormon</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/errormon#L159) | 🔴 error | ruff | `F821` | Undefined name `stdout` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/difxmessage.h</code> — 3 warning, 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [42](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage.h#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [43](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage.h#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [44](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage.h#L44) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-| [56](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage.h#L56) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [175](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage.h#L175) | ⚪ style | typos | `typo` | `adter` should be `after` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/difxlog.c</code> — 1 warning, 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [71](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/difxlog.c#L71) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 3rd parameter expecting 'nonnull' |
-| [101](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/difxlog.c#L101) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'wgtfmt' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/mark5ipc.h</code> — 1 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/mark5ipc.h#L27) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/testmachine.c</code> — 1 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [38](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/testmachine.c#L38) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/difxmessage/difxsend.c</code> — 9 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [33](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L33) | ⚪ style | typos | `typo` | `Increse` should be `Increase` |
-| [469](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L469) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [543](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L543) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [555](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L555) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [567](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L567) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [579](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L579) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| [940](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'weight' can be declared as pointer to const |
-| [1071](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L1071) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'weight' can be declared as pointer to const |
-| [1430](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxsend.c#L1430) | ⚪ style | typos | `typo` | `indicies` should be `indices` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/ChangeLog</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [104](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/ChangeLog#L104) | ⚪ style | typos | `typo` | `comatibility` should be `compatibility` |
-| [148](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/ChangeLog#L148) | ⚪ style | typos | `typo` | `idenfied` should be `identified` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/difxmessage/difxmessageinit.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [81](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxmessageinit.c#L81) | ⚪ style | typos | `typo` | `legitmate` should be `legitimate` |
-| [120](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxmessageinit.c#L120) | ⚪ style | typos | `typo` | `functionallity` should be `functionality` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/mark5ipc/mark5lock.c</code> — 2 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [192](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/mark5ipc/mark5lock.c#L192) | ⚪ style | typos | `typo` | `sempahore` should be `semaphore` |
-| [305](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/mark5ipc/mark5lock.c#L305) | ⚪ style | typos | `typo` | `sempahore` should be `semaphore` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/difxmessage/difxmessage.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [169](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxmessage.c#L169) | ⚪ style | typos | `typo` | `mechansim` should be `mechanism` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/difxmessage/difxparse.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [970](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/difxmessage/difxparse.c#L970) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/mk6mon</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [180](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/mk6mon#L180) | ⚪ style | typos | `typo` | `superseeded` should be `superseded` |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/sendsmart.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/sendsmart.c#L27) | ⚪ style | cppcheck | `constVariable` | Variable 'vsn' can be declared as const array |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/sendtransient.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/sendtransient.c#L43) ↳ [28](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/sendtransient.c#L28 "Assuming that condition 'argc&lt;5' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'argc&gt;4' is always true |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/testdifxmessagereceive.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [117](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/testdifxmessagereceive.c#L117) ↳ [72](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/testdifxmessagereceive.c#L72 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 't' shadows outer variable |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/testdifxmessagesend.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/testdifxmessagesend.c#L28) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-
-</details>
-
-<details><summary><code>libraries/difxmessage/utils/testm5lock.c</code> — 1 style</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [29](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxmessage/utils/testm5lock.c#L29) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| [27](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxmessage/utils/drivemon#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (73 syntax errors in file; Python 2?) |
 
 </details>

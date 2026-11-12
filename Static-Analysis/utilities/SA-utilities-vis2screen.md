@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **vis2screen**
 
-Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
+Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 20 Python and 0 shell scripts.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-11 (0)
 
 None.
 
-## Fixed since 2026-11-10 (0)
+## Fixed since 2026-11-11 (0)
 
 None.
 
@@ -38,7 +38,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [249](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/vis2screen/plotDiFXPCal.py#L249) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
+| [249](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/vis2screen/plotDiFXPCal.py#L249) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
 
 </details>
 
@@ -46,7 +46,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [152](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/vis2screen/removeNonzoomAutosDiFX.py#L152) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [152](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/vis2screen/removeNonzoomAutosDiFX.py#L152) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -54,7 +54,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/vis2screen/removeZerovalAutoDiFX.py#L37) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [37](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/vis2screen/removeZerovalAutoDiFX.py#L37) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>
 
@@ -62,6 +62,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [59](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/utilities/vis2screen/stripantennaDiFX.py#L59) | 🔴 error | ruff | `F821` | Undefined name `parser` |
+| [59](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/utilities/vis2screen/stripantennaDiFX.py#L59) | 🔴 error | ruff | `F821` | Undefined name `parser` |
 
 </details>

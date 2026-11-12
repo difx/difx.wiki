@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **pydifx**
 
-Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
+Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 33 Python and 0 shell scripts.
 
-## New since 2026-11-10 (0)
+## New since 2026-11-11 (0)
 
 None.
 
-## Fixed since 2026-11-10 (0)
+## Fixed since 2026-11-11 (0)
 
 None.
 
@@ -38,8 +38,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [198](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/log2clock.py#L198) | 🔴 error | ruff | `F821` | Undefined name `log` |
-| [201](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/log2clock.py#L201) | 🔴 error | ruff | `F821` | Undefined name `log` |
+| [198](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/log2clock.py#L198) | 🔴 error | ruff | `F821` | Undefined name `log` |
+| [201](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/log2clock.py#L201) | 🔴 error | ruff | `F821` | Undefined name `log` |
 
 </details>
 
@@ -47,7 +47,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [226](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/astro.py#L226) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here |
+| [226](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/astro.py#L226) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here |
 
 </details>
 
@@ -55,7 +55,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [22](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/execall.py#L22) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
+| [22](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/execall.py#L22) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -63,7 +63,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [44](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/log2comments.py#L44) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
+| [44](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/log2comments.py#L44) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -71,7 +71,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [49](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/log2input.py#L49) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
+| [49](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/log2input.py#L49) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -79,7 +79,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [8](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/observation.py#L8) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [8](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/observation.py#L8) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -87,7 +87,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [8](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/observation_default.py#L8) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
+| [8](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/observation_default.py#L8) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons |
 
 </details>
 
@@ -95,7 +95,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [143](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/openmpi.py#L143) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (10 syntax errors in file; Python 2?) |
+| [143](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/openmpi.py#L143) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (10 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -103,7 +103,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [69](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/pfile.py#L69) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
+| [69](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/pfile.py#L69) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -111,7 +111,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [102](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/pydifx.py#L102) | 🔴 error | ruff | `F821` | Undefined name `calcfooter` |
+| [102](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/pydifx.py#L102) | 🔴 error | ruff | `F821` | Undefined name `calcfooter` |
 
 </details>
 
@@ -119,7 +119,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/spawn.py#L32) | 🔴 error | ruff | `F821` | Undefined name `log` |
+| [32](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/spawn.py#L32) | 🔴 error | ruff | `F821` | Undefined name `log` |
 
 </details>
 
@@ -127,7 +127,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [19](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc.py#L19) | 🔴 error | ruff | `invalid-syntax` | Expected `,`, found `.` (5 syntax errors in file; Python 2?) |
+| [19](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc.py#L19) | 🔴 error | ruff | `invalid-syntax` | Expected `,`, found `.` (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -135,7 +135,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [13](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/calcfooter.py#L13) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (4 syntax errors in file; Python 2?) |
+| [13](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/calcfooter.py#L13) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (4 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -143,7 +143,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [26](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/eop.py#L26) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (22 syntax errors in file; Python 2?) |
+| [26](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/eop.py#L26) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (22 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -151,7 +151,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [17](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/input2calcheader.py#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
+| [17](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/input2calcheader.py#L17) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -159,7 +159,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/readvex.py#L57) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (5 syntax errors in file; Python 2?) |
+| [57](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/readvex.py#L57) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -167,7 +167,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [24](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/vex2calcantenna.py#L24) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
+| [24](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/vex2calcantenna.py#L24) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -175,7 +175,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [16](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/vex2calcheader.py#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
+| [16](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/vex2calcheader.py#L16) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (6 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -183,7 +183,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [27](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/vex2sched.py#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
+| [27](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/vex2sched.py#L27) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -191,6 +191,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [227](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/applications/pydifx/vex2calc/vexvalue.py#L227) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here |
+| [227](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/applications/pydifx/vex2calc/vexvalue.py#L227) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here |
 
 </details>

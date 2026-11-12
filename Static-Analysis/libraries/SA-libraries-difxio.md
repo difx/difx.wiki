@@ -3,126 +3,39 @@
 
 [Static Analysis](Static-Analysis) › libraries › **difxio**
 
-Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
+Branch **dev** @ [`5213c867bc`](https://github.com/difx/difx/commit/5213c867bc0a616b0ad986463caf28e8010b07ef) (2026-11-12), analysed 2026-11-12.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | compiler | clang-tidy | cppcheck | shellcheck | typos | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | 🔴 error | 0 | 0 | 1 | 0 | 0 | 1 |
-| 🟠 warning | 12 | 37 | 6 | 0 | 0 | 55 |
+| 🟠 warning | 12 | 36 | 5 | 0 | 0 | 53 |
 | 🔵 performance | 0 | 2 | 0 | 0 | 0 | 2 |
 | 🟣 portability | 0 | 0 | 1 | 0 | 0 | 1 |
-| ⚪ style | 8 | 0 | 16 | 0 | 0 | 24 |
-| **Total** | **20** | **39** | **24** | **0** | **0** | **83** |
+| ⚪ style | 8 | 0 | 15 | 0 | 0 | 23 |
+| **Total** | **20** | **38** | **22** | **0** | **0** | **80** |
 
 51 compiled files, 65 C/C++ sources and headers, 0 Python and 1 shell scripts, 77 tracked files analysed.
 
-## New since 2026-11-10 (1)
+## New since 2026-11-11 (0)
 
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| libraries/difxio/utils/tabulatedelays.c | [696](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L696) | ⚪ style | cppcheck | `unreadVariable` | Variable 'mjdFile' is assigned a value that is never used. |
+None.
 
-## Fixed since 2026-11-10 (88)
+## Fixed since 2026-11-11 (3)
 
 <details><summary>Show fixed findings</summary>
 
 | File | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|---|
-| libraries/difxio/difxio/difx_antenna.c | [140](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L140) ↳ [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L137 "Assignment 'da=(struct DifxAntenna\*)calloc(nAntenna,sizeof(struct DifxAntenna))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: da |
-| libraries/difxio/difxio/difx_antenna.c | [141](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L141) ↳ [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L137 "Assignment 'da=(struct DifxAntenna\*)calloc(nAntenna,sizeof(struct DifxAntenna))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: da |
-| libraries/difxio/difxio/difx_antenna.c | [142](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L142) ↳ [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L137 "Assignment 'da=(struct DifxAntenna\*)calloc(nAntenna,sizeof(struct DifxAntenna))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: da |
-| libraries/difxio/difxio/difx_antenna.c | [145](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L145) ↳ [137](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L137 "Assignment 'da=(struct DifxAntenna\*)calloc(nAntenna,sizeof(struct DifxAntenna))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: da |
-| libraries/difxio/difxio/difx_antenna.c | [221](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_antenna.c#L221) | ⚪ style | typos | `typo` | `truely` should be `truly` |
-| libraries/difxio/difxio/difx_config.c | [34](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L34) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [35](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L35) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [36](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L36) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L37) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [38](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L38) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [39](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L39) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L31 "Assignment 'dc=(struct DifxConfig\*)calloc(nConfig,sizeof(struct DifxConfig))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dc |
-| libraries/difxio/difxio/difx_config.c | [464](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_config.c#L464) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'dc' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_datastream.c | [96](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L96) ↳ [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L93 "Assignment 'dd=(struct DifxDatastream\*)calloc(nDatastream,sizeof(struct DifxDatastream))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dd |
-| libraries/difxio/difxio/difx_datastream.c | [97](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L97) ↳ [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L93 "Assignment 'dd=(struct DifxDatastream\*)calloc(nDatastream,sizeof(struct DifxDatastream))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dd |
-| libraries/difxio/difxio/difx_datastream.c | [98](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L98) ↳ [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L93 "Assignment 'dd=(struct DifxDatastream\*)calloc(nDatastream,sizeof(struct DifxDatastream))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dd |
-| libraries/difxio/difxio/difx_datastream.c | [99](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L99) ↳ [93](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L93 "Assignment 'dd=(struct DifxDatastream\*)calloc(nDatastream,sizeof(struct DifxDatastream))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dd |
-| libraries/difxio/difxio/difx_datastream.c | [424](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L424) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| libraries/difxio/difxio/difx_datastream.c | [1027](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L1027) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| libraries/difxio/difxio/difx_freq.c | [288](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_freq.c#L288) ↳ [285](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_freq.c#L285 "Assignment 'newOrder=(int\*)calloc(n+1,sizeof(int))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: newOrder |
-| libraries/difxio/difxio/difx_freq.c | [294](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_freq.c#L294) ↳ [291](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_freq.c#L291 "Assignment 'lessThan=(char\*\*)calloc(n+1,sizeof(char\*))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: lessThan |
-| libraries/difxio/difxio/difx_input.c | [67](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L67) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_input.c | [459](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L459) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_input.c | [1246](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L1246) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_input.c | [2873](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2873) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'key' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_input.c | [3365](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L3365) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_input.c | [3752](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L3752) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'dfs' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_input.c | [4821](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L4821) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_input_merge.c | [102](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input_merge.c#L102) | ⚪ style | typos | `typo` | `mergable` should be `mergeable` |
-| libraries/difxio/difxio/difx_job.c | [79](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_job.c#L79) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_job.c | [213](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_job.c#L213) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'antennaIdRemap' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_poly_model.c | [35](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L35) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [46](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L46) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L55) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [77](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L77) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L112) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 1) requires 'int' but the argument type is 'unsigned int'. |
-| libraries/difxio/difxio/difx_poly_model.c | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L112) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 2) requires 'int' but the argument type is 'unsigned int'. |
-| libraries/difxio/difxio/difx_poly_model.c | [112](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L112) | 🟠 warning | cppcheck | `invalidPrintfArgType_sint` | %d in format string (no. 3) requires 'int' but the argument type is 'unsigned int'. |
-| libraries/difxio/difxio/difx_poly_model.c | [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L134) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [145](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L145) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [154](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L154) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L176) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [219](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L219) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [230](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L230) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [239](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L239) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [261](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L261) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_poly_model.c | [311](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L311) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&gt;= 0’ is always true |
-| libraries/difxio/difxio/difx_poly_model.c | [311](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L311) | ⚪ style | cppcheck | `unsignedPositive` | Unsigned expression 'i' can't be negative so it is unnecessary to test it. |
-| libraries/difxio/difxio/difx_poly_model.c | [366](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L366) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&gt;= 0’ is always true |
-| libraries/difxio/difxio/difx_poly_model.c | [366](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L366) | ⚪ style | cppcheck | `unsignedPositive` | Unsigned expression 'sourceId' can't be negative so it is unnecessary to test it. |
-| libraries/difxio/difxio/difx_poly_model.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L431) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| libraries/difxio/difxio/difx_poly_model.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L431) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&gt;= 0’ is always true |
-| libraries/difxio/difxio/difx_poly_model.c | [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L431) | ⚪ style | cppcheck | `unsignedPositive` | Unsigned expression 'sourceId' can't be negative so it is unnecessary to test it. |
-| libraries/difxio/difxio/difx_poly_model.c | [436](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L436) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| libraries/difxio/difxio/difx_poly_model.c | [441](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L441) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| libraries/difxio/difxio/difx_rule.c | [34](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L34) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L31 "Assignment 'dr=(struct DifxRule\*)calloc(nRule,sizeof(struct DifxRule))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dr |
-| libraries/difxio/difxio/difx_rule.c | [35](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L35) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L31 "Assignment 'dr=(struct DifxRule\*)calloc(nRule,sizeof(struct DifxRule))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dr |
-| libraries/difxio/difxio/difx_rule.c | [36](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L36) ↳ [31](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L31 "Assignment 'dr=(struct DifxRule\*)calloc(nRule,sizeof(struct DifxRule))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: dr |
-| libraries/difxio/difxio/difx_rule.c | [190](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L190) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'dc' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_scan.c | [35](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L35) ↳ [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L32 "Assignment 'ds=(struct DifxScan\*)calloc(nScan,sizeof(struct DifxScan))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: ds |
-| libraries/difxio/difxio/difx_scan.c | [36](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L36) ↳ [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L32 "Assignment 'ds=(struct DifxScan\*)calloc(nScan,sizeof(struct DifxScan))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: ds |
-| libraries/difxio/difxio/difx_scan.c | [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L37) ↳ [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L32 "Assignment 'ds=(struct DifxScan\*)calloc(nScan,sizeof(struct DifxScan))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: ds |
-| libraries/difxio/difxio/difx_scan.c | [38](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L38) ↳ [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L32 "Assignment 'ds=(struct DifxScan\*)calloc(nScan,sizeof(struct DifxScan))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: ds |
-| libraries/difxio/difxio/difx_scan.c | [39](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L39) ↳ [32](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L32 "Assignment 'ds=(struct DifxScan\*)calloc(nScan,sizeof(struct DifxScan))', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: ds |
-| libraries/difxio/difxio/difx_scan.c | [441](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_scan.c#L441) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'dp' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_source.c | [35](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_source.c#L35) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/difx_tcal.c | [641](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_tcal.c#L641) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_tcal.c | [806](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_tcal.c#L806) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
-| libraries/difxio/difxio/difx_write_input.c | [229](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L229) ↳ [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L228 "Assignment 'base=strdup(ds-&gt;file\[j\])', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: base |
-| libraries/difxio/difxio/difx_write_input.c | [230](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L230) ↳ [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L228 "Assignment 'base=strdup(ds-&gt;file\[j\])', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfMemory` | If memory allocation fails, then there is a possible null pointer dereference: base |
-| libraries/difxio/difxio/parsedifx.c | [40](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsedifx.c#L40) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/parsedifx.c | [69](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsedifx.c#L69) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/difxio/parsedifx.c | [269](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsedifx.c#L269) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| libraries/difxio/difxio/parsevis.c | [108](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L108) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| libraries/difxio/difxio/parsevis.c | [153](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L153) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| libraries/difxio/difxio/parsevis.c | [155](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L155) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| libraries/difxio/difxio/parsevis.c | [180](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L180) | ⚪ style | clang-tidy | `readability-misleading-indentation` | different indentation for 'if' and corresponding 'else' |
-| libraries/difxio/difxio/remap.c | [55](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/remap.c#L55) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/tests/testparsevis.c | [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L37) | ⚪ style | compiler | `Wunused-but-set-parameter` | parameter ‘baseline’ set but not used |
-| libraries/difxio/tests/testparsevis.c | [37](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L37) | ⚪ style | compiler | `Wunused-but-set-parameter` | parameter ‘pol’ set but not used |
-| libraries/difxio/tests/testparsevis.c | [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L47) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'baseline' is never read |
-| libraries/difxio/tests/testparsevis.c | [47](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L47) | ⚪ style | cppcheck | `unreadVariable` | Variable 'baseline' is assigned a value that is never used. |
-| libraries/difxio/tests/testparsevis.c | [48](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L48) | ⚪ style | cppcheck | `unreadVariable` | Variable 'pol' is assigned a value that is never used. |
-| libraries/difxio/utils/avgDiFX.c | [284](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/avgDiFX.c#L284) | 🟣 portability | cppcheck | `invalidPrintfArgType_uint` | %lu in format string (no. 1) requires 'unsigned long' but the argument type is 'size_t {aka unsigned long}'. |
-| libraries/difxio/utils/calcderiv.c | [343](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/calcderiv.c#L343) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'source' can be declared as pointer to const |
-| libraries/difxio/utils/calcderiv.c | [344](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/calcderiv.c#L344) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'scan' can be declared as pointer to const |
-| libraries/difxio/utils/calcderiv.c | [351](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/calcderiv.c#L351) | ⚪ style | cppcheck | `constVariablePointer` | Variable 's' can be declared as pointer to const |
-| libraries/difxio/utils/psrflag.c | [277](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/psrflag.c#L277) ↳ [272](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/psrflag.c#L272 "Assuming condition is false") ↳ [255](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/psrflag.c#L255 "Assignment 'out=fopen(fileName,'w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
-| libraries/difxio/utils/tabulatedelays.c | [463](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L463) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'rv' can be declared as pointer to const |
+| libraries/difxio/tests/teststringarray.c | [66](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/teststringarray.c#L66) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| libraries/difxio/tests/teststringarray.c | [66](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/teststringarray.c#L66) ↳ [33](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/teststringarray.c#L33 "Assignment 'out=fopen('wwh.txt','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
+| libraries/difxio/utils/tabulatedelays.c | [696](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L696) | ⚪ style | cppcheck | `unreadVariable` | Variable 'mjdFile' is assigned a value that is never used. |
 
 </details>
 
 ## By check
 
-<details><summary>25 distinct checks</summary>
+<details><summary>24 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
@@ -135,16 +48,15 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | clang-tidy | `clang-analyzer-unix.Malloc` | 🟠 warning | 5 |
 | clang-tidy | `bugprone-suspicious-realloc-usage` | 🟠 warning | 4 |
 | cppcheck | `invalidscanf` | 🟠 warning | 4 |
-| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 4 |
+| clang-tidy | `clang-analyzer-core.NonNullParamChecker` | 🟠 warning | 3 |
 | clang-tidy | `bugprone-suspicious-string-compare` | 🟠 warning | 2 |
 | cppcheck | `arrayIndexOutOfBoundsCond` | 🟠 warning | 1 |
 | clang-tidy | `clang-analyzer-deadcode.DeadStores` | 🟠 warning | 1 |
-| cppcheck | `nullPointerOutOfResources` | 🟠 warning | 1 |
 | clang-tidy | `cert-flp30-c` | 🟠 warning | 1 |
 | clang-tidy | `performance-type-promotion-in-math-fn` | 🔵 performance | 2 |
 | cppcheck | `invalidPrintfArgType_sint` | 🟣 portability | 1 |
 | compiler | `Wunused-variable` | ⚪ style | 8 |
-| cppcheck | `unreadVariable` | ⚪ style | 7 |
+| cppcheck | `unreadVariable` | ⚪ style | 6 |
 | cppcheck | `truncLongCastAssignment` | ⚪ style | 2 |
 | cppcheck | `unusedVariable` | ⚪ style | 2 |
 | cppcheck | `shadowVariable` | ⚪ style | 2 |
@@ -160,9 +72,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [38](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write.c#L38) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [84](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write.c#L84) | 🟠 warning | cppcheck | `arrayIndexOutOfBoundsCond` | Either the condition 'i&lt;32' is redundant or the array 'key\[10\]' is accessed at index 31, which is out of bounds. |
-| [86](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write.c#L86) | 🔴 error | cppcheck | `arrayIndexOutOfBounds` | Array 'key\[10\]' accessed at index 31, which is out of bounds. |
+| [38](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_write.c#L38) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [84](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_write.c#L84) | 🟠 warning | cppcheck | `arrayIndexOutOfBoundsCond` | Either the condition 'i&lt;32' is redundant or the array 'key\[10\]' is accessed at index 31, which is out of bounds. |
+| [86](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_write.c#L86) | 🔴 error | cppcheck | `arrayIndexOutOfBounds` | Array 'key\[10\]' accessed at index 31, which is out of bounds. |
 
 </details>
 
@@ -170,15 +82,15 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [353](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L353) | 🟣 portability | cppcheck | `invalidPrintfArgType_sint` | %ld in format string (no. 1) requires 'long' but the argument type is 'size_t {aka unsigned long}'. |
-| [1254](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L1254) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'datastreamId') results in a null pointer dereference |
-| [1268](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L1268) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'datastreamId') results in a null pointer dereference |
-| [2385](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2385) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: In the future add other two axes of axis offset" |
-| [2465](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2465) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [2466](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2466) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [2960](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2960) ↳ [350](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L350 "Memory is allocated") ↳ [2947](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L2947 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'antennaMap' |
-| [4029](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L4029) ↳ [64](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L64 "Memory is allocated") ↳ [3967](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L3967 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'D' |
-| [4188](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L4188) ↳ [64](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L64 "Memory is allocated") ↳ [4154](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input.c#L4154 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'D' |
+| [353](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L353) | 🟣 portability | cppcheck | `invalidPrintfArgType_sint` | %ld in format string (no. 1) requires 'long' but the argument type is 'size_t {aka unsigned long}'. |
+| [1254](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L1254) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'datastreamId') results in a null pointer dereference |
+| [1268](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L1268) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'datastreamId') results in a null pointer dereference |
+| [2385](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L2385) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: In the future add other two axes of axis offset" |
+| [2465](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L2465) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [2466](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L2466) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [2960](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L2960) ↳ [350](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L350 "Memory is allocated") ↳ [2947](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L2947 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'antennaMap' |
+| [4029](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L4029) ↳ [64](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L64 "Memory is allocated") ↳ [3967](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L3967 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'D' |
+| [4188](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L4188) ↳ [64](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L64 "Memory is allocated") ↳ [4154](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input.c#L4154 "Returned allocated memory") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential leak of memory pointed to by 'D' |
 
 </details>
 
@@ -186,13 +98,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [185](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L185) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [185](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L185) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [242](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [242](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [242](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | cppcheck | `invalidscanf` | fscanf() without field width limits can crash with huge input data. |
-| [260](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L260) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [260](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_polyco.c#L260) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| [185](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L185) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [185](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L185) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| [242](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [242](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| [242](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L242) | 🟠 warning | cppcheck | `invalidscanf` | fscanf() without field width limits can crash with huge input data. |
+| [260](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L260) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [260](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_polyco.c#L260) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
 
 </details>
 
@@ -200,15 +112,15 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [122](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L122) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘rlim_t’ {aka ‘long unsigned int’} |
-| [127](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L127) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'D' can be declared as pointer to const |
-| [208](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L208) ↳ [222](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L222 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
-| [287](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L287) ↳ [253](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L253 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
-| [343](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L343) ↳ [134](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L134 "'D' initialized to a null pointer value") | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'nScan' results in a dereference of a null pointer (loaded from variable 'D') |
-| [402](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L402) ↳ [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L138 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'dsId' shadows outer variable |
-| [402](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L402) ↳ [138](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L138 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'antId' shadows outer variable |
-| [429](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L429) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'scan-&gt;im\[antId\]' is always true |
-| [447](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/pbgen.c#L447) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'order' results in a dereference of a null pointer (loaded from variable 'im_pointing') |
+| [122](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L122) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘rlim_t’ {aka ‘long unsigned int’} |
+| [127](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L127) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'D' can be declared as pointer to const |
+| [208](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L208) ↳ [222](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L222 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
+| [287](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L287) ↳ [253](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L253 "Memory is allocated") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Malloc` | Potential memory leak |
+| [343](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L343) ↳ [134](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L134 "'D' initialized to a null pointer value") | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'nScan' results in a dereference of a null pointer (loaded from variable 'D') |
+| [402](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L402) ↳ [138](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L138 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'dsId' shadows outer variable |
+| [402](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L402) ↳ [138](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L138 "Shadowed declaration") | ⚪ style | cppcheck | `shadowVariable` | Local variable 'antId' shadows outer variable |
+| [429](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L429) | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'scan-&gt;im\[antId\]' is always true |
+| [447](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/pbgen.c#L447) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Access to field 'order' results in a dereference of a null pointer (loaded from variable 'im_pointing') |
 
 </details>
 
@@ -216,25 +128,24 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [334](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L334) | ⚪ style | cppcheck | `truncLongCastAssignment` | double result is assigned to long double variable. If the variable is long double to avoid loss of information, then you have loss of information. |
-| [366](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L366) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [371](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L371) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [431](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L431) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [436](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L436) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
-| [441](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_poly_model.c#L441) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| [334](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L334) | ⚪ style | cppcheck | `truncLongCastAssignment` | double result is assigned to long double variable. If the variable is long double to avoid loss of information, then you have loss of information. |
+| [366](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L366) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| [371](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L371) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| [431](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L431) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| [436](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L436) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
+| [441](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_poly_model.c#L441) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘unsigned int’ and ‘int’ |
 
 </details>
 
-<details><summary><code>libraries/difxio/utils/tabulatedelays.c</code> — 4 warning, 2 style, 1 new</summary>
+<details><summary><code>libraries/difxio/utils/tabulatedelays.c</code> — 4 warning, 1 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [123](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L123) | ⚪ style | cppcheck | `truncLongCastAssignment` | double result is assigned to long double variable. If the variable is long double to avoid loss of information, then you have loss of information. |
-| [177](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L177) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'im') results in a null pointer dereference |
-| [187](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L187) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'im') results in a null pointer dereference |
-| [365](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L365) ↳ [293](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L293 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
-| [696](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L696) 🆕 | ⚪ style | cppcheck | `unreadVariable` | Variable 'mjdFile' is assigned a value that is never used. |
-| [741](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/tabulatedelays.c#L741) | 🟠 warning | clang-tidy | `cert-flp30-c` | loop induction expression should not have floating-point type |
+| [123](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L123) | ⚪ style | cppcheck | `truncLongCastAssignment` | double result is assigned to long double variable. If the variable is long double to avoid loss of information, then you have loss of information. |
+| [177](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L177) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'im') results in a null pointer dereference |
+| [187](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L187) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'im') results in a null pointer dereference |
+| [365](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L365) ↳ [293](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L293 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| [740](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/tabulatedelays.c#L740) | 🟠 warning | clang-tidy | `cert-flp30-c` | loop induction expression should not have floating-point type |
 
 </details>
 
@@ -242,9 +153,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [204](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_calculator.c#L204) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: consider n phase center" |
-| [205](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_calculator.c#L205) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: pulsar phase bins?" |
-| [206](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_calculator.c#L206) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: does nChanAvg play a role in the following calculations?" |
+| [204](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_calculator.c#L204) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: consider n phase center" |
+| [205](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_calculator.c#L205) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: pulsar phase bins?" |
+| [206](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_calculator.c#L206) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: does nChanAvg play a role in the following calculations?" |
 
 </details>
 
@@ -252,9 +163,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [57](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L57) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [74](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L74) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [78](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/testparsevis.c#L78) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [57](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/testparsevis.c#L57) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [74](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/testparsevis.c#L74) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [78](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/tests/testparsevis.c#L78) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
 
 </details>
 
@@ -262,9 +173,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [228](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_tcal.c#L228) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
-| [660](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_tcal.c#L660) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
-| [828](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_tcal.c#L828) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [228](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_tcal.c#L228) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
+| [660](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_tcal.c#L660) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [828](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_tcal.c#L828) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
 
 </details>
 
@@ -272,9 +183,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [159](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L159) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘unsigned int’ |
-| [161](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L161) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [193](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L193) ↳ [161](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsevis.c#L161 "v is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
+| [159](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/parsevis.c#L159) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘unsigned int’ |
+| [161](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/parsevis.c#L161) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [193](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/parsevis.c#L193) ↳ [161](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/parsevis.c#L161 "v is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable 'v' is reassigned a value before the old one has been used. |
 
 </details>
 
@@ -282,8 +193,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [213](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_baseline.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'nPolProd') results in a null pointer dereference |
-| [234](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_baseline.c#L234) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'nPolProd') results in a null pointer dereference |
+| [213](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_baseline.c#L213) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'nPolProd') results in a null pointer dereference |
+| [234](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_baseline.c#L234) | 🟠 warning | clang-tidy | `clang-analyzer-core.NullDereference` | Array access (via field 'nPolProd') results in a null pointer dereference |
 
 </details>
 
@@ -291,8 +202,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [118](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input_merge.c#L118) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
-| [119](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_input_merge.c#L119) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
+| [118](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input_merge.c#L118) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
+| [119](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_input_merge.c#L119) | 🟠 warning | clang-tidy | `bugprone-suspicious-string-compare` | function 'strncmp' is called without explicitly comparing result |
 
 </details>
 
@@ -300,8 +211,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [169](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L169) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: need to eventually handle lists of calCodes and quals" |
-| [237](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_rule.c#L237) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'D-&gt;rule' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [169](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_rule.c#L169) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: need to eventually handle lists of calCodes and quals" |
+| [237](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_rule.c#L237) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'D-&gt;rule' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
 
 </details>
 
@@ -309,17 +220,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L43) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [61](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_write_input.c#L61) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-
-</details>
-
-<details><summary><code>libraries/difxio/tests/teststringarray.c</code> — 2 warning</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [66](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/teststringarray.c#L66) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [66](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/teststringarray.c#L66) ↳ [33](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/tests/teststringarray.c#L33 "Assignment 'out=fopen('wwh.txt','w')', assigned value is 0") | 🟠 warning | cppcheck | `nullPointerOutOfResources` | If resource allocation fails, then there is a possible null pointer dereference: out |
+| [43](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_write_input.c#L43) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [61](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_write_input.c#L61) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
 
 </details>
 
@@ -327,7 +229,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [89](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_phasedarray.c#L89) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'dpa' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [89](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_phasedarray.c#L89) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'dpa' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
 
 </details>
 
@@ -335,7 +237,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [45](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_pulsar.c#L45) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'dp' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [45](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_pulsar.c#L45) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'dp' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
 
 </details>
 
@@ -343,7 +245,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [546](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/parsedifx.c#L546) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'sa-&gt;str' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [546](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/parsedifx.c#L546) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'sa-&gt;str' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
 
 </details>
 
@@ -351,7 +253,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [176](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/utils/computetotals.c#L176) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
+| [176](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/utils/computetotals.c#L176) | 🟠 warning | cppcheck | `invalidscanf` | sscanf() without field width limits can crash with huge input data. |
 
 </details>
 
@@ -359,7 +261,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [543](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_datastream.c#L543) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
+| [543](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_datastream.c#L543) | 🔵 performance | clang-tidy | `performance-type-promotion-in-math-fn` | call to 'fabs' promotes float to double |
 
 </details>
 
@@ -367,21 +269,21 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [1016](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1016) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_delta_t_a’ |
-| [1016](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1016) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_delta_t_a' is assigned a value that is never used. |
-| [1017](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1017) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_k’ |
-| [1017](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1017) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_k' is assigned a value that is never used. |
-| [1018](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1018) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_eb’ |
-| [1018](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1018) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_eb' is assigned a value that is never used. |
-| [1019](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1019) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_m’ |
-| [1019](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1019) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_m' is assigned a value that is never used. |
-| [1020](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1020) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: naif_taiutc |
-| [1020](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1020) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_taiutc’ |
-| [1021](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1021) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: e |
-| [1021](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1021) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘e’ |
-| [1022](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1022) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘nLeapSec’ |
-| [1022](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1022) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nLeapSec' is assigned a value that is never used. |
-| [1023](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1023) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastLeapSec’ |
-| [1023](https://github.com/difx/difx/blob/957e9e6f390c2ae4c1801d6015c4b28b09202650/libraries/difxio/difxio/difx_spacecraft.c#L1023) | ⚪ style | cppcheck | `unreadVariable` | Variable 'lastLeapSec' is assigned a value that is never used. |
+| [1016](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1016) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_delta_t_a’ |
+| [1016](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1016) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_delta_t_a' is assigned a value that is never used. |
+| [1017](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1017) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_k’ |
+| [1017](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1017) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_k' is assigned a value that is never used. |
+| [1018](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1018) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_eb’ |
+| [1018](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1018) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_eb' is assigned a value that is never used. |
+| [1019](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1019) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_deltet_m’ |
+| [1019](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1019) | ⚪ style | cppcheck | `unreadVariable` | Variable 'naif_deltet_m' is assigned a value that is never used. |
+| [1020](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1020) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: naif_taiutc |
+| [1020](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1020) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘naif_taiutc’ |
+| [1021](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1021) | ⚪ style | cppcheck | `unusedVariable` | Unused variable: e |
+| [1021](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1021) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘e’ |
+| [1022](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1022) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘nLeapSec’ |
+| [1022](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1022) | ⚪ style | cppcheck | `unreadVariable` | Variable 'nLeapSec' is assigned a value that is never used. |
+| [1023](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1023) | ⚪ style | compiler | `Wunused-variable` | unused variable ‘lastLeapSec’ |
+| [1023](https://github.com/difx/difx/blob/5213c867bc0a616b0ad986463caf28e8010b07ef/libraries/difxio/difxio/difx_spacecraft.c#L1023) | ⚪ style | cppcheck | `unreadVariable` | Variable 'lastLeapSec' is assigned a value that is never used. |
 
 </details>
