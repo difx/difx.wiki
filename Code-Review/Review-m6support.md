@@ -5,6 +5,8 @@
 >
 > **Status:** open (not checked yet) · confirmed · not a bug · fixed · won't fix.  If you look at an issue, please update its Status and add to its Notes.
 
+GBCrew takes ownership of these.
+
 <!-- review:units:begin -->
 ## Reviewed
 
