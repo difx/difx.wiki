@@ -13,8 +13,10 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
   above it in `mark5_format_kvn5b.c`, uses `8/(nbitstream*decimation)`). With 1 bitstream it overruns by 4 samples
   even at power-of-two channel counts, and by more with decimation or odd channel counts. Not a regression: Walter's
   Sep 2026 version overruns by the same amount. VDIF, CODIF, Mark5B, D2K, Mark4 and VLBA were checked safe for
-  1-4096 channels. Fix: size the buffer from `samplestounpack` in `Mk5Mode` (or refuse to run when it doesn't
-  fit), and correct the KVN5B granularity in mark5access.
+  1-4096 channels. Fix: remove the KVN5B mode entirely, it has never been used and never will be.
+- Add information into the difx log that tells about buffer utilisation, buffer sizes, read sizes, etc etc.
+  And add a helper script that will run on the difx log and make a summary that also gives recommendations 
+  (e.g., this read size is too small, you probably get bad performance, etc).
 
 ## Agreed order (next up)
 
