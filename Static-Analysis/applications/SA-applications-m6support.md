@@ -14,6 +14,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | ⚪ style | 3 | 1 | 90 | 0 | 0 | 64 | 158 |
 | **Total** | **13** | **43** | **273** | **0** | **52** | **64** | **445** |
 
+GBCrew takes ownership of these.
+
 11 compiled files, 43 C/C++ sources and headers, 2 Python and 8 shell scripts, 57 tracked files analysed.
 
 ## New since 2026-11-11 (0)
