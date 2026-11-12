@@ -65,6 +65,8 @@ spacecraft](spacecraft)
 
 [vdifio](vdifio) vdif access libraries
 
+[codifio](codifio) codif access libraries
+
 [espresso](espresso) (scripts for managing file based correlation)
 documentation
 
