@@ -69,6 +69,8 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [SHAO](SA-sites-SHAO) |  | 1 | 5 |  |  |  |  | 5 |  |  |
 | [USNO](SA-sites-USNO) |  | 3 | 2 |  |  |  |  | 2 |  |  |
 
+GBCrew will address Haystack.
+
 ## All components
 
 **4676** findings in 38 components and script directories: 313 error, 2051 warning, 227 performance, 148 portability, 1937 style; 12 new and 164 fixed since 2026-11-11.
