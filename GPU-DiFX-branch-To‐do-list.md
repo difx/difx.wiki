@@ -96,6 +96,7 @@ ADACS checkout, or bring site-neutral versions across first).
 
 ## GPU feature queue
 
+- [ ] Update architecture.h.in to use RADIOBLOCKS cudawrappers to permit AMD GPU usage.
 - [ ] `perbandweights` on the GPU path (interlaced VDIF, as in `Mk5_CPUMode`).
 - [ ] LSB (unblocks the lsb, lsb-complex and dsb scenarios); complex double-sideband.
 - [ ] CODIF: per-format frame-validity hook, widen the `getMode` format gate, add the
