@@ -9,6 +9,10 @@ taken.
 If you are interested in a description of how to run benchmark tests,
 please see the [benchmarking documentation](benchmarking).
 
+We would love to see some parameter sweep stats on an isolated node 
+(where run times are measured with nthreads=1, 2, ... N on a node
+with N cores).
+
 ## FakeData 10-station VLBA benchmark (GPU DiFX, 2026-)
 
 The benchmark used to develop and track the GPU correlator on the
