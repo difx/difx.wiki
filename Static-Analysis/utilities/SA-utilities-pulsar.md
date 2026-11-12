@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **pulsar**
 
-Branch **dev** @ [`561046c57d`](https://github.com/difx/difx/commit/561046c57d669f0779ecdf52652c9162613399fd) (2026-11-12), analysed 2026-11-12.  
+Branch **dev** @ [`79d0a4be67`](https://github.com/difx/difx/commit/79d0a4be67910f46f4bbc38eb5ea91adef229ee4) (2026-11-12), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 2 Python and 0 shell scripts.
 
-## New since 2026-11-11 (0)
+## New since 2026-11-12 (0)
 
 None.
 
-## Fixed since 2026-11-11 (0)
+## Fixed since 2026-11-12 (0)
 
 None.
 
@@ -37,6 +37,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [137](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/utilities/pulsar/difx2profile/scripts/profile2binconfig.py#L137) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (17 syntax errors in file; Python 2?) |
+| [137](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/utilities/pulsar/difx2profile/scripts/profile2binconfig.py#L137) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (17 syntax errors in file; Python 2?) |
 
 </details>

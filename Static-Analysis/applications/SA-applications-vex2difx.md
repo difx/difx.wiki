@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **vex2difx**
 
-Branch **dev** @ [`561046c57d`](https://github.com/difx/difx/commit/561046c57d669f0779ecdf52652c9162613399fd) (2026-11-12), analysed 2026-11-12.  
+Branch **dev** @ [`79d0a4be67`](https://github.com/difx/difx/commit/79d0a4be67910f46f4bbc38eb5ea91adef229ee4) (2026-11-12), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
@@ -15,13 +15,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 47 compiled files, 89 C/C++ sources and headers, 6 Python and 1 shell scripts, 176 tracked files analysed.
 
-## New since 2026-11-11 (1)
+## New since 2026-11-12 (0)
 
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| applications/vex2difx/src/vex2difx.cpp | [293](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L293) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘std::vector&lt;std::__cxx11::basic_string&lt;char&gt; &gt;::size_type’ {aka ‘long unsigned int’} |
+None.
 
-## Fixed since 2026-11-11 (0)
+## Fixed since 2026-11-12 (0)
 
 None.
 
@@ -67,44 +65,44 @@ None.
 
 ## By file
 
-<details><summary><code>applications/vex2difx/src/vex2difx.cpp</code> — 20 warning, 1 performance, 13 style, 1 new</summary>
+<details><summary><code>applications/vex2difx/src/vex2difx.cpp</code> — 20 warning, 1 performance, 13 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [293](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L293) 🆕 | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘std::vector&lt;std::__cxx11::basic_string&lt;char&gt; &gt;::size_type’ {aka ‘long unsigned int’} |
-| [457](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L457) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [475](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L475) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [707](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L707) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1427](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1427) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1472](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1472) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1509](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1509) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1516](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1516) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1541](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1541) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1554](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1554) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
-| [1596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1596) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [1641](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1641) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: is setting pulsarId = -1 correct" |
-| [1788](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1788) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1788](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1788) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'D-&gt;freq' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1812](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1812) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1812](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1812) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;clockOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1813) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1813) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;clockOffsetDelta' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1814) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1814) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;phaseOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1815](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1815) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1815](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1815) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;freqOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1816](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1816) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1816](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1816) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;nRecPol' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1817](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1817) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1817](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1817) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recFreqId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1818](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1818) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1818](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1818) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recFreqDestId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1833](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1833) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1833](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1833) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recBandFreqId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [1834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1834) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L1834) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recBandPolName' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
-| [2006](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L2006) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [3184](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2difx.cpp#L3184) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [293](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L293) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘int’ and ‘std::vector&lt;std::__cxx11::basic_string&lt;char&gt; &gt;::size_type’ {aka ‘long unsigned int’} |
+| [457](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L457) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [475](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L475) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [707](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L707) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1427](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1427) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1472](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1472) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1509](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1509) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1516](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1516) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1541](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1541) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1554](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1554) | 🟠 warning | clang-tidy | `bugprone-integer-division` | result of integer division used in a floating point context; possible loss of precision |
+| [1596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1596) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [1641](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1641) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: is setting pulsarId = -1 correct" |
+| [1788](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1788) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1788](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1788) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'D-&gt;freq' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1812](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1812) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1812](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1812) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;clockOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1813) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1813) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;clockOffsetDelta' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1814) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1814) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;phaseOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1815](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1815) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1815](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1815) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;freqOffset' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1816](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1816) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1816](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1816) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;nRecPol' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1817](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1817) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1817](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1817) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recFreqId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1818](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1818) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1818](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1818) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recFreqDestId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1833](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1833) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1833](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1833) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recBandFreqId' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [1834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1834) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L1834) | 🟠 warning | clang-tidy | `bugprone-suspicious-realloc-usage` | 'ds-&gt;recBandPolName' may be set to null if 'realloc' fails, which may result in a leak of the original buffer |
+| [2006](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L2006) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [3184](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2difx.cpp#L3184) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
 
 </details>
 
@@ -112,20 +110,20 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [40](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L40) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [49](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L49) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [53](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L53) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [57](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L57) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [67](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L67) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [162](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L162) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| [252](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L252) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [266](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L266) | ⚪ style | cppcheck | `constVariable` | Variable 'quotec' can be declared as const array |
-| [327](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L327) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'text' can be declared as pointer to const |
-| [329](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L329) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [342](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L342) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'comment' can be declared as pointer to const |
-| [344](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L344) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [346](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L346) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'comment_trailing' can be declared as pointer to const |
-| [348](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/print_vex.c#L348) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [40](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L40) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [49](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L49) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [53](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L53) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [57](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L57) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [67](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L67) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [162](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L162) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
+| [252](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L252) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [266](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L266) | ⚪ style | cppcheck | `constVariable` | Variable 'quotec' can be declared as const array |
+| [327](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L327) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'text' can be declared as pointer to const |
+| [329](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L329) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [342](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L342) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'comment' can be declared as pointer to const |
+| [344](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L344) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [346](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L346) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'comment_trailing' can be declared as pointer to const |
+| [348](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/print_vex.c#L348) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
 
 </details>
 
@@ -133,81 +131,81 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [40](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [43](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [101](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L101) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [113](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L113) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| [117](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L117) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [153](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L153) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
-| [154](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L154) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [166](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L166) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [177](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L177) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| [181](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L181) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [217](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L217) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
-| [218](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L218) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [230](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L230) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [240](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L240) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| [244](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L244) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [279](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L279) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
-| [280](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L280) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [292](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L292) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
-| [302](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L302) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
-| [306](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L306) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [344](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L344) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
-| [347](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L347) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [377](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L377) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [410](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L410) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [442](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L442) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [470](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L470) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
-| [471](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L471) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [501](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L501) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [528](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L528) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
-| [530](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L530) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [558](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L558) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [574](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
-| [574](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
-| [574](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
-| [584](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L584) | ⚪ style | typos | `typo` | `statments` should be `statements` |
-| [586](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L586) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [598](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L598) | ⚪ style | typos | `typo` | `reurn` should be `return, rerun` |
-| [622](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L622) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [652](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
-| [652](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
-| [652](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
-| [662](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L662) | ⚪ style | typos | `typo` | `statments` should be `statements` |
-| [664](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L664) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
-| [676](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L676) | ⚪ style | typos | `typo` | `reurn` should be `return, rerun` |
-| [700](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L700) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [730](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
-| [730](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
-| [730](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
-| [739](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L739) | ⚪ style | typos | `typo` | `statments` should be `statements` |
-| [781](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L781) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [811](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L811) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [822](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L822) | ⚪ style | typos | `typo` | `efficent` should be `efficient` |
-| [831](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L831) | ⚪ style | typos | `typo` | `statment` should be `statement` |
-| [835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L835) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'save2_lowls' can be declared as pointer to const |
-| [859](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L859) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [871](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L871) | ⚪ style | typos | `typo` | `efficent` should be `efficient` |
-| [880](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L880) | ⚪ style | typos | `typo` | `statment` should be `statement` |
-| [884](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L884) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'save2_lowls' can be declared as pointer to const |
-| [942](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L942) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
-| [1053](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1053) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'field' can be declared as pointer to const |
-| [1084](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [1084](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'field_len' can be declared as pointer to const |
-| [1141](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1141) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'units_len' can be declared as pointer to const |
-| [1177](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1177) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [1220](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1220) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [1263](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1263) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [1306](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1306) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
-| [1306](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1306) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'src_len' can be declared as pointer to const |
-| [1378](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1378) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slash' can be declared as pointer to const |
-| [1483](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1483) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘long int’ and ‘long unsigned int’ |
-| [1700](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf.c#L1700) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'ptr' can be declared as pointer to const |
+| [39](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [40](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [42](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [42](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [43](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L43) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [101](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L101) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| [113](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L113) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
+| [117](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L117) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [153](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L153) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
+| [154](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L154) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [166](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L166) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| [177](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L177) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
+| [181](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L181) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [217](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L217) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
+| [218](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L218) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [230](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L230) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| [240](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L240) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
+| [244](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L244) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [279](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L279) | ⚪ style | typos | `typo` | `retreive` should be `retrieve` |
+| [280](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L280) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [292](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L292) | ⚪ style | typos | `typo` | `accomodate` should be `accommodate` |
+| [302](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L302) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ptr' can be declared as pointer to const |
+| [306](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L306) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [344](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L344) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
+| [347](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L347) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [377](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L377) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [410](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L410) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [442](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L442) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [470](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L470) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
+| [471](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L471) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [501](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L501) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [528](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L528) | ⚪ style | typos | `typo` | `statememts` should be `statements` |
+| [530](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L530) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [558](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L558) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [574](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
+| [574](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
+| [574](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L574) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
+| [584](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L584) | ⚪ style | typos | `typo` | `statments` should be `statements` |
+| [586](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L586) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [598](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L598) | ⚪ style | typos | `typo` | `reurn` should be `return, rerun` |
+| [622](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L622) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [652](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
+| [652](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
+| [652](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L652) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
+| [662](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L662) | ⚪ style | typos | `typo` | `statments` should be `statements` |
+| [664](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L664) | ⚪ style | typos | `typo` | `susequent` should be `subsequent` |
+| [676](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L676) | ⚪ style | typos | `typo` | `reurn` should be `return, rerun` |
+| [700](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L700) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [730](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'start_len' can be declared as pointer to const |
+| [730](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'mode_len' can be declared as pointer to const |
+| [730](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L730) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'scanid_len' can be declared as pointer to const |
+| [739](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L739) | ⚪ style | typos | `typo` | `statments` should be `statements` |
+| [781](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L781) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [811](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L811) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [822](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L822) | ⚪ style | typos | `typo` | `efficent` should be `efficient` |
+| [831](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L831) | ⚪ style | typos | `typo` | `statment` should be `statement` |
+| [835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L835) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'save2_lowls' can be declared as pointer to const |
+| [859](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L859) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [871](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L871) | ⚪ style | typos | `typo` | `efficent` should be `efficient` |
+| [880](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L880) | ⚪ style | typos | `typo` | `statment` should be `statement` |
+| [884](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L884) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'save2_lowls' can be declared as pointer to const |
+| [942](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L942) | 🔵 performance | clang-tidy | `performance-no-int-to-ptr` | integer to pointer cast pessimizes optimization opportunities |
+| [1053](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1053) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'field' can be declared as pointer to const |
+| [1084](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [1084](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'field_len' can be declared as pointer to const |
+| [1141](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1141) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'units_len' can be declared as pointer to const |
+| [1177](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1177) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [1220](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1220) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [1263](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1263) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [1306](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1306) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'n' can be declared as pointer to const |
+| [1306](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1306) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'src_len' can be declared as pointer to const |
+| [1378](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1378) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'slash' can be declared as pointer to const |
+| [1483](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1483) | 🟠 warning | compiler | `Wsign-compare` | comparison of integer expressions of different signedness: ‘long int’ and ‘long unsigned int’ |
+| [1700](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf.c#L1700) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'ptr' can be declared as pointer to const |
 
 </details>
 
@@ -215,32 +213,32 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [434](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L434) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [451](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L451) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [526](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L526) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: this assumes worst case bandwidth here" |
-| [995](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L995) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [1669](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L1669) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [1881](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L1881) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [2060](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2060) | ⚪ style | clang-tidy | `readability-misleading-indentation` | misleading indentation: statement is indented too deeply |
-| [2190](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2190) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [2777](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2777) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [2781](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2781) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [2835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2835) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: This logic should consider number of antennas and possibly number of sub-bands" |
-| [2865](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2865) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [2985](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L2985) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3007](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3007) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3022](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3022) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3037](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3037) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3074](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3074) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3141](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3141) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3205](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3205) | 🔵 performance | cppcheck | `stlFindInsert` | Searching before insertion is not necessary. Instead of 'enabledAntennaModes\[\*a\]=std::set&lt;std::string&gt;()' consider using 'enabledAntennaModes.try_emplace(\*a, std::set&lt;std::string&gt;());'. |
-| [3351](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3351) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3395](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3395) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3408](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3408) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3421](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3421) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3453](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3453) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3471](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3471) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [3868](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.cpp#L3868) | 🟠 warning | clang-tidy | `bugprone-return-const-ref-from-parameter` | returning a constant reference parameter may cause use-after-free when the parameter is constructed from a temporary |
+| [434](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L434) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [451](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L451) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [526](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L526) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: this assumes worst case bandwidth here" |
+| [995](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L995) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [1669](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L1669) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [1881](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L1881) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [2060](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2060) | ⚪ style | clang-tidy | `readability-misleading-indentation` | misleading indentation: statement is indented too deeply |
+| [2190](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2190) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [2777](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2777) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [2781](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2781) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [2835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2835) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: This logic should consider number of antennas and possibly number of sub-bands" |
+| [2865](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2865) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [2985](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L2985) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3007](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3007) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3022](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3022) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3037](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3037) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3074](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3074) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3141](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3141) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3205](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3205) | 🔵 performance | cppcheck | `stlFindInsert` | Searching before insertion is not necessary. Instead of 'enabledAntennaModes\[\*a\]=std::set&lt;std::string&gt;()' consider using 'enabledAntennaModes.try_emplace(\*a, std::set&lt;std::string&gt;());'. |
+| [3351](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3351) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3395](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3395) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3408](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3408) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3421](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3421) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3453](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3453) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3471](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3471) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [3868](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.cpp#L3868) | 🟠 warning | clang-tidy | `bugprone-return-const-ref-from-parameter` | returning a constant reference parameter may cause use-after-free when the parameter is constructed from a temporary |
 
 </details>
 
@@ -248,22 +246,22 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [121](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::minrecfreq' is not initialized in the constructor. |
-| [121](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::maxrecfreq' is not initialized in the constructor. |
-| [121](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::Nant' is not initialized in the constructor. |
-| [160](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L160) | ⚪ style | typos | `typo` | `possbile` should be `possible, possibly` |
-| [185](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L185) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [362](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L362) | ⚪ style | typos | `typo` | `droppped` should be `dropped` |
-| [378](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L378) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [379](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L379) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [387](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L387) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'Nant_min' is never read |
-| [387](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L387) | ⚪ style | cppcheck | `unreadVariable` | Variable 'Nant_min' is assigned a value that is never used. |
-| [436](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L436) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘AutoBands::Outputband&amp; AutoBands::Outputband::operator=(const AutoBands::Outputband&amp;)’ is deprecated |
-| [455](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L455) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘AutoBands::Outputband&amp; AutoBands::Outputband::operator=(const AutoBands::Outputband&amp;)’ is deprecated |
-| [524](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L524) | ⚪ style | typos | `typo` | `adjecent` should be `adjacent` |
-| [557](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L557) | ⚪ style | cppcheck | `unsignedLessThanZero` | Checking if unsigned expression 'userOutputbands.size()' is less than zero. |
-| [651](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L651) | ⚪ style | typos | `typo` | `amout` should be `amount` |
-| [958](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.cpp#L958) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [121](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::minrecfreq' is not initialized in the constructor. |
+| [121](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::maxrecfreq' is not initialized in the constructor. |
+| [121](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L121) | 🟠 warning | cppcheck | `uninitMemberVar` | Member variable 'AutoBands::Nant' is not initialized in the constructor. |
+| [160](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L160) | ⚪ style | typos | `typo` | `possbile` should be `possible, possibly` |
+| [185](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L185) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [362](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L362) | ⚪ style | typos | `typo` | `droppped` should be `dropped` |
+| [378](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L378) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [379](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L379) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [387](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L387) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'Nant_min' is never read |
+| [387](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L387) | ⚪ style | cppcheck | `unreadVariable` | Variable 'Nant_min' is assigned a value that is never used. |
+| [436](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L436) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘AutoBands::Outputband&amp; AutoBands::Outputband::operator=(const AutoBands::Outputband&amp;)’ is deprecated |
+| [455](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L455) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘AutoBands::Outputband&amp; AutoBands::Outputband::operator=(const AutoBands::Outputband&amp;)’ is deprecated |
+| [524](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L524) | ⚪ style | typos | `typo` | `adjecent` should be `adjacent` |
+| [557](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L557) | ⚪ style | cppcheck | `unsignedLessThanZero` | Checking if unsigned expression 'userOutputbands.size()' is less than zero. |
+| [651](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L651) | ⚪ style | typos | `typo` | `amout` should be `amount` |
+| [958](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.cpp#L958) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
 
 </details>
 
@@ -271,20 +269,20 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [94](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L94) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'SourceSetup' has a constructor with 1 argument that is not explicit. |
-| [107](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L107) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'GlobalZoom' has a constructor with 1 argument that is not explicit. |
-| [118](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L118) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'GlobalOutputband' has a constructor with 1 argument that is not explicit. |
-| [152](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L152) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DatastreamSetup' has a constructor with 1 argument that is not explicit. |
-| [185](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L185) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'AntennaSetup' has a constructor with 1 argument that is not explicit. |
-| [242](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L242) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrSetup' has a constructor with 1 argument that is not explicit. |
-| [252](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L252) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [253](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L253) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [254](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L254) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [255](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L255) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [256](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L256) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [257](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L257) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [301](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L301) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrRule' has a constructor with 1 argument that is not explicit. |
-| [321](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/corrparams.h#L321) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrParams' has a constructor with 1 argument that is not explicit. |
+| [94](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L94) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'SourceSetup' has a constructor with 1 argument that is not explicit. |
+| [107](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L107) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'GlobalZoom' has a constructor with 1 argument that is not explicit. |
+| [118](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L118) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'GlobalOutputband' has a constructor with 1 argument that is not explicit. |
+| [152](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L152) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'DatastreamSetup' has a constructor with 1 argument that is not explicit. |
+| [185](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L185) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'AntennaSetup' has a constructor with 1 argument that is not explicit. |
+| [242](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L242) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrSetup' has a constructor with 1 argument that is not explicit. |
+| [252](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L252) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [253](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L253) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [254](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L254) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [255](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L255) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [256](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L256) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [257](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L257) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [301](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L301) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrRule' has a constructor with 1 argument that is not explicit. |
+| [321](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/corrparams.h#L321) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'CorrParams' has a constructor with 1 argument that is not explicit. |
 
 </details>
 
@@ -292,12 +290,12 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [38](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L38) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [39](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [40](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [42](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vexf_put.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [38](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L38) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [39](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L39) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [40](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L41) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [42](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vexf_put.c#L42) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
 
 </details>
 
@@ -305,9 +303,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [55](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_utility.cpp#L55) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
-| [55](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_utility.cpp#L55) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
-| [86](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_utility.cpp#L86) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [55](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_utility.cpp#L55) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | File position of the stream might be 'indeterminate' after a failed operation. Can cause undefined behavior |
+| [55](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_utility.cpp#L55) | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Read function called when stream is in EOF state. Function has no effect |
+| [86](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_utility.cpp#L86) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
 
 </details>
 
@@ -315,64 +313,64 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [417](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L417) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [419](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L419) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [432](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L432) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [463](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L463) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [475](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L475) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [482](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L482) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [495](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L495) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [507](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L507) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [522](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L522) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [538](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L538) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [544](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L544) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [553](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L553) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [565](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L565) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [570](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L570) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [584](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L584) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [693](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L693) | 🟠 warning | compiler | `Wcpp` | #warning : "FIXME: note: the following should eventually be removed once proper linking in vex files is in place" |
-| [698](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L698) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [705](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L705) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [709](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L709) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [714](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L714) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L813) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [823](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L823) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [921](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L921) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [930](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L930) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [948](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L948) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [974](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L974) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [998](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L998) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1003](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L1003) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1053](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L1053) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
-| [1057](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L1057) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [1671](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L1671) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [2591](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2591) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2603](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2603) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2608](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2608) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2613](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2613) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2674](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2674) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2687](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2687) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2698](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2698) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2701](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2701) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2705](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2705) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2706](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2706) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2709](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2709) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2714](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2714) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2722](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2722) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2726](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2726) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2730](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2730) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2754](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2754) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2758](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2758) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2773](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2773) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'block' can be declared as pointer to const |
-| [2795](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2795) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2801](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2801) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2811](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2811) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2815](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2815) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2825](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2825) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2826](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2826) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2827](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2827) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2839](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2839) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
-| [2840](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vexload.cpp#L2840) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [417](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L417) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [419](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L419) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [432](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L432) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [463](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L463) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [475](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L475) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [482](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L482) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [495](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L495) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [507](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L507) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [522](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L522) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [538](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L538) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [544](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L544) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [553](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L553) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [565](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L565) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [570](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L570) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [584](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L584) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [693](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L693) | 🟠 warning | compiler | `Wcpp` | #warning : "FIXME: note: the following should eventually be removed once proper linking in vex files is in place" |
+| [698](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L698) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [705](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L705) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [709](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L709) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [714](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L714) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L813) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [823](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L823) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [921](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L921) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [930](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L930) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [948](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L948) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [974](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L974) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [998](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L998) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1003](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L1003) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1053](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L1053) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
+| [1057](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L1057) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [1671](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L1671) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [2591](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2591) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2603](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2603) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2608](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2608) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2613](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2613) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2674](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2674) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2687](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2687) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2698](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2698) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2701](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2701) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2705](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2705) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2706](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2706) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2709](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2709) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2714](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2714) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2722](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2722) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2726](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2726) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2730](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2730) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2754](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2754) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2758](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2758) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2773](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2773) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'block' can be declared as pointer to const |
+| [2795](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2795) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2801](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2801) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2811](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2811) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2815](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2815) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2825](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2825) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2826](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2826) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2827](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2827) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2839](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2839) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
+| [2840](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vexload.cpp#L2840) | ⚪ style | cppcheck | `cstyleCast` | C-style pointer casting |
 
 </details>
 
@@ -380,11 +378,11 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [619](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.cpp#L619) | ⚪ style | typos | `typo` | `encounted` should be `encountered, encounter` |
-| [658](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.cpp#L658) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [658](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.cpp#L658) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
-| [674](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.cpp#L674) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [687](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.cpp#L687) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [619](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.cpp#L619) | ⚪ style | typos | `typo` | `encounted` should be `encountered, encounter` |
+| [658](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.cpp#L658) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [658](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.cpp#L658) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [674](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.cpp#L674) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [687](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.cpp#L687) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 
 </details>
 
@@ -392,8 +390,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [124](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vexpeek.cpp#L124) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
-| [191](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vexpeek.cpp#L191) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
+| [124](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vexpeek.cpp#L124) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
+| [191](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vexpeek.cpp#L191) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
 
 </details>
 
@@ -401,8 +399,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [32](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/sanitycheck.cpp#L32) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find_first_of' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [197](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/sanitycheck.cpp#L197) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: check phase center names for legality" |
+| [32](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/sanitycheck.cpp#L32) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find_first_of' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [197](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/sanitycheck.cpp#L197) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: check phase center names for legality" |
 
 </details>
 
@@ -410,8 +408,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [104](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2v2d.cpp#L104) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find_first_not_of' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [351](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2v2d.cpp#L351) ↳ [145](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/vex2v2d.cpp#L145 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
+| [104](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2v2d.cpp#L104) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find_first_not_of' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [351](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2v2d.cpp#L351) ↳ [145](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/vex2v2d.cpp#L145 "Stream opened here") | 🟠 warning | clang-tidy | `clang-analyzer-unix.Stream` | Opened stream never closed. Potential resource leak |
 
 </details>
 
@@ -419,306 +417,306 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [53](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L53) | ⚪ style | typos | `typo` | `statment` should be `statement` |
-| [67](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L67) | ⚪ style | typos | `typo` | `documention` should be `documentation` |
-| [195](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L195) ↳ [190](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L190 "Assuming that condition 'blk!=0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'blk==0' is always true |
-| [224](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L224) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [271](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [307](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L307) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [323](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L323) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [323](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L323) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [331](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L331) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [357](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L357) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [357](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L357) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [372](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L372) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [386](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L386) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [427](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L427) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [427](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L427) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [458](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L458) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [468](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L468) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [485](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L485) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [508](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L508) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [531](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [531](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [531](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [531](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [532](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [532](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [532](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [532](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [533](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L533) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [549](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L549) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [595](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [595](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [595](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [595](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [631](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [631](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [631](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [657](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [657](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [657](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [657](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [658](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [658](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [658](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [704](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L704) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [704](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L704) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [725](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [725](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [725](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [725](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [771](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L771) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [771](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L771) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [793](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [793](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [793](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [793](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [794](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L794) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [826](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [826](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [826](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [826](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [827](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [827](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [827](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [863](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [863](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [863](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [863](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [864](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [864](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [864](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [864](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [865](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [865](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
-| [865](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
-| [940](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [940](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [940](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [940](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [941](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [941](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [941](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [941](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [942](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [942](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
-| [942](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
-| [942](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str12' can be declared as pointer to const |
-| [1011](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1011) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
-| [1025](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1025) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1025](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1025) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1049](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1049](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1049](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1114](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1114](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1114](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1140](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1140) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1140](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1140) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1165](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1165](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1165](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1165](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1165](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1247](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [1247](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [1247](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [1247](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [1247](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
-| [1248](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1248) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
-| [1248](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1248) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str12' can be declared as pointer to const |
-| [1326](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1344](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1344) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1362](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1362) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1381](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1381](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1381](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1405](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1405](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1425](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1425](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1425](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1425](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1460](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1460) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1479](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1479](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1479](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1479](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1480](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1480](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [1480](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [1532](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1550](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1550](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1550](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1550](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1577](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1577) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1577](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1577) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1596](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1614](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1632](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1632) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1653](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1653) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1653](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1653) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1676](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1676) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1676](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1676) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1699](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1699](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1699](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1699](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1699](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1731](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1731) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1762](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1762) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1784](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1784](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1784](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1813](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [1814](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [1871](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1871](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1871](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [1871](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [1902](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1902) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1902](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1902) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1935](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1935) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1935](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1935) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1956](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1956) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1956](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1956) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [1977](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1977) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [1995](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L1995) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2014](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2014) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2014](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2014) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2035](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2035) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2035](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2035) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2056](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2056) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2056](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2056) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2098](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2098) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2116](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2116) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2135](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2135) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2135](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2135) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2156](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2156](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2176](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2176) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2176](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2176) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2196](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2196) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2214](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2214) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2214](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2214) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2271](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2271](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2296](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2296) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2296](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2296) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2326](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2326](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2326](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2356](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2356](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2356](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2386](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2386) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2405](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2423](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2423) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2441](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2441) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2459](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2459) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2477](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2477) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2495](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2495) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2513](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2513) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2531](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2549](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2549) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2567](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2567) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2587](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2587) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2587](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2587) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2614](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2614](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2614](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [2615](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [2615](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [2615](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [2615](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [2616](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2616) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [2635](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2635) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2668](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2668](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2668](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [2669](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [2669](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [2669](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [2669](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [2670](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2670) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [2670](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2670) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
-| [2694](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2694) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2728](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2728) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2728](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2728) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2749](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2749) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2768](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2768) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2775](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2775) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2775](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2775) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2800](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2800) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2807](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2807) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2807](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2807) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2834](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [2835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [2835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [2835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
-| [2835](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
-| [2836](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2836) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
-| [2836](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2836) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
-| [2899](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2899](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [2899](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [2900](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
-| [2900](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
-| [2939](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2939) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2939](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2939) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [2962](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2962) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [2983](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L2983) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3003](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3003](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3003](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [3003](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
-| [3036](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3036) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3055](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3055) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3077](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3084](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3108](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3108) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3108](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3108) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3120](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3120) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3120](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3120) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3132](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3132) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3132](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3132) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3144](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3144) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3144](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3144) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3156](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3156](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3156](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [3170](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
-| [3170](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
-| [3170](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
-| [3184](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_put.c#L3184) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [53](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L53) | ⚪ style | typos | `typo` | `statment` should be `statement` |
+| [67](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L67) | ⚪ style | typos | `typo` | `documention` should be `documentation` |
+| [195](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L195) ↳ [190](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L190 "Assuming that condition 'blk!=0' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'blk==0' is always true |
+| [224](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L224) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [271](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [307](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L307) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [323](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L323) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [323](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L323) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [331](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L331) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [357](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L357) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [357](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L357) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [372](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L372) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [386](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L386) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [427](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L427) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [427](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L427) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [458](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L458) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [468](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L468) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [485](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L485) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [508](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L508) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [531](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [531](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [531](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [531](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [532](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [532](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [532](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [532](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [533](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L533) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [549](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L549) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [595](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [595](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [595](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [595](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L595) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [631](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [631](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [631](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L631) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [657](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [657](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [657](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [657](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L657) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [658](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [658](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [658](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L658) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [704](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L704) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [704](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L704) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [725](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [725](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [725](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [725](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L725) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [771](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L771) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [771](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L771) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [793](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [793](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [793](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [793](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L793) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [794](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L794) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [826](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [826](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [826](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [826](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L826) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [827](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [827](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [827](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L827) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [863](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [863](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [863](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [863](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L863) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [864](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [864](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [864](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [864](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L864) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [865](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [865](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
+| [865](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L865) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
+| [940](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [940](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [940](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [940](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L940) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [941](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [941](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [941](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [941](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L941) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [942](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [942](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
+| [942](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
+| [942](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L942) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str12' can be declared as pointer to const |
+| [1011](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1011) | 🟠 warning | clang-tidy | `clang-analyzer-core.NonNullParamChecker` | Null pointer passed to 1st parameter expecting 'nonnull' |
+| [1025](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1025) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1025](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1025) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1049](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1049](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1049](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1049) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1114](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1114](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1114](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1114) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1140](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1140) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1140](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1140) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1165](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1165](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1165](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1165](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1165](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1165) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1246) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1247](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [1247](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [1247](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [1247](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [1247](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1247) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
+| [1248](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1248) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str11' can be declared as pointer to const |
+| [1248](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1248) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str12' can be declared as pointer to const |
+| [1326](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1344](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1344) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1362](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1362) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1381](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1381](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1381](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1381) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1405](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1405](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1425](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1425](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1425](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1425](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1425) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1460](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1460) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1479](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1479](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1479](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1479](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1480](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1480](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [1480](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1480) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [1532](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1532) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1550](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1550](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1550](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1550](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1550) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1577](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1577) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1577](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1577) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1596](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1596) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1614](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1632](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1632) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1653](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1653) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1653](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1653) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1676](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1676) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1676](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1676) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1699](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1699](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1699](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1699](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1699](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1699) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1731](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1731) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1762](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1762) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1784](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1784](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1784](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1784) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1813](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1813) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [1814](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1814) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [1871](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1871](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1871](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [1871](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1871) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [1902](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1902) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1902](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1902) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1935](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1935) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1935](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1935) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1956](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1956) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1956](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1956) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [1977](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1977) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [1995](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L1995) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2014](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2014) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2014](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2014) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2035](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2035) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2035](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2035) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2056](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2056) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2056](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2056) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2098](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2098) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2116](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2116) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2135](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2135) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2135](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2135) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2156](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2156](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2176](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2176) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2176](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2176) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2196](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2196) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2214](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2214) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2214](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2214) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2271](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2271](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2271) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2296](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2296) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2296](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2296) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2326](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2326](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2326](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2326) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2356](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2356](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2356](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2356) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2386](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2386) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2405](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2405) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2423](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2423) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2441](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2441) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2459](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2459) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2477](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2477) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2495](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2495) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2513](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2513) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2531](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2531) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2549](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2549) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2567](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2567) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2587](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2587) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2587](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2587) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2614](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2614](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2614](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2614) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [2615](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [2615](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [2615](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [2615](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2615) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [2616](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2616) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [2635](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2635) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2668](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2668](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2668](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2668) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [2669](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [2669](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [2669](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [2669](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2669) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [2670](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2670) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [2670](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2670) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
+| [2694](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2694) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2728](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2728) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2728](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2728) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2749](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2749) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2768](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2768) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2775](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2775) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2775](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2775) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2800](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2800) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2807](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2807) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2807](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2807) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2834](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2834) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [2835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [2835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [2835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str7' can be declared as pointer to const |
+| [2835](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2835) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str8' can be declared as pointer to const |
+| [2836](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2836) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str9' can be declared as pointer to const |
+| [2836](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2836) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str10' can be declared as pointer to const |
+| [2899](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2899](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [2899](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2899) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [2900](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str5' can be declared as pointer to const |
+| [2900](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2900) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str6' can be declared as pointer to const |
+| [2939](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2939) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2939](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2939) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [2962](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2962) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [2983](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L2983) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3003](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3003](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3003](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [3003](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3003) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str4' can be declared as pointer to const |
+| [3036](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3036) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3055](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3055) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3077](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3077) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3084](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3084) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3108](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3108) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3108](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3108) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3120](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3120) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3120](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3120) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3132](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3132) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3132](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3132) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3144](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3144) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3144](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3144) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3156](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3156](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3156](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3156) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [3170](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
+| [3170](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str2' can be declared as pointer to const |
+| [3170](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3170) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str3' can be declared as pointer to const |
+| [3184](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_put.c#L3184) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'str' can be declared as pointer to const |
 
 _… 144 more not shown._
 
@@ -728,26 +726,26 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [23](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L23) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L41) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L41) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [64](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L64) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [64](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L64) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [88](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L88) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [88](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L88) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [129](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L129) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [129](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L129) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [199](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L199) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [199](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L199) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [243](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L243) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [243](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L243) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [265](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L265) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [338](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L338) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
-| [338](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L338) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
-| [379](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L379) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [628](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L628) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
-| [628](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L628) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
-| [675](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/applycorrparams.cpp#L675) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [23](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L23) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L41) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L41) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [64](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L64) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [64](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L64) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [88](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L88) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [88](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L88) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [129](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L129) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [129](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L129) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [199](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L199) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [199](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L199) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [243](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L243) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [243](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L243) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [265](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L265) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [338](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L338) | 🟠 warning | clang-tidy | `clang-analyzer-deadcode.DeadStores` | Value stored to 'v' is never read |
+| [338](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L338) | ⚪ style | cppcheck | `unreadVariable` | Variable 'v' is assigned a value that is never used. |
+| [379](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L379) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [628](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L628) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
+| [628](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L628) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nError' can be declared as reference to const |
+| [675](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/applycorrparams.cpp#L675) | ⚪ style | cppcheck | `constParameterReference` | Parameter 'nWarn' can be declared as reference to const |
 
 </details>
 
@@ -755,14 +753,14 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [263](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L263) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'station' can be declared as pointer to const |
-| [679](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L679) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
-| [796](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L796) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
-| [897](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L897) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'source' can be declared as pointer to const |
-| [957](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L957) | 🟠 warning | cppcheck | `funcArgOrderDifferent` | Function 'get_global_lowl' argument order different: declaration 'primitive_in, statement_in, vex_in' definition 'statement_in, primitive_in, vex_in' |
-| [967](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L967) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
-| [1188](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L1188) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'source' can be declared as pointer to const |
-| [1303](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_get.c#L1303) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'data_transfer' can be declared as pointer to const |
+| [263](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L263) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'station' can be declared as pointer to const |
+| [679](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L679) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
+| [796](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L796) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
+| [897](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L897) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'source' can be declared as pointer to const |
+| [957](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L957) | 🟠 warning | cppcheck | `funcArgOrderDifferent` | Function 'get_global_lowl' argument order different: declaration 'primitive_in, statement_in, vex_in' definition 'statement_in, primitive_in, vex_in' |
+| [967](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L967) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'def' can be declared as pointer to const |
+| [1188](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L1188) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'source' can be declared as pointer to const |
+| [1303](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_get.c#L1303) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'data_transfer' can be declared as pointer to const |
 
 </details>
 
@@ -770,12 +768,12 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [40](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
-| [1468](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L1468) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'lowl' can be declared as pointer to const |
-| [1479](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'block' can be declared as pointer to const |
-| [3958](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=0' is always true |
-| [3958](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=-1' is always false |
-| [4127](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L4127) ↳ [4126](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_util.c#L4126 "\*value is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable '\*value' is reassigned a value before the old one has been used. |
+| [40](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L40) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro argument should be enclosed in parentheses |
+| [1468](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L1468) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'lowl' can be declared as pointer to const |
+| [1479](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L1479) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'block' can be declared as pointer to const |
+| [3958](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=0' is always true |
+| [3958](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L3958) ↳ [3955](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L3955 "Assuming that condition 'ierr!=-1' is not redundant") | ⚪ style | cppcheck | `knownConditionTrueFalse` | Condition 'ierr!=-1' is always false |
+| [4127](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L4127) ↳ [4126](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_util.c#L4126 "\*value is assigned") | ⚪ style | cppcheck | `redundantAssignment` | Variable '\*value' is reassigned a value before the old one has been used. |
 
 </details>
 
@@ -783,8 +781,8 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [34](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/freq.h#L34) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'freq' has a constructor with 1 argument that is not explicit. |
-| [55](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/freq.h#L55) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [34](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/freq.h#L34) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'freq' has a constructor with 1 argument that is not explicit. |
+| [55](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/freq.h#L55) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
 
 </details>
 
@@ -792,8 +790,8 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [112](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/event.cpp#L112) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [153](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/event.cpp#L153) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [112](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/event.cpp#L112) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [153](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/event.cpp#L153) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
 
 </details>
 
@@ -801,8 +799,8 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [59](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_channel.cpp#L59) | ⚪ style | cppcheck | `unsignedLessThanZero` | Checking if unsigned expression '\*it' is less than zero. |
-| [59](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_channel.cpp#L59) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&lt; 0’ is always false |
+| [59](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_channel.cpp#L59) | ⚪ style | cppcheck | `unsignedLessThanZero` | Checking if unsigned expression '\*it' is less than zero. |
+| [59](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_channel.cpp#L59) | 🟠 warning | compiler | `Wtype-limits` | comparison of unsigned expression in ‘&lt; 0’ is always false |
 
 </details>
 
@@ -810,7 +808,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [106](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/makejobs.cpp#L106) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: verify modes are compatible" |
+| [106](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/makejobs.cpp#L106) | 🟠 warning | compiler | `Wcpp` | #warning "FIXME: verify modes are compatible" |
 
 </details>
 
@@ -818,7 +816,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [99](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/zoomfreq.cpp#L99) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
+| [99](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/zoomfreq.cpp#L99) | 🟠 warning | clang-tidy | `bugprone-incorrect-roundings` | casting (double + 0.5) to integer leads to incorrect rounding; consider using lround (#include &lt;cmath&gt;) instead |
 
 </details>
 
@@ -826,7 +824,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [254](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex_parse.h#L254) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
+| [254](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex_parse.h#L254) | 🟠 warning | clang-tidy | `bugprone-macro-parentheses` | macro replacement list should be enclosed in parentheses |
 
 </details>
 
@@ -834,7 +832,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_basebanddata.h#L28) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
+| [28](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_basebanddata.h#L28) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
 
 </details>
 
@@ -842,7 +840,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_scan.h#L31) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
+| [31](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_scan.h#L31) | 🟠 warning | compiler | `Wdeprecated-copy` | implicitly-declared ‘constexpr Interval&amp; Interval::operator=(const Interval&amp;)’ is deprecated |
 
 </details>
 
@@ -850,9 +848,9 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [65](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L65) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [68](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L68) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
-| [104](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L104) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [65](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L65) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [68](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L68) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
+| [104](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_basebanddata.cpp#L104) | 🔵 performance | clang-tidy | `performance-faster-string-find` | 'find' called with a string literal consisting of a single character; consider using the more effective overload accepting a character |
 
 </details>
 
@@ -860,20 +858,20 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [74](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L74) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [87](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L87) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [181](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L181) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [355](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L355) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::count_if algorithm instead of a raw loop. |
-| [424](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L424) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [455](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L455) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [493](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L493) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [506](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L506) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [600](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L600) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [696](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L696) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [1554](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L1554) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [1564](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L1564) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [1594](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L1594) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
-| [1615](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_data.cpp#L1615) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
+| [74](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L74) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [87](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L87) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [181](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L181) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [355](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L355) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::count_if algorithm instead of a raw loop. |
+| [424](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L424) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [455](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L455) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [493](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L493) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [506](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L506) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [600](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L600) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [696](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L696) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [1554](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L1554) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [1564](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L1564) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [1594](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L1594) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
+| [1615](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_data.cpp#L1615) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
 
 </details>
 
@@ -881,15 +879,15 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L39) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'AutoBands' has a constructor with 1 argument that is not explicit. |
-| [116](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L116) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [119](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L119) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [157](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L157) | ⚪ style | typos | `typo` | `possbile` should be `possible, possibly` |
-| [166](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L166) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [169](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L169) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [172](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L172) | ⚪ style | typos | `typo` | `consituents` should be `constituents` |
-| [214](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L214) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
-| [215](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/autobands.h#L215) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [39](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L39) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'AutoBands' has a constructor with 1 argument that is not explicit. |
+| [116](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L116) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [119](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L119) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [157](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L157) | ⚪ style | typos | `typo` | `possbile` should be `possible, possibly` |
+| [166](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L166) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [169](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L169) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [172](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L172) | ⚪ style | typos | `typo` | `consituents` should be `constituents` |
+| [214](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L214) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
+| [215](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/autobands.h#L215) | ⚪ style | typos | `typo` | `consituent` should be `constituent` |
 
 </details>
 
@@ -897,14 +895,14 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [134](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L134) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [233](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L233) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L246) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [261](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L261) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [276](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L276) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [289](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L289) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [302](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L302) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [315](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L315) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [134](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L134) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [233](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L233) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L246) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [261](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L261) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [276](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L276) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [289](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L289) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [302](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L302) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [315](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_antenna.cpp#L315) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
 
 </details>
 
@@ -912,14 +910,14 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [116](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L116) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [234](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L234) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [246](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L246) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [257](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L257) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [445](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L445) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [458](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L458) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [471](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L471) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [484](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_setup.cpp#L484) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [116](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L116) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [234](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L234) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [246](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L246) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [257](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L257) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [445](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L445) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [458](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L458) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [471](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L471) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [484](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_setup.cpp#L484) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 
 </details>
 
@@ -927,11 +925,11 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_mode.cpp#L31) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
-| [303](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_mode.cpp#L303) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [390](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_mode.cpp#L390) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
-| [498](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_mode.cpp#L498) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
-| [512](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_mode.cpp#L512) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
+| [31](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_mode.cpp#L31) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [303](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_mode.cpp#L303) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [390](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_mode.cpp#L390) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [498](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_mode.cpp#L498) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of algorithm instead of a raw loop. |
+| [512](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_mode.cpp#L512) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::any_of, std::all_of, std::none_of, or std::accumulate algorithm instead of a raw loop. |
 
 </details>
 
@@ -939,8 +937,8 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [4](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/doc/wiki#L4) | ⚪ style | typos | `typo` | `supercedes` should be `supersedes` |
-| [129](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/doc/wiki#L129) | ⚪ style | typos | `typo` | `consistant` should be `consistent` |
+| [4](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/doc/wiki#L4) | ⚪ style | typos | `typo` | `supercedes` should be `supersedes` |
+| [129](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/doc/wiki#L129) | ⚪ style | typos | `typo` | `consistant` should be `consistent` |
 
 </details>
 
@@ -948,7 +946,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [44](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/freq.cpp#L44) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
+| [44](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/freq.cpp#L44) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::find_if algorithm instead of a raw loop. |
 
 </details>
 
@@ -956,7 +954,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [114](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/job.cpp#L114) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
+| [114](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/job.cpp#L114) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::accumulate algorithm instead of a raw loop. |
 
 </details>
 
@@ -964,7 +962,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [41](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/mediachange.cpp#L41) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::count_if algorithm instead of a raw loop. |
+| [41](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/mediachange.cpp#L41) | ⚪ style | cppcheck | `useStlAlgorithm` | Consider using std::count_if algorithm instead of a raw loop. |
 
 </details>
 
@@ -972,7 +970,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [46](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/src/parserhelp.h#L46) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
+| [46](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/src/parserhelp.h#L46) | ⚪ style | typos | `typo` | `allowd` should be `allowed, allow, allows` |
 
 </details>
 
@@ -980,7 +978,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [758](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vex/vex.h#L758) | ⚪ style | typos | `typo` | `channnels` should be `channels` |
+| [758](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vex/vex.h#L758) | ⚪ style | typos | `typo` | `channnels` should be `channels` |
 
 </details>
 
@@ -988,7 +986,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [31](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/interval.h#L31) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'Interval' has a constructor with 1 argument that is not explicit. |
+| [31](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/interval.h#L31) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'Interval' has a constructor with 1 argument that is not explicit. |
 
 </details>
 
@@ -996,7 +994,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [70](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_scan.cpp#L70) | ⚪ style | cppcheck | `cstyleCast` | C-style reference casting |
+| [70](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_scan.cpp#L70) | ⚪ style | cppcheck | `cstyleCast` | C-style reference casting |
 
 </details>
 
@@ -1004,7 +1002,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [98](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_stream.h#L98) | ⚪ style | cppcheck | `unusedPrivateFunction` | Unused private function: 'VexStream::Init' |
+| [98](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_stream.h#L98) | ⚪ style | cppcheck | `unusedPrivateFunction` | Unused private function: 'VexStream::Init' |
 
 </details>
 
@@ -1012,7 +1010,7 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [29](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_subband.h#L29) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'VexSubband' has a constructor with 1 argument that is not explicit. |
+| [29](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_subband.h#L29) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'VexSubband' has a constructor with 1 argument that is not explicit. |
 
 </details>
 
@@ -1020,6 +1018,6 @@ _… 144 more not shown._
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [29](https://github.com/difx/difx/blob/561046c57d669f0779ecdf52652c9162613399fd/applications/vex2difx/vexdatamodel/vex_thread.h#L29) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'VexThread' has a constructor with 1 argument that is not explicit. |
+| [29](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/applications/vex2difx/vexdatamodel/vex_thread.h#L29) | ⚪ style | cppcheck | `noExplicitConstructor` | Class 'VexThread' has a constructor with 1 argument that is not explicit. |
 
 </details>
