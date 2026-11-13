@@ -3,14 +3,14 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`79d0a4be67`](https://github.com/difx/difx/commit/79d0a4be67910f46f4bbc38eb5ea91adef229ee4) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`f2abbe220a`](https://github.com/difx/difx/commit/f2abbe220a709ea9eacb5ccc4c620f6715105d64) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
 
 | Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-12 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [codifio](SA-libraries-codifio) | 10 | 1 |  | 46 |  |  | 71 | 117 |  |  |
+| [codifio](SA-libraries-codifio) | 10 | 1 |  | 46 |  |  | 69 | 115 |  | 2 |
 | [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 51 | 2 | 1 | 23 | 78 |  |  |
 | [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 1 |  |  |  |  | 1 |  |  |
 | [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 28 | 46 |  |  |
@@ -71,13 +71,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4563** findings in 38 components and script directories: 311 error, 1987 warning, 227 performance, 146 portability, 1892 style; 0 new and 113 fixed since 2026-11-12.
+**4561** findings in 38 components and script directories: 311 error, 1987 warning, 227 performance, 146 portability, 1890 style; 0 new and 115 fixed since 2026-11-12.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-13 | `79d0a4be67` | 4563 | 311 | 1987 | 0 | 113 |
+| 2026-11-13 | `f2abbe220a` | 4561 | 311 | 1987 | 0 | 115 |
 | 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |

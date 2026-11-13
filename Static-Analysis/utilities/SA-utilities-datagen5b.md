@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **datagen5b**
 
-Branch **dev** @ [`79d0a4be67`](https://github.com/difx/difx/commit/79d0a4be67910f46f4bbc38eb5ea91adef229ee4) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`f2abbe220a`](https://github.com/difx/difx/commit/f2abbe220a709ea9eacb5ccc4c620f6715105d64) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -37,7 +37,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [111](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/utilities/datagen5b/CA_code_gen.py#L111) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (130 syntax errors in file; Python 2?) |
+| [111](https://github.com/difx/difx/blob/f2abbe220a709ea9eacb5ccc4c620f6715105d64/utilities/datagen5b/CA_code_gen.py#L111) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (130 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -45,6 +45,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [77](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/utilities/datagen5b/datagen5b.py#L77) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
+| [77](https://github.com/difx/difx/blob/f2abbe220a709ea9eacb5ccc4c620f6715105d64/utilities/datagen5b/datagen5b.py#L77) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (23 syntax errors in file; Python 2?) |
 
 </details>

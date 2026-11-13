@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **vex2ovex**
 
-Branch **dev** @ [`79d0a4be67`](https://github.com/difx/difx/commit/79d0a4be67910f46f4bbc38eb5ea91adef229ee4) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`f2abbe220a`](https://github.com/difx/difx/commit/f2abbe220a709ea9eacb5ccc4c620f6715105d64) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -37,6 +37,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [349](https://github.com/difx/difx/blob/79d0a4be67910f46f4bbc38eb5ea91adef229ee4/utilities/vex2ovex/vex2ovex.py#L349) | 🔴 error | ruff | `F821` | Undefined name `sectionName` |
+| [349](https://github.com/difx/difx/blob/f2abbe220a709ea9eacb5ccc4c620f6715105d64/utilities/vex2ovex/vex2ovex.py#L349) | 🔴 error | ruff | `F821` | Undefined name `sectionName` |
 
 </details>
