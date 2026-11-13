@@ -7,13 +7,6 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
 `adam-performance-gains` branch) and the open items in `mpifxcorr/GPU_MERGE_NOTES.md`.
 
 ## Minor improvements (not related to GPU per se)
-- Mk5Mode's unpack buffer can overrun for KVN5B data. `Mode::Mode` sizes `unpackedarrays` before the sample
-  granularity g is known (`2*recordedbandchan + 12` floats, plus some slack when a sample block is under 8 bits),
-  and mark5access gives KVN5B `g = 32/nbitstream*decimation` (every other format, and the commented-out line
-  above it in `mark5_format_kvn5b.c`, uses `8/(nbitstream*decimation)`). With 1 bitstream it overruns by 4 samples
-  even at power-of-two channel counts, and by more with decimation or odd channel counts. Not a regression: Walter's
-  Sep 2026 version overruns by the same amount. VDIF, CODIF, Mark5B, D2K, Mark4 and VLBA were checked safe for
-  1-4096 channels. Fix: remove the KVN5B mode entirely, it has never been used and never will be.
 - Add information into the difx log that tells about buffer utilisation, buffer sizes, read sizes, etc etc.
   And add a helper script that will run on the difx log and make a summary that also gives recommendations 
   (e.g., this read size is too small, you probably get bad performance, etc).
@@ -78,7 +71,8 @@ ADACS checkout, or bring site-neutral versions across first).
 - [ ] `GPUMode` leaks the host `unpackedarrays` allocated by `Mode::Mode`.
 - [ ] Check whether `GPUCore` needs dev's "ignore negative pulsar bin weights" change.
 - [ ] Source comments point to `docs/gpu-*.md`, which was not merged. Decide where the GPU
-      design notes and change log live now, then fix the references.
+      design notes and change log live now, then fix the references. A new note,
+      `docs/gpu-window-pipeline-design.md` (2026-11-13), is in the same position.
 
 ## Build and infrastructure
 
@@ -100,18 +94,60 @@ ADACS checkout, or bring site-neutral versions across first).
 
 - [ ] Update architecture.h.in to use RADIOBLOCKS cudawrappers to permit AMD GPU usage.
 - [ ] `perbandweights` on the GPU path (interlaced VDIF, as in `Mk5_CPUMode`).
-- [ ] LSB (unblocks the lsb, lsb-complex and dsb scenarios); complex double-sideband.
-- [ ] CODIF: per-format frame-validity hook, widen the `getMode` format gate, add the
-      `datalengthbytes <= getMaxDataBytes` clamp first.
-- [ ] VGOS sideband flip (`vgosComplexFlip`, dev PR #132): applied in mark5access's VDIF complex
-      decoders, which the fused GPU decoder (`gpudecode.cu`) does not use, so `Mk5_GPUMode` refuses
-      such datastreams for now. Implement by negating the imaginary part during decode; test with
-      complex USB data labelled LSB plus the flip, which must match usb-complex (as the CPU path
-      does; needs the LSB item above first), and add that as a Synthetic scenario.
+- [ ] Phase cal on LSB, DSB and VGOS-flipped bands: the GPU refuses it (`NOT_SUPPORTED`) until the
+      pcal phase convention on decode-time-transformed bands has been checked against the CPU.
+- [ ] `SYMMETRIC_8_BIT_VDIF` is ignored by the GPU decoder.
 - [ ] Multiple phase centres and pulsar binning: unsupported on the GPU without warning. Add a
       `NOT_SUPPORTED` guard at startup, then implement.
 - [ ] STA dumps when autocorrelations move into the XMAC: refuse explicitly (decided 2026-08-28).
 - [ ] Per-sample precision drop in fringe rotation (made moot if FP16 lands).
+
+## CODIF follow-ups
+
+GPU CODIF decoding landed in `e2e1e58ab` (1/2/4/8/16-bit, decoded as mark5access does).
+- [ ] Next: 4-bit CODIF, CPU vs GPU, with Synthetic test data; then the other bit depths. Test data
+      needs generateVDIF's CODIF writer fixed (2-bit `-codif` bug; 1- and 4-bit packers).
+- [ ] CODIF channel counts that are not a power of 2. mark5access's odd-channel CODIF decoders
+      assumed VDIF-style padding (CODIF packs channels densely), so the CPU reference is wrong there;
+      the GPU already decodes densely. Expected to come from Chris's `cjp_vdif_testing` branch
+      (`410bd6e69`, with `523facf99` for VDIF channel counts) once it reaches dev; not urgent.
+- [ ] Get a definitive CODIF standard document. There is none published, only informal documents,
+      so "what mark5access does" is the only reference today.
+- [ ] The header's `representation` field (offset binary or two's complement) is ignored by
+      mark5access and by the GPU. Decide whether to read it, and check whether multi-bit CODIF is
+      recorded as two's complement shifted by half a step (decoded without the half step, it would
+      give a half-step DC offset, mostly in channel 0). 1- and 2-bit CODIF is symmetric about zero
+      in every known implementation.
+
+## Sideband follow-ups
+
+LSB, DSB and the VGOS flip landed in `e2e1e58ab`: every band is made USB while decoding. The
+analysis of what differs from the CPU, and why, is in the sideband report (PDF; ask the GPU team).
+- [ ] Move the CPU path to unpack-time sideband handling, as on the GPU, keeping the current
+      behaviour as a compatibility option: `CPUMode` as a virtual base with
+      `CPUModeModernSideband` and `CPUModeCompatibilitySideband`. Then drop `SIDEBAND_INFO_ONLY`
+      and the channel-0 exclusion in `run-local.sh`.
+- [ ] Guard: the GPU's `(-1)^n` counts samples from the start of each second, so with an odd
+      number of samples per second (real bandwidth 7.8125 kHz or less, complex 15.625 kHz or less)
+      the sign would step by pi each second. Refuse such bands in the `GPUMode` constructor.
+- [ ] Add the other eight 3200 km sideband pairings (T2 complex DSB-U/DSB-L; T1 LSB against every
+      T2 recording) to `run-local.sh` as invariance pairs. They are built by `run-extra.sh` in the
+      report's directory, and all pass on the GPU.
+- [ ] `run-slurm.sh` has none of the new legs (`gpucompat`, INFO, sideband invariance).
+- [ ] Possibly send `diffDiFX.py --excludechannels` to dev.
+
+## Test data
+
+- [ ] generateVDIF quantises with thresholds from each buffer's own mean, after conjugating, so its
+      LSB files are not exact transforms of its USB files (about one 2-bit value per record differs).
+      Symmetric thresholds would make them exact.
+- [ ] Use vdifsim instead of generateVDIF where possible. Limits: one channel per VDIF thread
+      (`test-multi` and `test-dualpol` would change format), no CODIF, one scan.
+- [ ] Build vdifsim in `install-difx` (today: autoreconf, configure with `CC=mpicc`, make install).
+- [ ] vdifsim with a `--config` file builds the sky signal from the config's spectral shaping, which
+      is zero unless `FluxDensity` is given, and that `FluxDensity` is not on the scale of the
+      built-in 100 Jy default. `createLongBaseline.sh` therefore sets the level by measured
+      correlation coefficient. Fix or document in vdifsim.
 
 ## Refactor (before gpudifx merges into dev)
 
@@ -138,6 +174,10 @@ ADACS checkout, or bring site-neutral versions across first).
       Reorder per-thread frames by memcpy, then de-interleave channels on the GPU.
 - [ ] Subints larger than GPU memory: process a subint in chunks of FFT windows.
 - [ ] Tensor cores for the XMAC (needs an accuracy assessment).
-- [ ] cufftdx to fuse the FFT with the fractional-sample correction.
+- [ ] cufftdx to fuse the FFT with the fractional-sample correction: the first step towards one
+      fused per-window kernel (decode, sideband transform and fringe rotation, WOLA, cuFFTDx,
+      fractional correction). Decided 2026-11-13 to keep per-FFT-window processing rather than
+      decode and rotate the whole subint contiguously (no traffic saving, and worse for WOLA);
+      reasoning in `docs/gpu-window-pipeline-design.md`.
 - [ ] Overlap input H2D with compute across datastreams (worth <1% today).
 - [ ] Add a window overlap option (simple: 50% overlap Hanning window, more optimal: 25% overlap Tukey window). Implement with an optional overlap line in input file (defaults to 0), and optional window function line in the input file (defaults to top hat). Would allow zero padding (by 50% overlap, half-top-hat; but that would then really want ability to drop channels before averaging).
