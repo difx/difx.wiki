@@ -125,6 +125,7 @@ modules_m is created with numSlots_m = controllers*2 entries (Mark6.cpp:96, 114-
 
 **Notes:** _(anyone: add what you find, with your name)_
 
+
 ---
 
 ### MARK6META-4: modInit accepts slot == numSlots_m and indexes modules_m out of range
@@ -156,10 +157,7 @@ The range check uses `slot > numSlots_m`, so slot == numSlots_m passes and modul
 
 **Same pattern at:** [`libraries/mark6meta/src/Mark6.cpp:228`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/mark6meta/src/Mark6.cpp#L228), [`libraries/mark6meta/src/Mark6.cpp:245`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/mark6meta/src/Mark6.cpp#L245)
 
-**Notes:** _(anyone: add what you find, with your name)_
-
-HR: Fixed in commit d345301ee
----
+**Notes:** HR: fixed in commit d345301ee
 
 ### MARK6META-5: Device enumeration aborts on the first non-Mark6 disk (break instead of continue)
 <!-- review:issue MARK6META-5 key=74d4e9cb5f09 unit=mark6meta -->
