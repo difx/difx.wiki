@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **autozoom**
 
-Branch **dev** @ [`16d4a4f844`](https://github.com/difx/difx/commit/16d4a4f84470f25e46f2b4b6203323a261920fce) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`06cf0e453a`](https://github.com/difx/difx/commit/06cf0e453ac3b59715f09cea43c5edccf41e82aa) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -37,7 +37,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [10](https://github.com/difx/difx/blob/16d4a4f84470f25e46f2b4b6203323a261920fce/utilities/autozoom/vex/MultiDict.py#L10) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
+| [10](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/utilities/autozoom/vex/MultiDict.py#L10) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -45,6 +45,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [69](https://github.com/difx/difx/blob/16d4a4f84470f25e46f2b4b6203323a261920fce/utilities/autozoom/vex/vex.py#L69) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
+| [69](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/utilities/autozoom/vex/vex.py#L69) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (3 syntax errors in file; Python 2?) |
 
 </details>
