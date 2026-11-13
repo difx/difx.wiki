@@ -3,7 +3,7 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`06cf0e453a`](https://github.com/difx/difx/commit/06cf0e453ac3b59715f09cea43c5edccf41e82aa) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`d1fb7d7856`](https://github.com/difx/difx/commit/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
@@ -18,7 +18,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [mark6meta](SA-libraries-mark6meta) | 6 |  |  | 7 | 105 |  | 25 | 137 |  | 1 |
 | [mark6sg](SA-libraries-mark6sg) | 10 | 2 | 2 | 72 |  | 18 | 57 | 149 |  |  |
 | [python](SA-libraries-python) |  | 46 | 1 |  |  |  |  | 1 |  |  |
-| [vdifio](SA-libraries-vdifio) | 40 | 10 | 1 | 226 | 10 | 2 | 101 | 340 |  |  |
+| [vdifio](SA-libraries-vdifio) | 40 | 10 | 1 | 220 | 10 | 3 | 77 | 311 | 1 | 30 |
 
 ## mpifxcorr
 
@@ -71,13 +71,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4439** findings in 38 components and script directories: 291 error, 1905 warning, 231 performance, 146 portability, 1866 style; 6 new and 243 fixed since 2026-11-12.
+**4410** findings in 38 components and script directories: 291 error, 1899 warning, 231 performance, 147 portability, 1842 style; 7 new and 273 fixed since 2026-11-12.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-13 | `06cf0e453a` | 4439 | 291 | 1905 | 6 | 243 |
+| 2026-11-13 | `d1fb7d7856` | 4410 | 291 | 1899 | 7 | 273 |
 | 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |

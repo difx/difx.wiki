@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › utilities › **pcalutils**
 
-Branch **dev** @ [`06cf0e453a`](https://github.com/difx/difx/commit/06cf0e453ac3b59715f09cea43c5edccf41e82aa) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`d1fb7d7856`](https://github.com/difx/difx/commit/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -37,7 +37,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [134](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/utilities/pcalutils/pcal2delay#L134) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
+| [134](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/utilities/pcalutils/pcal2delay#L134) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (16 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -45,6 +45,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [74](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/utilities/pcalutils/pccor.py#L74) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
+| [74](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/utilities/pcalutils/pccor.py#L74) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (7 syntax errors in file; Python 2?) |
 
 </details>

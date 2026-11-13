@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › applications › **difxcalc11**
 
-Branch **dev** @ [`06cf0e453a`](https://github.com/difx/difx/commit/06cf0e453ac3b59715f09cea43c5edccf41e82aa) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`d1fb7d7856`](https://github.com/difx/difx/commit/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | shellcheck | Total |
@@ -39,11 +39,11 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [20](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L20) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [20](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L20) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
-| [21](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L21) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [21](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L21) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
-| [22](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L22) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [22](https://github.com/difx/difx/blob/06cf0e453ac3b59715f09cea43c5edccf41e82aa/applications/difxcalc11/check_stations.sh#L22) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+| [20](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L20) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [20](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L20) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+| [21](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L21) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [21](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L21) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
+| [22](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L22) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [22](https://github.com/difx/difx/blob/d1fb7d7856c643cdc10d5fc29daf90e399a2c92b/applications/difxcalc11/check_stations.sh#L22) | 🔴 error | shellcheck | `SC2283` | Remove spaces around = to assign (or use \[ \] to compare, or quote '=' if literal). |
 
 </details>
