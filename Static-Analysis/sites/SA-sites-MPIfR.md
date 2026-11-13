@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › sites › **MPIfR**
 
-Branch **dev** @ [`5254f7aecc`](https://github.com/difx/difx/commit/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`68426bb600`](https://github.com/difx/difx/commit/68426bb600ed91b543dba7498e7e89e2c581c624) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | shellcheck | Total |
@@ -59,12 +59,12 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [119](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L119) | 🔴 error | ruff | `F821` | Undefined name `outputbandwidth` |
-| [211](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L211) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
-| [232](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L232) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
-| [233](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L233) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
-| [234](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L234) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
-| [235](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/autoBands.py#L235) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
+| [119](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L119) | 🔴 error | ruff | `F821` | Undefined name `outputbandwidth` |
+| [211](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L211) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
+| [232](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L232) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
+| [233](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L233) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
+| [234](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L234) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
+| [235](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/autoBands.py#L235) | 🔴 error | ruff | `F821` | Undefined name `reduce` |
 
 </details>
 
@@ -72,9 +72,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [92](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L92) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
-| [215](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L215) | 🔴 error | ruff | `F821` | Undefined name `tID` |
-| [217](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L217) | 🔴 error | ruff | `F821` | Undefined name `tID` |
+| [92](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L92) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
+| [215](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L215) | 🔴 error | ruff | `F821` | Undefined name `tID` |
+| [217](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/datacheckers/m5bcontinuitycheck.py#L217) | 🔴 error | ruff | `F821` | Undefined name `tID` |
 
 </details>
 
@@ -82,8 +82,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [58](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/alist2clock.py#L58) | 🔴 error | ruff | `F821` | Undefined name `comment` |
-| [60](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/alist2clock.py#L60) | 🔴 error | ruff | `F821` | Undefined name `comment` |
+| [58](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/alist2clock.py#L58) | 🔴 error | ruff | `F821` | Undefined name `comment` |
+| [60](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/alist2clock.py#L60) | 🔴 error | ruff | `F821` | Undefined name `comment` |
 
 </details>
 
@@ -91,8 +91,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [815](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/radioastron/raPatchClosedloop.py#L815) | 🔴 error | ruff | `F821` | Undefined name `poly` |
-| [817](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/radioastron/raPatchClosedloop.py#L817) | 🔴 error | ruff | `F821` | Undefined name `poly` |
+| [815](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/radioastron/raPatchClosedloop.py#L815) | 🔴 error | ruff | `F821` | Undefined name `poly` |
+| [817](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/radioastron/raPatchClosedloop.py#L817) | 🔴 error | ruff | `F821` | Undefined name `poly` |
 
 </details>
 
@@ -100,37 +100,37 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [90](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L90) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [91](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L91) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [115](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L115) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [116](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L116) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [117](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L117) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [118](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L118) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [119](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L119) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [120](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L120) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [130](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L130) | 🟠 warning | shellcheck | `SC2027` | The surrounding quotes actually unquote this. Remove or escape them. |
-| [138](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L138) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
-| [148](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L148) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [158](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L158) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
-| [165](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L165) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [167](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L167) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [172](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L172) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [173](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L173) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
-| [174](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk0 appears unused. Verify use (or export if used externally). |
-| [174](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk1 appears unused. Verify use (or export if used externally). |
-| [174](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk2 appears unused. Verify use (or export if used externally). |
-| [174](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk3 appears unused. Verify use (or export if used externally). |
-| [175](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk4 appears unused. Verify use (or export if used externally). |
-| [175](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk5 appears unused. Verify use (or export if used externally). |
-| [175](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk6 appears unused. Verify use (or export if used externally). |
-| [175](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk7 appears unused. Verify use (or export if used externally). |
-| [215](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
-| [220](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L220) | 🟠 warning | shellcheck | `SC2154` | n is referenced but not assigned. |
-| [227](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L227) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [230](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L230) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
-| [231](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L231) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [244](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L244) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
-| [290](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/hammer.sh#L290) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [90](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L90) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [91](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L91) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [115](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L115) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [116](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L116) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [117](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L117) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [118](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L118) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [119](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L119) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [120](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L120) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [130](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L130) | 🟠 warning | shellcheck | `SC2027` | The surrounding quotes actually unquote this. Remove or escape them. |
+| [138](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L138) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [148](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L148) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [158](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L158) | 🟠 warning | shellcheck | `SC2166` | Prefer \[ p \] &amp;&amp; \[ q \] as \[ p -a q \] is not well defined. |
+| [165](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L165) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [167](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L167) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [172](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L172) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [173](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L173) | 🟠 warning | shellcheck | `SC2124` | Assigning an array to a string! Assign as array, or use \* instead of @ to concatenate. |
+| [174](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk0 appears unused. Verify use (or export if used externally). |
+| [174](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk1 appears unused. Verify use (or export if used externally). |
+| [174](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk2 appears unused. Verify use (or export if used externally). |
+| [174](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L174) | 🟠 warning | shellcheck | `SC2034` | disk3 appears unused. Verify use (or export if used externally). |
+| [175](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk4 appears unused. Verify use (or export if used externally). |
+| [175](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk5 appears unused. Verify use (or export if used externally). |
+| [175](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk6 appears unused. Verify use (or export if used externally). |
+| [175](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L175) | 🟠 warning | shellcheck | `SC2034` | disk7 appears unused. Verify use (or export if used externally). |
+| [215](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L215) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
+| [220](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L220) | 🟠 warning | shellcheck | `SC2154` | n is referenced but not assigned. |
+| [227](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L227) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [230](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L230) | 🔴 error | shellcheck | `SC2068` | Double quote array expansions to avoid re-splitting elements. |
+| [231](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L231) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [244](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L244) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
+| [290](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/hammer.sh#L290) | 🟠 warning | shellcheck | `SC2064` | Use single quotes, otherwise this expands now rather than when signalled. |
 
 </details>
 
@@ -138,23 +138,23 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [1](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
-| [14](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L14) | 🟠 warning | shellcheck | `SC2207` | Prefer mapfile or read -a to split command output (or quote to avoid splitting). |
-| [15](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L15) | 🟠 warning | shellcheck | `SC2178` | Variable was used as an array but is now assigned a string. |
-| [15](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L15) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [16](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L16) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [20](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L20) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [22](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L22) | 🟠 warning | shellcheck | `SC2207` | Prefer mapfile or read -a to split command output (or quote to avoid splitting). |
-| [23](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L23) | 🟠 warning | shellcheck | `SC2178` | Variable was used as an array but is now assigned a string. |
-| [23](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L23) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [24](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L24) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [26](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L26) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [27](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L27) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
-| [33](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L33) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
-| [40](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L40) | 🟠 warning | shellcheck | `SC2092` | Remove backticks to avoid executing output (or use eval if intentional). |
-| [41](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L41) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [44](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L44) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
-| [45](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/hammer/m6condition.sh#L45) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
+| [1](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
+| [14](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L14) | 🟠 warning | shellcheck | `SC2207` | Prefer mapfile or read -a to split command output (or quote to avoid splitting). |
+| [15](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L15) | 🟠 warning | shellcheck | `SC2178` | Variable was used as an array but is now assigned a string. |
+| [15](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L15) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [16](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L16) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [20](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L20) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [22](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L22) | 🟠 warning | shellcheck | `SC2207` | Prefer mapfile or read -a to split command output (or quote to avoid splitting). |
+| [23](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L23) | 🟠 warning | shellcheck | `SC2178` | Variable was used as an array but is now assigned a string. |
+| [23](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L23) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [24](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L24) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [26](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L26) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [27](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L27) | 🟠 warning | shellcheck | `SC2128` | Expanding an array without an index only gives the first element. |
+| [33](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L33) | 🟠 warning | shellcheck | `SC2046` | Quote this to prevent word splitting. |
+| [40](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L40) | 🟠 warning | shellcheck | `SC2092` | Remove backticks to avoid executing output (or use eval if intentional). |
+| [41](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L41) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [44](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L44) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
+| [45](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/hammer/m6condition.sh#L45) | 🟠 warning | shellcheck | `SC2048` | Use "$@" (with quotes) to prevent whitespace problems. |
 
 </details>
 
@@ -162,8 +162,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [1](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/run.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
-| [1](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/run.sh#L1) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [1](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/run.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
+| [1](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/run.sh#L1) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
 
 </details>
 
@@ -171,8 +171,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [1](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/run_v6.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
-| [1](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/run_v6.sh#L1) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [1](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/run_v6.sh#L1) | 🔴 error | shellcheck | `SC2148` | Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive. |
+| [1](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/run_v6.sh#L1) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
 
 </details>
 
@@ -180,7 +180,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [234](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-eht/amon.py#L234) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
+| [234](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-eht/amon.py#L234) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -188,7 +188,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [80](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-eht/amon_lib/amon_lib.py#L80) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| [80](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-eht/amon_lib/amon_lib.py#L80) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -196,7 +196,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [229](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/amon.py#L229) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
+| [229](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/amon.py#L229) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (17 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -204,7 +204,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [80](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/AMON-gmva/amon_lib/amon_lib.py#L80) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| [80](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/AMON-gmva/amon_lib/amon_lib.py#L80) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -212,7 +212,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [99](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/GMVA/gmva_vlba_archive.py#L99) | 🔴 error | ruff | `F821` | Undefined name `raw_input` |
+| [99](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/GMVA/gmva_vlba_archive.py#L99) | 🔴 error | ruff | `F821` | Undefined name `raw_input` |
 
 </details>
 
@@ -220,7 +220,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [43](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/difxdb/importSlots/importSlots.py#L43) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
+| [43](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/difxdb/importSlots/importSlots.py#L43) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -228,7 +228,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [47](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/packHops.py#L47) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
+| [47](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/packHops.py#L47) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (8 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -236,7 +236,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [340](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5_scan_recovery.py#L340) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (4 syntax errors in file; Python 2?) |
+| [340](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5_scan_recovery.py#L340) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (4 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -244,7 +244,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [35](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mk5watchdog#L35) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (27 syntax errors in file; Python 2?) |
+| [35](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mk5watchdog#L35) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (27 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -252,7 +252,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [32](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark6/m6modinit/m6modinit.py#L32) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (26 syntax errors in file; Python 2?) |
+| [32](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark6/m6modinit/m6modinit.py#L32) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (26 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -260,7 +260,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [79](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/datacheckers/vdifcontinuitycheck.py#L79) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
+| [79](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/datacheckers/vdifcontinuitycheck.py#L79) | 🔴 error | ruff | `F821` | Undefined name `xrange` |
 
 </details>
 
@@ -268,7 +268,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [1009](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/oneoff/difx2difx.py#L1009) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (5 syntax errors in file; Python 2?) |
+| [1009](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/oneoff/difx2difx.py#L1009) | 🔴 error | ruff | `invalid-syntax` | Unexpected indentation (5 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -276,7 +276,7 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [13](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/vex/MultiDict.py#L13) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
+| [13](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/vex/MultiDict.py#L13) | 🔴 error | ruff | `invalid-syntax` | Unparenthesized tuple expression cannot be used here (4 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -284,14 +284,14 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [17](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L17) | 🟠 warning | shellcheck | `SC2034` | prog appears unused. Verify use (or export if used externally). |
-| [22](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L22) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
-| [28](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L28) | 🟠 warning | shellcheck | `SC3046` | In POSIX sh, 'source' in place of '.' is undefined. |
-| [40](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L40) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
-| [43](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L43) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
-| [47](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L47) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
-| [47](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L47) | 🟠 warning | shellcheck | `SC3004` | In POSIX sh, $".." is undefined. |
-| [64](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/mark5/mark5#L64) | 🟠 warning | shellcheck | `SC3004` | In POSIX sh, $".." is undefined. |
+| [17](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L17) | 🟠 warning | shellcheck | `SC2034` | prog appears unused. Verify use (or export if used externally). |
+| [22](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L22) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
+| [28](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L28) | 🟠 warning | shellcheck | `SC3046` | In POSIX sh, 'source' in place of '.' is undefined. |
+| [40](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L40) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
+| [43](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L43) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
+| [47](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L47) | 🟠 warning | shellcheck | `SC3037` | In POSIX sh, echo flags are undefined. |
+| [47](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L47) | 🟠 warning | shellcheck | `SC3004` | In POSIX sh, $".." is undefined. |
+| [64](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/mark5/mark5#L64) | 🟠 warning | shellcheck | `SC3004` | In POSIX sh, $".." is undefined. |
 
 </details>
 
@@ -299,9 +299,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
-| [50](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit.sh#L50) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [54](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit.sh#L54) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [28](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
+| [50](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit.sh#L50) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [54](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit.sh#L54) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
 
 </details>
 
@@ -309,9 +309,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfitSt.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
-| [55](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfitSt.sh#L55) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [59](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfitSt.sh#L59) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [28](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfitSt.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
+| [55](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfitSt.sh#L55) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [59](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfitSt.sh#L59) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
 
 </details>
 
@@ -319,9 +319,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [28](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit_auto.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
-| [50](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit_auto.sh#L50) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
-| [54](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/hops/parFourfit_auto.sh#L54) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [28](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit_auto.sh#L28) | 🟠 warning | shellcheck | `SC2045` | Iterating over ls output is fragile. Use globs. |
+| [50](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit_auto.sh#L50) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
+| [54](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/hops/parFourfit_auto.sh#L54) | 🟠 warning | shellcheck | `SC2155` | Declare and assign separately to avoid masking return values. |
 
 </details>
 
@@ -329,9 +329,9 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [52](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L52) | 🟠 warning | shellcheck | `SC2034` | partition appears unused. Verify use (or export if used externally). |
-| [91](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L91) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
-| [99](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L99) | 🟠 warning | shellcheck | `SC2034` | totalnodecount appears unused. Verify use (or export if used externally). |
+| [52](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L52) | 🟠 warning | shellcheck | `SC2034` | partition appears unused. Verify use (or export if used externally). |
+| [91](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L91) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [99](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxjobslurm/difxjobslurm#L99) | 🟠 warning | shellcheck | `SC2034` | totalnodecount appears unused. Verify use (or export if used externally). |
 
 </details>
 
@@ -339,8 +339,8 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [50](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxslurm/difxslurm#L50) | 🟠 warning | shellcheck | `SC2034` | partition appears unused. Verify use (or export if used externally). |
-| [56](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxslurm/difxslurm#L56) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
+| [50](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxslurm/difxslurm#L50) | 🟠 warning | shellcheck | `SC2034` | partition appears unused. Verify use (or export if used externally). |
+| [56](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxslurm/difxslurm#L56) | 🟠 warning | shellcheck | `SC2164` | Use 'cd ... \|\| exit' or 'cd ... \|\| return' in case cd fails. |
 
 </details>
 
@@ -348,6 +348,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [6](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/sites/MPIfR/misc/difxjobslurm/difxjobslurm_stage2.sh#L6) | 🟠 warning | shellcheck | `SC2034` | argextension appears unused. Verify use (or export if used externally). |
+| [6](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/sites/MPIfR/misc/difxjobslurm/difxjobslurm_stage2.sh#L6) | 🟠 warning | shellcheck | `SC2034` | argextension appears unused. Verify use (or export if used externally). |
 
 </details>

@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › libraries › **python**
 
-Branch **dev** @ [`5254f7aecc`](https://github.com/difx/difx/commit/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8) (2026-11-12), analysed 2026-11-13.  
+Branch **dev** @ [`68426bb600`](https://github.com/difx/difx/commit/68426bb600ed91b543dba7498e7e89e2c581c624) (2026-11-13), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | Total |
@@ -37,6 +37,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [56](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/libraries/python/difxdb/business/passaction.py#L56) | 🔴 error | ruff | `F821` | Undefined name `passName` |
+| [56](https://github.com/difx/difx/blob/68426bb600ed91b543dba7498e7e89e2c581c624/libraries/python/difxdb/business/passaction.py#L56) | 🔴 error | ruff | `F821` | Undefined name `passName` |
 
 </details>
