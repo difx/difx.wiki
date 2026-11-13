@@ -3,7 +3,7 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`68426bb600`](https://github.com/difx/difx/commit/68426bb600ed91b543dba7498e7e89e2c581c624) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`16d4a4f844`](https://github.com/difx/difx/commit/16d4a4f84470f25e46f2b4b6203323a261920fce) (2026-11-12), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
@@ -65,19 +65,19 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 | [ASKAP](SA-sites-ASKAP) |  | 32 | 12 | 18 |  |  |  | 30 |  |  |
 | [Haystack](SA-sites-Haystack) |  | 18 | 7 | 132 |  |  |  | 139 |  |  |
 | [MPIfR](SA-sites-MPIfR) |  | 67 | 30 | 71 |  |  |  | 101 |  |  |
-| [NRAO](SA-sites-NRAO) |  | 34 | 28 |  |  |  |  | 28 |  |  |
+| [NRAO](SA-sites-NRAO) |  | 31 | 26 |  |  |  |  | 26 |  | 2 |
 | [SHAO](SA-sites-SHAO) |  | 1 | 5 |  |  |  |  | 5 |  |  |
 | [USNO](SA-sites-USNO) |  | 3 | 2 |  |  |  |  | 2 |  |  |
 
 ## All components
 
-**4459** findings in 38 components and script directories: 311 error, 1905 warning, 231 performance, 146 portability, 1866 style; 6 new and 223 fixed since 2026-11-12.
+**4457** findings in 38 components and script directories: 309 error, 1905 warning, 231 performance, 146 portability, 1866 style; 6 new and 225 fixed since 2026-11-12.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-13 | `68426bb600` | 4459 | 311 | 1905 | 6 | 223 |
+| 2026-11-13 | `16d4a4f844` | 4457 | 309 | 1905 | 6 | 225 |
 | 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |
