@@ -3,7 +3,7 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`f2abbe220a`](https://github.com/difx/difx/commit/f2abbe220a709ea9eacb5ccc4c620f6715105d64) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`5254f7aecc`](https://github.com/difx/difx/commit/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8) (2026-11-12), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
@@ -32,7 +32,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [calc](SA-applications-calc) |  | 1 |  |  |  |  |  |  |  |  |
 | [datasim](SA-applications-datasim) | 5 | 2 | 9 | 65 | 13 |  | 48 | 135 |  |  |
-| [difx2fits](SA-applications-difx2fits) | 29 | 7 |  | 105 | 5 |  | 77 | 187 |  | 92 |
+| [difx2fits](SA-applications-difx2fits) | 29 | 7 |  | 90 | 5 |  | 63 | 158 |  | 121 |
 | [difx2mark4](SA-applications-difx2mark4) |  | 1 | 1 |  |  |  |  | 1 |  |  |
 | [difxcalc11](SA-applications-difxcalc11) |  | 1 | 3 | 3 |  |  |  | 6 |  |  |
 | [espresso](SA-applications-espresso) |  | 25 |  |  |  |  | 1 | 1 |  |  |
@@ -71,13 +71,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 ## All components
 
-**4561** findings in 38 components and script directories: 311 error, 1987 warning, 227 performance, 146 portability, 1890 style; 0 new and 115 fixed since 2026-11-12.
+**4532** findings in 38 components and script directories: 311 error, 1972 warning, 227 performance, 146 portability, 1876 style; 0 new and 144 fixed since 2026-11-12.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
-| 2026-11-13 | `f2abbe220a` | 4561 | 311 | 1987 | 0 | 115 |
+| 2026-11-13 | `5254f7aecc` | 4532 | 311 | 1972 | 0 | 144 |
 | 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |

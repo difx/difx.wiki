@@ -3,7 +3,7 @@
 
 [Static Analysis](Static-Analysis) › libraries › **difxmessage**
 
-Branch **dev** @ [`f2abbe220a`](https://github.com/difx/difx/commit/f2abbe220a709ea9eacb5ccc4c620f6715105d64) (2026-11-13), analysed 2026-11-13.  
+Branch **dev** @ [`5254f7aecc`](https://github.com/difx/difx/commit/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8) (2026-11-12), analysed 2026-11-13.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
@@ -37,6 +37,6 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [30](https://github.com/difx/difx/blob/f2abbe220a709ea9eacb5ccc4c620f6715105d64/libraries/difxmessage/utils/drivemon#L30) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (73 syntax errors in file; Python 2?) |
+| [30](https://github.com/difx/difx/blob/5254f7aecc1c99e9c69c15a26831a47d8c34e4e8/libraries/difxmessage/utils/drivemon#L30) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (73 syntax errors in file; Python 2?) |
 
 </details>
