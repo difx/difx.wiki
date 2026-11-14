@@ -47,7 +47,7 @@ The loop condition is `module->nscans` (a constant non-zero count) instead of `s
 
 **Suggested fix:** for (scan = 0; scan < module->nscans; scan++)
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
@@ -71,7 +71,7 @@ The loop condition is `module->nscans` (a constant non-zero count) instead of `s
 
 **Suggested fix:** memset(msgs, 0, nitems * sizeof(struct mmsghdr)); and check msgs/iovecs for NULL
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
@@ -105,7 +105,7 @@ The loop condition is `module->nscans` (a constant non-zero count) instead of `s
 
 **Suggested fix:** Swap lines 498 and 499 so wb_size = maxBlockSize is assigned after maxBlockSize is set; move the packetSize/maxBlockSize validation before the malloc.
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
@@ -140,7 +140,7 @@ The newly opened file is `m6g->mk6Files + startFile + i`, but the initial block 
 
 **Suggested fix:** Mark6FileReadBlock(m6g->mk6Files + startFile + i, s);
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
