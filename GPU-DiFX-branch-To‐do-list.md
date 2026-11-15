@@ -31,6 +31,9 @@ the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.
   results at a current commit. The cluster numbers in `tests/FakeData/BENCHMARKS.md` are
   raw 20 s wall times from the sbatch scripts, not T5 - T1, so either measure T5 - T1 there
   too or give them their own clearly labelled rows.
+- Add the first real-data result (ASKAP CODIF, `tests/ASKAP`): 10 s of 46-antenna 1-bit data in
+  4.3 s on one A100 (2.3x real time), detail in `tests/FakeData/BENCHMARKS.md`, section "Real
+  data". Wait until the CPU leg below is settled before quoting a speed-up.
 
 ## Pending measurements (cluster)
 
@@ -40,6 +43,11 @@ ADACS checkout, or bring site-neutral versions across first).
   Compare µs/call for `gpu_resultsrotatorMultiply` and `gpu_fuse_xmac_and_average`, and NVTX `host_finalize`.
 - A 20 s wall-time run at the current commit (`benchprof-profile-nonsys-20s.sbatch`,
   `--cpus-per-task=5`). The published A100 figure (24.5 s) predates the last two speed-ups.
+- ASKAP real-data CPU leg (`tests/ASKAP/askap-tests-ozstar.sbatch`, which is in gpudifx). The
+  CPU job (46 DataStreams plus NTHREAD Core threads) was oversubscribed in every configuration
+  tried, and its repeats spread by up to 60% (15-30 s per 10 s of data), so the speed-up is
+  4-7x depending on the run. Try two Core processes of 16-20 threads, one per socket (needs an
+  option for the number of Cores in `run-askap.sh`).
 
 ## Merge follow-ups (detail: `mpifxcorr/GPU_MERGE_NOTES.md` section 7)
 
@@ -82,6 +90,12 @@ ADACS checkout, or bring site-neutral versions across first).
       `DIFX_BUILDDIR` (default outside the source tree) and a warning on in-tree builds;
       one component failing (e.g. a test program) should not stop that component's library
       from installing; `--noconf` should refuse components that have never been configured.
+- [ ] difxlog can record nothing without any error: if another process holds the message port,
+      its socket fails to open and it waits forever. On OzSTAR every ASKAP test log was empty.
+      `tests/ASKAP/run-askap.sh` now sends to 127.0.0.1 on a free port and reports an empty log
+      (`a20cbddd9`); do the same in `tests/Synthetic/run-local.sh` and `gen-sbatch.sh`
+      (`hostname -i` plus the setup script's port), and make difxlog exit with an error when
+      `difxMessageReceiveOpen` fails (a dev fix).
 - [ ] Continuous integration: a self-hosted runner on the GPU desktop running
       `tests/Synthetic/run-local.sh` (correctness) and `run-bench.sh` (benchmark ledger).
 - [ ] Widen the test matrix beyond CPU vs GPU per scenario: (a) 1 thread vs N threads per
@@ -97,6 +111,9 @@ ADACS checkout, or bring site-neutral versions across first).
 - [ ] Phase cal on LSB, DSB and VGOS-flipped bands: the GPU refuses it (`NOT_SUPPORTED`) until the
       pcal phase convention on decode-time-transformed bands has been checked against the CPU.
 - [ ] `SYMMETRIC_8_BIT_VDIF` is ignored by the GPU decoder.
+- [ ] Optional bit-identical VDIF 4- and 8-bit decoding. The GPU values differ from mark5access by
+      up to 1 ulp (`mpifxcorr/src/test/gpudecode_test.cu` allows that, agreed 2026-11-13). Exact
+      would need IEEE division for 4-bit and a lookup table built as mark5access builds it for 8-bit.
 - [ ] Multiple phase centres and pulsar binning: unsupported on the GPU without warning. Add a
       `NOT_SUPPORTED` guard at startup, then implement.
 - [ ] STA dumps when autocorrelations move into the XMAC: refuse explicitly (decided 2026-08-28).
@@ -105,19 +122,25 @@ ADACS checkout, or bring site-neutral versions across first).
 ## CODIF follow-ups
 
 GPU CODIF decoding landed in `e2e1e58ab` (1/2/4/8/16-bit, decoded as mark5access does).
-- [ ] Next: 4-bit CODIF, CPU vs GPU, with Synthetic test data; then the other bit depths. Test data
-      needs generateVDIF's CODIF writer fixed (2-bit `-codif` bug; 1- and 4-bit packers).
+- 4-bit CODIF is tested CPU vs GPU on real data (ASKAP FRB 20240310, `tests/ASKAP/askap0407-lsb-4bit`,
+  `5f2704ef5`), and every bit depth is checked against mark5access by `gpudecode_test`.
+- [ ] Synthetic CODIF test data at every bit depth, CPU vs GPU. Needs generateVDIF's CODIF writer
+      fixed (2-bit `-codif` bug; 1- and 4-bit packers).
 - [ ] CODIF channel counts that are not a power of 2. mark5access's odd-channel CODIF decoders
       assumed VDIF-style padding (CODIF packs channels densely), so the CPU reference is wrong there;
       the GPU already decodes densely. Expected to come from Chris's `cjp_vdif_testing` branch
       (`410bd6e69`, with `523facf99` for VDIF channel counts) once it reaches dev; not urgent.
+      Then add odd channel counts to `gpudecode_test`, whose three KNOWN cases (CODIF complex
+      1-bit 1/2 channels, real 16-bit 2 channels) are mark5access bugs fixed on that branch.
 - [ ] Get a definitive CODIF standard document. There is none published, only informal documents,
       so "what mark5access does" is the only reference today.
 - [ ] The header's `representation` field (offset binary or two's complement) is ignored by
       mark5access and by the GPU. Decide whether to read it, and check whether multi-bit CODIF is
       recorded as two's complement shifted by half a step (decoded without the half step, it would
       give a half-step DC offset, mostly in channel 0). 1- and 2-bit CODIF is symmetric about zero
-      in every known implementation.
+      in every known implementation. ASKAP 4-bit CODIF (CRAFTConverter) is plain two's complement
+      centred on zero, as mark5access decodes it: values k and -k occur equally often in the 0407
+      data, so there is no half-step offset there.
 
 ## Sideband follow-ups
 
