@@ -57,7 +57,7 @@ The roll-over test uses `frame>frameperperiod` instead of `>=`. An increment tha
 
 **Suggested fix:** Use `if (frame>=frameperperiod)` and scale the seconds change by header->period (`header->seconds += secinc*period`), in both branches.
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** _(ChrisPhillips: Fixed)_
 
 ---
 
