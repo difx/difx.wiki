@@ -3,81 +3,83 @@
 
 Results of the [static-analysis suite](https://github.com/difx/difx/tree/dev/static-analysis) (compiler, clang-tidy, cppcheck, ruff, shellcheck, typos) over the DiFX components built by `install-difx`, plus the Python and shell scripts of the other directories. Generated automatically; do not edit by hand.
 
-Branch **dev** @ [`957e9e6f39`](https://github.com/difx/difx/commit/957e9e6f390c2ae4c1801d6015c4b28b09202650) (2026-11-10), analysed 2026-11-11.  
+Branch **dev** @ [`afdae26912`](https://github.com/difx/difx/commit/afdae26912756b06a6640c74a148abcf298c3d85) (2026-11-16), analysed 2026-11-17.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 ## Libraries
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-13 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [codifio](SA-libraries-codifio) | 10 | 1 |  | 46 |  |  | 71 | 117 |  |  |
-| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 55 | 2 | 1 | 24 | 83 | 1 | 88 |
-| [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 4 | 6 |  |  | 27 | 37 |  |  |
-| [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 39 | 57 |  |  |
-| [mark5access](SA-libraries-mark5access) | 38 | 13 | 4 | 418 | 12 | 28 | 137 | 599 | 8 |  |
-| [mark6meta](SA-libraries-mark6meta) | 6 |  |  | 7 | 105 | 1 | 25 | 138 | 138 |  |
-| [mark6sg](SA-libraries-mark6sg) | 10 | 2 | 2 | 72 |  | 18 | 57 | 149 | 149 |  |
+| [codifio](SA-libraries-codifio) | 10 | 1 |  | 41 |  |  | 69 | 110 | 5 | 10 |
+| [difxio](SA-libraries-difxio) | 51 | 1 | 1 | 51 | 2 | 1 | 23 | 78 |  |  |
+| [difxmessage](SA-libraries-difxmessage) | 20 | 13 | 1 |  |  |  |  | 1 |  |  |
+| [dirlist](SA-libraries-dirlist) | 17 | 1 | 1 | 11 | 6 |  | 28 | 46 |  |  |
+| [mark5access](SA-libraries-mark5access) | 35 | 13 | 4 | 332 | 10 | 28 | 127 | 501 |  |  |
+| [mark6meta](SA-libraries-mark6meta) | 6 |  |  | 7 | 105 |  | 25 | 137 |  |  |
+| [mark6sg](SA-libraries-mark6sg) | 10 | 2 | 2 | 72 |  | 18 | 57 | 149 |  |  |
 | [python](SA-libraries-python) |  | 46 | 1 |  |  |  |  | 1 |  |  |
-| [vdifio](SA-libraries-vdifio) | 40 | 10 | 2 | 273 | 9 | 2 | 141 | 427 | 18 | 6 |
+| [vdifio](SA-libraries-vdifio) | 40 | 10 | 1 | 220 | 10 | 3 | 77 | 311 |  |  |
 
 ## mpifxcorr
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-13 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [mpifxcorr](SA-mpifxcorr) | 29 | 7 | 9 | 442 | 53 | 3 | 440 | 947 | 40 | 1 |
+| [mpifxcorr](SA-mpifxcorr) | 29 | 7 | 9 | 439 | 53 | 3 | 441 | 945 |  |  |
 
 ## Applications
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-13 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [calc](SA-applications-calc) |  | 1 |  |  |  |  |  |  |  |  |
-| [datasim](SA-applications-datasim) | 5 | 2 | 9 | 65 | 13 |  | 48 | 135 | 110 |  |
-| [difx2fits](SA-applications-difx2fits) | 29 | 7 | 2 | 149 | 5 | 1 | 122 | 279 |  |  |
+| [datasim](SA-applications-datasim) | 5 | 2 | 9 | 65 | 13 |  | 48 | 135 |  |  |
+| [difx2fits](SA-applications-difx2fits) | 29 | 7 |  | 90 | 5 |  | 63 | 158 |  |  |
 | [difx2mark4](SA-applications-difx2mark4) |  | 1 | 1 |  |  |  |  | 1 |  |  |
 | [difxcalc11](SA-applications-difxcalc11) |  | 1 | 3 | 3 |  |  |  | 6 |  |  |
-| [espresso](SA-applications-espresso) |  | 26 | 9 |  |  |  | 5 | 14 |  |  |
-| [guiServer](SA-applications-guiServer) |  | 26 | 13 |  |  |  |  | 13 |  |  |
-| [m6support](SA-applications-m6support) | 11 | 10 | 2 | 191 |  | 94 | 158 | 445 | 393 |  |
+| [espresso](SA-applications-espresso) |  | 25 |  |  |  |  | 1 | 1 |  |  |
+| [m6support](SA-applications-m6support) | 11 | 10 | 2 | 191 |  | 94 | 158 | 445 |  |  |
 | [mk5daemon](SA-applications-mk5daemon) |  | 11 | 3 |  |  |  |  | 3 |  |  |
 | [polconvert](SA-applications-polconvert) |  | 22 | 145 | 66 |  |  |  | 211 |  |  |
 | [pydifx](SA-applications-pydifx) |  | 33 | 21 |  |  |  |  | 21 |  |  |
-| [vex2difx](SA-applications-vex2difx) | 47 | 6 |  | 83 | 21 |  | 700 | 804 |  |  |
+| [vex2difx](SA-applications-vex2difx) | 47 | 7 |  | 84 | 27 |  | 700 | 811 |  |  |
 
 ## Utilities
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-13 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [autozoom](SA-utilities-autozoom) |  | 6 | 2 |  |  |  |  | 2 |  |  |
 | [bench](SA-utilities-bench) |  | 2 | 2 |  |  |  |  | 2 |  |  |
 | [datagen5b](SA-utilities-datagen5b) |  | 2 | 2 |  |  |  |  | 2 |  |  |
 | [difxdb](SA-utilities-difxdb) |  | 13 | 1 |  |  |  |  | 1 |  |  |
 | [filemanip](SA-utilities-filemanip) |  | 7 | 6 |  |  |  |  | 6 |  |  |
-| [misc](SA-utilities-misc) | 1 | 12 | 2 | 1 |  |  | 25 | 28 |  |  |
+| [misc](SA-utilities-misc) | 1 | 12 | 2 |  |  |  | 9 | 11 | 4 | 21 |
 | [pcalutils](SA-utilities-pcalutils) |  | 2 | 2 |  |  |  |  | 2 |  |  |
 | [pulsar](SA-utilities-pulsar) |  | 2 | 1 |  |  |  |  | 1 |  |  |
 | [vdifsim](SA-utilities-vdifsim) |  | 2 |  |  |  |  |  |  |  |  |
 | [vex2ovex](SA-utilities-vex2ovex) |  | 1 | 1 |  |  |  |  | 1 |  |  |
-| [vis2screen](SA-utilities-vis2screen) |  | 20 | 4 |  |  |  |  | 4 |  |  |
+| [vis2screen](SA-utilities-vis2screen) |  | 21 | 4 |  |  |  |  | 4 |  |  |
 
 ## Sites
 
-| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-10 | Fixed |
+| Component | C/C++ | Scripts | 🔴 Error | 🟠 Warning | 🔵 Perf. | 🟣 Port. | ⚪ Style | Total | New since 2026-11-13 | Fixed |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [ASKAP](SA-sites-ASKAP) |  | 32 | 12 | 18 |  |  |  | 30 |  |  |
 | [Haystack](SA-sites-Haystack) |  | 18 | 7 | 132 |  |  |  | 139 |  |  |
-| [MPIfR](SA-sites-MPIfR) |  | 66 | 30 | 71 |  |  |  | 101 |  |  |
-| [NRAO](SA-sites-NRAO) |  | 28 | 28 |  |  |  |  | 28 |  |  |
+| [MPIfR](SA-sites-MPIfR) |  | 67 | 30 | 71 |  |  |  | 101 |  |  |
+| [NRAO](SA-sites-NRAO) |  | 13 | 8 |  |  |  |  | 8 |  |  |
 | [SHAO](SA-sites-SHAO) |  | 1 | 5 |  |  |  |  | 5 |  |  |
 | [USNO](SA-sites-USNO) |  | 3 | 2 |  |  |  |  | 2 |  |  |
 
 ## All components
 
-**4841** findings in 39 components and script directories: 339 error, 2109 warning, 226 performance, 148 portability, 2019 style; 857 new and 95 fixed since 2026-11-10.
+**4388** findings in 38 components and script directories: 291 error, 1893 warning, 231 performance, 147 portability, 1826 style; 9 new and 31 fixed since 2026-11-13.
 
 ## Trend
 
 | Date | Commit | Total | 🔴 Error | 🟠 Warning | New | Fixed |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-11-17 | `afdae26912` | 4388 | 291 | 1893 | 9 | 31 |
+| 2026-11-13 | `d1fb7d7856` | 4410 | 291 | 1899 | 7 | 273 |
+| 2026-11-12 | `561046c57d` | 4676 | 313 | 2051 | 12 | 164 |
 | 2026-11-11 | `957e9e6f39` | 4841 | 339 | 2109 | 857 | 95 |
 | 2026-11-10 | `31a3fae5fe` | 4079 | 335 | 1846 | 42 | 150 |
 | 2026-11-07 | `0cb4ab6f64` | 4187 | 335 | 1880 | 18 | 125 |
