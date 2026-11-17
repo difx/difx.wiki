@@ -53,6 +53,5 @@
 * [Google Groups Page (Archived)](https://groups.google.com/forum/#!forum/difx-users)
 * [Users' Mailing List](https://listmgr.nrao.edu/mailman/listinfo/difx-users)
 * [Developers' Mailing List](https://listmgr.nrao.edu/mailman/listinfo/difx-developers)
-* [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
 * [Archived Wiki Pages](archived-pages)

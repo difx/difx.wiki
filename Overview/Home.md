@@ -15,7 +15,6 @@ If anything is weird about this wiki, [email Mars](mailto:m.buttfield-addison@ut
 * [(Archived) Google Groups Page](https://groups.google.com/forum/#!forum/difx-users)
 * [Users' Mailing List Sign-Up](https://listmgr.nrao.edu/mailman/listinfo/difx-users)
 * [Developers' Mailing List Sign-Up](https://listmgr.nrao.edu/mailman/listinfo/difx-developers)
-* [Generated Docs (Haystack)](http://www.haystack.mit.edu/tech/vlbi/difx/index.html)
 * [Initial Code from 10th September 2008 (tarball.tgz))](https://github.com/difx/difx/wiki/media/difx_lofar.20080910.tgz)
 
 ### Core Programs in DiFX
@@ -28,8 +27,6 @@ If anything is weird about this wiki, [email Mars](mailto:m.buttfield-addison@ut
 | [`difx2mark4`](difx2mark4) | Takes the output of `mpifxcorr` and generates Mark4 format files |
 | [`difx2profile`](difx2profile) | Takes the output of `mpifxcorr` and averages data of all antennas over the entire time, in preparation of `profile2binconfig.py`. Related to pulsar processing |
 | [`difxcalc`](difxcalc) | Takes `.calc` file made by `vex2difx` and calculates delay model (`.im`) file using built-in CALC 11 model |
-| [`calcif2`](calcif2) | Wrapper for `difxcalc` or `CalcServer`. Being phased out along with `CalcServer` in favor of `difxcalc` |
-| [`CalcServer`](calcserver) | A service that makes calls to the CALC program (Calc9) upon request by an RPC call, easiest started with `startCalcServer` |
 
 For a full list of sub-programs and utilities, see [/difx-programs](difx-programs).
 
