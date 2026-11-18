@@ -3,7 +3,7 @@
 
 [Static Analysis](Static Analysis) › utilities › **misc**
 
-Branch **dev** @ [`afdae26912`](https://github.com/difx/difx/commit/afdae26912756b06a6640c74a148abcf298c3d85) (2026-11-16), analysed 2026-11-17.  
+Branch **dev** @ [`b09575ceff`](https://github.com/difx/difx/commit/b09575ceffb7fd87fcc6c93cd35fced729a488a2) (2026-11-17), analysed 2026-11-18.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | compiler | clang-tidy | cppcheck | ruff | shellcheck | typos | Total |
@@ -14,44 +14,13 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 1 compiled files, 1 C/C++ sources and headers, 11 Python and 1 shell scripts, 41 tracked files analysed.
 
-## New since 2026-11-13 (4)
+## New since 2026-11-17 (0)
 
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| utilities/misc/m5fb_makeheader.c | [249](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L249) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| utilities/misc/m5fb_makeheader.c | [257](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L257) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| utilities/misc/m5fb_makeheader.c | [265](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L265) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| utilities/misc/m5fb_makeheader.c | [273](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L273) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
+None.
 
-## Fixed since 2026-11-13 (21)
+## Fixed since 2026-11-17 (0)
 
-<details><summary>Show fixed findings</summary>
-
-| File | Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|---|
-| utilities/misc/addMark5b.pl | [37](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/addMark5b.pl#L37) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
-| utilities/misc/addVDIF.pl | [46](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/addVDIF.pl#L46) | ⚪ style | typos | `typo` | `argments` should be `arguments` |
-| utilities/misc/clockshift.py | [18](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/clockshift.py#L18) | ⚪ style | typos | `typo` | `asssumed` should be `assumed` |
-| utilities/misc/geteop.pl | [162](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/geteop.pl#L162) | ⚪ style | typos | `typo` | `reformated` should be `reformatted` |
-| utilities/misc/m5fb_makeheader.c | [20](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L20) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'message' can be declared as pointer to const |
-| utilities/misc/m5fb_makeheader.c | [184](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L184) | ⚪ style | cppcheck | `constVariablePointer` | Variable 'ostype' can be declared as pointer to const |
-| utilities/misc/m5fb_makeheader.c | [238](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L238) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'string' can be declared as pointer to const |
-| utilities/misc/m6modinit.py | [82](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m6modinit.py#L82) | ⚪ style | typos | `typo` | `LENGHT` should be `LENGTH` |
-| utilities/misc/m6modinit.py | [221](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m6modinit.py#L221) | ⚪ style | typos | `typo` | `partions` should be `partitions, portions` |
-| utilities/misc/pcList.pl | [147](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L147) | ⚪ style | typos | `typo` | `exluded` should be `excluded, exuded` |
-| utilities/misc/pcList.pl | [288](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L288) | ⚪ style | typos | `typo` | `remeber` should be `remember` |
-| utilities/misc/pcList.pl | [501](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L501) | ⚪ style | typos | `typo` | `defintion` should be `definition` |
-| utilities/misc/pcList.pl | [688](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L688) | ⚪ style | typos | `typo` | `sceen` should be `scene, seen, screen, scheme` |
-| utilities/misc/startcorr.pl | [109](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/startcorr.pl#L109) | ⚪ style | typos | `typo` | `Exeriment` should be `Experiment` |
-| utilities/misc/startcorr.pl | [290](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/startcorr.pl#L290) | ⚪ style | typos | `typo` | `reponse` should be `response` |
-| utilities/misc/updateRate.pl | [16](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/updateRate.pl#L16) | ⚪ style | typos | `typo` | `argment` should be `argument` |
-| utilities/misc/update_eop | [6](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/update_eop#L6) | 🟠 warning | shellcheck | `SC2034` | COMMAND appears unused. Verify use (or export if used externally). |
-| utilities/misc/updateclocks.pl | [19](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/updateclocks.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
-| utilities/misc/vex2setup.pl | [274](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/vex2setup.pl#L274) | ⚪ style | typos | `typo` | `assiming` should be `assuming` |
-| utilities/misc/vex2setup.pl | [513](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `Speficy` should be `Specify` |
-| utilities/misc/vex2setup.pl | [515](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/vex2setup.pl#L515) | ⚪ style | typos | `typo` | `Specift` should be `Specify` |
-
-</details>
+None.
 
 ## By check
 
@@ -71,7 +40,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [21](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
+| [21](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/filterbankprep.py#L21) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (15 syntax errors in file; Python 2?) |
 
 </details>
 
@@ -79,18 +48,18 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [131](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
+| [131](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/summarizePolconvertLogs.py#L131) | 🔴 error | ruff | `invalid-syntax` | unindent does not match any outer indentation level (15 syntax errors in file; Python 2?) |
 
 </details>
 
-<details><summary><code>utilities/misc/m5fb_makeheader.c</code> — 4 style, 4 new</summary>
+<details><summary><code>utilities/misc/m5fb_makeheader.c</code> — 4 style</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [249](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L249) 🆕 | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| [257](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L257) 🆕 | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| [265](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L265) 🆕 | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
-| [273](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/m5fb_makeheader.c#L273) 🆕 | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
+| [249](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/m5fb_makeheader.c#L249) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
+| [257](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/m5fb_makeheader.c#L257) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
+| [265](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/m5fb_makeheader.c#L265) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
+| [273](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/m5fb_makeheader.c#L273) | ⚪ style | cppcheck | `constParameterPointer` | Parameter 'name' can be declared as pointer to const |
 
 </details>
 
@@ -98,9 +67,9 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [93](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
-| [93](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
-| [689](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/pcList.pl#L689) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [93](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [93](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/pcList.pl#L93) | ⚪ style | typos | `typo` | `recor` should be `record` |
+| [689](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/pcList.pl#L689) | ⚪ style | typos | `typo` | `recor` should be `record` |
 
 </details>
 
@@ -108,7 +77,7 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [19](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/updateDelay.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
+| [19](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/updateDelay.pl#L19) | ⚪ style | typos | `typo` | `argment` should be `argument` |
 
 </details>
 
@@ -116,6 +85,6 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [513](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
+| [513](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/utilities/misc/vex2setup.pl#L513) | ⚪ style | typos | `typo` | `multipe` should be `multiple` |
 
 </details>

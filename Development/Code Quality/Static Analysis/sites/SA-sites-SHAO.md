@@ -3,7 +3,7 @@
 
 [Static Analysis](Static Analysis) › sites › **SHAO**
 
-Branch **dev** @ [`afdae26912`](https://github.com/difx/difx/commit/afdae26912756b06a6640c74a148abcf298c3d85) (2026-11-16), analysed 2026-11-17.  
+Branch **dev** @ [`b09575ceff`](https://github.com/difx/difx/commit/b09575ceffb7fd87fcc6c93cd35fced729a488a2) (2026-11-17), analysed 2026-11-18.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | shellcheck | Total |
@@ -13,11 +13,11 @@ Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version
 
 Scripts only (not built by `install-difx`): 0 Python and 1 shell scripts.
 
-## New since 2026-11-13 (0)
+## New since 2026-11-17 (0)
 
 None.
 
-## Fixed since 2026-11-13 (0)
+## Fixed since 2026-11-17 (0)
 
 None.
 
@@ -41,10 +41,10 @@ None.
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [51](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L51) | 🔴 error | shellcheck | `SC1073` | Couldn't parse this arithmetic for condition. Fix to allow more checks. |
-| [52](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L52) | 🔴 error | shellcheck | `SC1061` | Couldn't find 'done' for this 'do'. |
-| [53](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1036` | '(' is invalid here. Did you forget to escape it? |
-| [53](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1062` | Expected 'done' matching previously mentioned 'do'. |
-| [53](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1072` | Expected 'done'. Fix any mentioned problems and try again. |
+| [51](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L51) | 🔴 error | shellcheck | `SC1073` | Couldn't parse this arithmetic for condition. Fix to allow more checks. |
+| [52](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L52) | 🔴 error | shellcheck | `SC1061` | Couldn't find 'done' for this 'do'. |
+| [53](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1036` | '(' is invalid here. Did you forget to escape it? |
+| [53](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1062` | Expected 'done' matching previously mentioned 'do'. |
+| [53](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/SHAO/mark6/scripts/shao_mark6_mount.sh#L53) | 🔴 error | shellcheck | `SC1072` | Expected 'done'. Fix any mentioned problems and try again. |
 
 </details>

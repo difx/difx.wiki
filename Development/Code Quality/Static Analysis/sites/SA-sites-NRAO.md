@@ -3,83 +3,52 @@
 
 [Static Analysis](Static Analysis) › sites › **NRAO**
 
-Branch **dev** @ [`afdae26912`](https://github.com/difx/difx/commit/afdae26912756b06a6640c74a148abcf298c3d85) (2026-11-16), analysed 2026-11-17.  
+Branch **dev** @ [`b09575ceff`](https://github.com/difx/difx/commit/b09575ceffb7fd87fcc6c93cd35fced729a488a2) (2026-11-17), analysed 2026-11-18.  
 Tools: compiler (gcc (Debian 14.2.0-19) 14.2.0), clang-tidy (Debian LLVM version 19.1.7), cppcheck (Cppcheck 2.17.1), ruff (ruff 0.17.3), shellcheck (version: 0.10.0), typos (typos-cli 1.51.1).
 
 | Severity | ruff | shellcheck | Total |
 |---|---:|---:|---:|
-| 🔴 error | 8 | 0 | 8 |
-| **Total** | **8** | **0** | **8** |
+| 🔴 error | 2 | 0 | 2 |
+| **Total** | **2** | **0** | **2** |
 
-Scripts only (not built by `install-difx`): 12 Python and 1 shell scripts.
+Scripts only (not built by `install-difx`): 11 Python and 1 shell scripts.
 
-## New since 2026-11-13 (0)
-
-None.
-
-## Fixed since 2026-11-13 (0)
+## New since 2026-11-17 (0)
 
 None.
+
+## Fixed since 2026-11-17 (6)
+
+<details><summary>Show fixed findings</summary>
+
+| File | Line | Severity | Tool | Check | Message |
+|---|---|---|---|---|---|
+| sites/NRAO/SniffPlots/utilities/difxsniff | [93](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/SniffPlots/utilities/difxsniff#L93) | 🔴 error | ruff | `F821` | Undefined name `d` |
+| sites/NRAO/bin/builddifx | [39](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/copyOTX | [15](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/copyOTX#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/copyScripts | [12](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/copyScripts#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
+| sites/NRAO/bin/difxbuild | [3084](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/difxbuild#L3084) | 🔴 error | ruff | `F821` | Undefined name `srcPath` |
+| sites/NRAO/bin/difxbuild | [3476](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/difxbuild#L3476) | 🔴 error | ruff | `F821` | Undefined name `config` |
+
+</details>
 
 ## By check
 
-<details><summary>2 distinct checks</summary>
+<details><summary>1 distinct checks</summary>
 
 | Tool | Check | Severity | Count |
 |---|---|---|---:|
-| ruff | `F821` | 🔴 error | 5 |
-| ruff | `invalid-syntax` | 🔴 error | 3 |
+| ruff | `F821` | 🔴 error | 2 |
 
 </details>
 
 ## By file
 
-<details><summary><code>sites/NRAO/bin/difxbuild</code> — 2 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [3084](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/difxbuild#L3084) | 🔴 error | ruff | `F821` | Undefined name `srcPath` |
-| [3476](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/difxbuild#L3476) | 🔴 error | ruff | `F821` | Undefined name `config` |
-
-</details>
-
 <details><summary><code>sites/NRAO/bin/remotem6modsmartdata.py</code> — 2 error</summary>
 
 | Line | Severity | Tool | Check | Message |
 |---|---|---|---|---|
-| [76](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `project` |
-| [76](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `mark6` |
-
-</details>
-
-<details><summary><code>sites/NRAO/SniffPlots/utilities/difxsniff</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [93](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/SniffPlots/utilities/difxsniff#L93) | 🔴 error | ruff | `F821` | Undefined name `d` |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/builddifx</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [39](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/builddifx#L39) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (12 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/copyOTX</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [15](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/copyOTX#L15) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
-
-</details>
-
-<details><summary><code>sites/NRAO/bin/copyScripts</code> — 1 error</summary>
-
-| Line | Severity | Tool | Check | Message |
-|---|---|---|---|---|
-| [12](https://github.com/difx/difx/blob/afdae26912756b06a6640c74a148abcf298c3d85/sites/NRAO/bin/copyScripts#L12) | 🔴 error | ruff | `invalid-syntax` | Simple statements must be separated by newlines or semicolons (9 syntax errors in file; Python 2?) |
+| [76](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `project` |
+| [76](https://github.com/difx/difx/blob/b09575ceffb7fd87fcc6c93cd35fced729a488a2/sites/NRAO/bin/remotem6modsmartdata.py#L76) | 🔴 error | ruff | `F821` | Undefined name `mark6` |
 
 </details>
