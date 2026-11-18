@@ -1,0 +1,28 @@
+
+{
+	"channels" : [ "CH01", "CH02", "CH03", "CH04", "CH05", "CH06", "CH07", "CH08" ],
+	"cross_polarize" : true,
+	"data_sources" : 
+	{
+		"Cm" : ["file:///scratch/node06/sfxc/n08c1/n08c1_cm_no0017"],
+		"Ef" : ["file:///scratch/node02/sfxc/n08c1/n08c1_ef_no0017"],
+		"Hh" : ["file:///scratch/node02/sfxc/n08c1/n08c1_hh_no0017"],
+		"Jb" : ["file:///scratch/node01/sfxc/n08c1/n08c1_jb_no0017"],
+		"Mc" : ["file:///scratch/node01/sfxc/n08c1/n08c1_mc_no0017"],
+		"Nt" : ["file:///scratch/node03/sfxc/n08c1/n08c1_nt_no0017"],
+		"On" : ["file:///scratch/node03/sfxc/n08c1/n08c1_on_no0017"],
+		"Sh" : [],
+		"Tr" : ["file:///scratch/node00/sfxc/n08c1/n08c1_tr_no0017"],
+		"Ur" : ["file:///scratch/node04/sfxc/n08c1/n08c1_ur_no0017"],
+		"Wb" : ["file:///scratch/node00/sfxc/n08c1/n08c1_wb_no0017"]
+	},
+	"exper_name" : "N08C1",
+	"integr_time" : 2,
+	"message_level" : 1,
+	"number_channels" : 32,
+	"output_file" : "file:///scratch/node04/sfxc/n08c1/n08c1_no0017.cor",
+	"reference_station" : "",
+	"start" : "2008y070d17h06m06s",
+	"stations" : [ "Cm", "Ef", "Hh", "Jb", "Mc", "Nt", "On", "Tr", "Ur", "Wb" ],
+	"stop" : "2008y070d17h16m00s"
+}
