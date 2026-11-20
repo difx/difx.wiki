@@ -11,7 +11,7 @@ Talbot ([j.talbot@curtin.edu.au](j.talbot@curtin.edu.au)).
 [The final version of the agenda](agenda) with minutes and links to the
 presentations is now available.
 
-![Group Photo](./media/2009_perth_groupphoto.jpg)
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2009_perth_groupphoto.jpg)
 
 ## Registration
 
@@ -130,36 +130,36 @@ Note that this is an informal meeting - times on the agenda are
 approximate and the order of talks may change at short notice (speakers
 should come prepared for this!).
 
-![Minutes](./media/2009_meeting_minutes.txt) of the meeting, compiled by Hayley
+![Minutes](https://github.com/difx/difx/wiki/Community/Meetings/media/2009_meeting_minutes.txt) of the meeting, compiled by Hayley
 Bignall.
 
 | Unscheduled presentations | Speaker |
 |-------------------------------------------------|----------------|
-| ![Benchmarking DiFX](./media/presentations/2009_JohnMorgan1.pdf) | John Morgan |
-| ![Mark5 Primer](./media/presentations/2009_WalterBrisken1.pdf) | Walter Brisken |
+| ![Benchmarking DiFX](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_JohnMorgan1.pdf) | John Morgan |
+| ![Mark5 Primer](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_WalterBrisken1.pdf) | Walter Brisken |
 
 | Time | Activity | Speaker |
 |--------------------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
 | Monday 28th September | | |
 | 10:30 | Coffee in foyer of building 610 | |
 | 11:00 | Welcome | Steven Tingay |
-| 11:10 | ![DiFX history](./media/presentations/2009_AdamDeller1.ppt), ![DiFX overview](./media/presentations/2009_AdamDeller2.ppt) | Adam Deller |
-| 11:40 | ![DiFX at the USNO](./media/presentations/2009_RoopeshOjha1.pdf) | Roopesh Ojha |
-| 12:10 | ![Using DiFX and the VLBA to determine the variable rotation of the Earth](./media/presentations/2009_RoopeshOjha2.pdf) | Roopesh Ojha |
-| 12:40 | ![LEAP](./media/presentations/2009_RoySmits.pdf) | Roy Smits |
+| 11:10 | ![DiFX history](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_AdamDeller1.ppt), ![DiFX overview](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_AdamDeller2.ppt) | Adam Deller |
+| 11:40 | ![DiFX at the USNO](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_RoopeshOjha1.pdf) | Roopesh Ojha |
+| 12:10 | ![Using DiFX and the VLBA to determine the variable rotation of the Earth](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_RoopeshOjha2.pdf) | Roopesh Ojha |
+| 12:40 | ![LEAP](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_RoySmits.pdf) | Roy Smits |
 | 13:00 | Lunch | |
-| 14:00 | ![Future Operations of the Auscope Network](./media/presentations/2009_OlegTitov.ppt) | Oleg Titov |
+| 14:00 | ![Future Operations of the Auscope Network](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_OlegTitov.ppt) | Oleg Titov |
 | 14:30 | Correlation with GPUs - Mostly worth it | Randall Wayth |
-| 15:00 | ![DiFX developments at Bonn - enhancements for geodesy](./media/presentations/2009_HelgeRottman.pdf) | Helge Rottmann |
+| 15:00 | ![DiFX developments at Bonn - enhancements for geodesy](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_HelgeRottman.pdf) | Helge Rottmann |
 | 15:30 | Coffee | |
-| 16:00 | ![DiFX performance testing](./media/presentations/2009_ChrisPhillips.ppt) | Chris Phillips |
+| 16:00 | ![DiFX performance testing](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_ChrisPhillips.ppt) | Chris Phillips |
 | 16:30 | DiFX eVLBI | Chris Phillips |
-| 17:00 | ![vex2difx tutorial](./media/presentations/2009_WalterBrisken2.pdf) | Walter Brisken |
+| 17:00 | ![vex2difx tutorial](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_WalterBrisken2.pdf) | Walter Brisken |
 | 17:30 | Close | |
 | Tuesday 29th September | | |
-| 9:00 | ![DiFX2.0: new features, including online uvshifting](./media/presentations/2009_AdamDeller3.ppt) | Adam Deller |
+| 9:00 | ![DiFX2.0: new features, including online uvshifting](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_AdamDeller3.ppt) | Adam Deller |
 | 9:30 | Brief Updates from User Sites | Bonn, NRAO, Curtin, USNO, Shanghai, Bologna, Sardinia, ATNF |
-| 10:00 | ![Suggestions for new features](./media/presentations/2009_Discussion.pptx) | All - led by Chris Phillips |
+| 10:00 | ![Suggestions for new features](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_Discussion.pptx) | All - led by Chris Phillips |
 | 11:00 | Coffee | |
 | 11:30 | [Revision of to-do list](difx-todo-list-2008) | All |
 | 12:30 | Topics from the [suggestion box](#suggestions) | All |
@@ -167,7 +167,7 @@ Bignall.
 | 14:00 | Topics from the [suggestion box](#suggestions) | All |
 | 15:30 | Coffee | |
 | 16:00 | [Prioritisation of issues for developer's hackathon](difx-todo-list-2009) | All |
-| 17:30 | ![Widefield Imaging with DiFX](./media/presentations/2009_JohnMorgan2.pdf) | John Morgan |
+| 17:30 | ![Widefield Imaging with DiFX](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_JohnMorgan2.pdf) | John Morgan |
 | 18:00 | Close | |
 | Wednesday 30th September | | |
 | 9:00 | Hackathon | |
