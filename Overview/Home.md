@@ -28,6 +28,13 @@ If anything is weird about this wiki, [email Mars](mailto:m.buttfield-addison@ut
 | [`difx2profile`](difx2profile) | Takes the output of `mpifxcorr` and averages data of all antennas over the entire time, in preparation for `profile2binconfig.py`. Related to pulsar processing |
 | [`difxcalc`](difxcalc) | Takes `.calc` file made by `vex2difx` and calculates delay model (`.im`) file using built-in CALC 11 model |
 
+### DiFX Libraries
+
+| Library Name | Purpose |
+|:--|:--|
+| [`vdifio`](vdifio) | Create and manipulate VDIF headers |
+| [`codifio`](codifio) | Create and manipulate CODIF headers |
+
 For a full list of sub-programs and utilities, see [/difx-programs](difx-programs).
 
 ## Specialised Usage
