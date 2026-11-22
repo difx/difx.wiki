@@ -23,9 +23,9 @@ If anything is weird about this wiki, [email Mars](mailto:m.buttfield-addison@ut
 |:--|:--|
 | [`mpifxcorr`](mpifxcorr) | The software correlator itself |
 | [`vex2difx`](vex2difx) | Makes `.input` and other files used by `mpifxcorr` from supplied `.vex` file |
-| [`difx2fits`](difx2fits) | Takes the output of `mpifxcorr` and generate `.FITS` files |
+| [`difx2fits`](difx2fits) | Takes the output of `mpifxcorr` and generates `.FITS` files |
 | [`difx2mark4`](difx2mark4) | Takes the output of `mpifxcorr` and generates Mark4 format files |
-| [`difx2profile`](difx2profile) | Takes the output of `mpifxcorr` and averages data of all antennas over the entire time, in preparation of `profile2binconfig.py`. Related to pulsar processing |
+| [`difx2profile`](difx2profile) | Takes the output of `mpifxcorr` and averages data of all antennas over the entire time, in preparation for `profile2binconfig.py`. Related to pulsar processing |
 | [`difxcalc`](difxcalc) | Takes `.calc` file made by `vex2difx` and calculates delay model (`.im`) file using built-in CALC 11 model |
 
 For a full list of sub-programs and utilities, see [/difx-programs](difx-programs).
