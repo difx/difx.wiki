@@ -86,16 +86,16 @@ so values 0–255 cover dates up to the end of 2127.
 ### createCODIFHeader
 
 ```c
-int createCODIFHeader(codif_header *header, uint32_t dataarraylength, uint16_t threadid, uint16_t groupid,
-                      uint8_t bits, uint16_t nchan, uint16_t sampleblocklength, uint16_t period,
-                      uint64_t totalsamples, int iscomplex, char stationid[3], uint16_t secondaryid);
+int createCODIFHeader(codif_header *header, uint32_t dataarraylength, uint16_t threadid,
+                       uint16_t groupid, uint8_t bits, uint16_t nchan, 
+                       uint16_t sampleblocklength, uint16_t period, uint64_t totalsamples,
+                       int iscomplex, char stationid[3], uint16_t secondaryid);
 ```
 
 Populates all the values of a CODIF header. Memory is assumed to have been
 preallocated. All time values (Epoch, seconds and frame number) are set to
 zero and need to be set separately. The sync word is set to CODIF_SYNC, the
-version to 2 and the representation to 1. *Placeholder: meaning of the
-protocol value (set to 7).*
+version to 3 and the representation to 1. 
 
 - header — header to fill
 - dataarraylength — size of the data portion of the frame in bytes
@@ -106,7 +106,7 @@ protocol value (set to 7).*
 - nchan — number of channels; must not be 0
 - sampleblocklength — sample block length
 - period — period in seconds
-- totalsamples — total number of samples per period
+- totalsamples — total number of time samples per period
 - iscomplex — non-zero for complex data, 0 for real
 - stationid — 2-character station code
 - secondaryid — secondary ID
@@ -131,10 +131,10 @@ Returns CODIF_ERROR if dataarraylength is not a multiple of 8 or nchan is 0.
 | uint64_t getCODIFTotalSamples(const codif_header *header) | Total number of samples per period. |
 | int getCODIFComplex(const codif_header *header) | 1 if the data are complex, 0 otherwise. |
 | int getCODIFFrameInvalid(const codif_header *header) | The frame invalid bit. |
-| int getCODIFIsPower(const codif_header *header) | The power bit. |
+| int getCODIFIsPower(const codif_header *header) | The power (atypical) bit. |
 | int getCODIFCalEnabled(const codif_header *header) | The cal enabled bit. |
 | uint8_t getCODIFRepresentation(const codif_header *header) | Sample representation. |
-| uint8_t getCODIFProtocol(const codif_header *header) | Protocol. |
+| uint8_t getCODIFProtocol(const codif_header *header) | Protocol - always 7. |
 | uint8_t getCODIFVersion(const codif_header *header) | CODIF version. |
 | uint32_t getCODIFSync(const codif_header *header) | Sync word. |
 | uint32_t getCODIFFrameEpochSecOffset(const codif_header *header) | Seconds since the Epoch. |
@@ -347,11 +347,6 @@ static inline uint64_t wordswap(uint64_t a);
 
 Returns a with its two 32-bit halves swapped.
 
-## Printing headers
-
-*Placeholder.* printCODIFHeader and fprintCODIFHeader are declared (commented
-out) in codifio.h but are not currently implemented.
-
 ## Utility programs
 
 The following programs are distributed with codifio but are not yet
@@ -359,11 +354,11 @@ documented here.
 
 | Program | Description |
 |---|---|
-| codifsum | *Placeholder.* |
-| codif_dumpheaders | *Placeholder.* |
-| fixcodif | *Placeholder.* |
-| codif_write | *Placeholder.* |
-| codif_merge | *Placeholder.* |
-| codif_clip | *Placeholder.* |
-| codif_dsb2ssb | *Placeholder.* |
-| codifSplitChan | *Placeholder.* |
+| codifsum | SUmarises a CODIF file |
+| codif_dumpheaders | Print CODIF header values |
+| fixcodif | Change various values of the CODIF headers in a file (in place) |
+| codif_write | Read CODIF UDP packets and write to disk |
+| codif_merge | Given 2 CODIF files (with same time values), randomly replace some frames from firts file with second, writing a 3rd file |
+| codif_clip | replace values of -128 with -127 |
+| codif_dsb2ssb | Convered comples "Double Sideband" data with "Single Sideband" |
+| codifSplitChan | For a multichannel CODIF file, remove some channels |
