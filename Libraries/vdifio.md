@@ -33,8 +33,9 @@ Functions that read a header field return the field value.
 ### createVDIFHeader
 
 ```c
-int createVDIFHeader(vdif_header *header, int dataarraylength, int threadid, int bits, int nchan,
-                     int iscomplex, const char stationid[3]);
+int createVDIFHeader(vdif_header *header, int dataarraylength, int threadid, 
+                      int bits, int nchan, int iscomplex, 
+                      const char stationid[3]);
 ```
 
 Populates all the values of a VDIF header. Memory is assumed to have been
