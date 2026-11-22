@@ -2,7 +2,7 @@
 
 CODIFIO is a library to create, access and modify headers for CODIF
 formatted data. It was derived from [VDIFIO](vdifio) and follows the same
-style of interface. Documentation for the CODIF standard is available at:
+style of interface; however, note that many of the "tricks" used in VDIF headers are not used (2^N, N-1 etc). Documentation for the CODIF standard is available at:
 
 *Placeholder: link to the CODIF specification.*
 
@@ -53,31 +53,31 @@ the codif_header struct.
 | 0 | frame | 32 | Frame number within the current period. |
 | 0 | seconds | 32 | Seconds since the Epoch. |
 | 1 | epoch | 8 | Epoch, in half years since 1 January 2000 (see below). |
-| 1 | nbits | 8 | Bits per sample. |
-| 1 | power | 1 | *Placeholder.* |
-| 1 | invalid | 1 | Set if the frame is invalid. |
+| 1 | nbits | 8 | Bits per sample (per complex component for complex). |
+| 1 | power | 1 | (Atypical) - data not voltage. Usually total power. |
+| 1 | invalid | 1 | Set if data in frame is invalid. |
 | 1 | iscomplex | 1 | Set if the data are complex. |
-| 1 | calEnabled | 1 | *Placeholder.* |
-| 1 | representation | 4 | Sample representation. *Placeholder: list of values.* |
-| 1 | version | 5 | CODIF version. |
-| 1 | protocol | 3 | *Placeholder.* |
+| 1 | calEnabled | 1 | Noise diode enabled during frame|
+| 1 | representation | 4 | Sample representation. 0 offset-binary, 1 2's complement, 2 IEEE floating point|
+| 1 | version | 5 | CODIF version (currently 3 supported) |
+| 1 | protocol | 3 | Always 7 - aligns with VDIF version number |
 | 1 | reserved | 16 | Reserved. |
 | 1 | period | 16 | Period in seconds over which an integer number of frames occurs. |
 | 2 | threadid | 16 | Thread ID. |
-| 2 | groupid | 16 | Group ID. *Placeholder: description.* |
-| 2 | secondaryid | 16 | Secondary ID. *Placeholder: description.* |
+| 2 | groupid | 16 | Group ID. |
+| 2 | secondaryid | 16 | Secondary ID. |
 | 2 | stationid | 16 | Station ID (2-character code). |
 | 3 | nchan | 16 | Number of channels. |
-| 3 | blocklength | 16 | Sample block length. *Placeholder: units.* |
+| 3 | blocklength | 16 | Sample block length (units of 8 bytes) |
 | 3 | framelength8 | 32 | Size of the data portion of the frame (excluding the header) divided by 8. |
-| 4 | totalsamples | 64 | Total number of samples per period. *Placeholder: confirm definition.* |
+| 4 | totalsamples | 64 | Total number of time samples per period. |
 | 5 | sync | 32 | Sync word (CODIF_SYNC). |
-| 5 | metaid | 16 | Metadata ID. *Placeholder.* |
-| 5 | meta1 | 16 | Metadata. *Placeholder.* |
-| 6 | meta2 | 64 | Metadata. *Placeholder.* |
-| 7 | meta3 | 64 | Metadata. *Placeholder.* |
+| 5 | metaid | 16 | Metadata ID |
+| 5 | meta1 | 16 | Metadata. |
+| 6 | meta2 | 64 | Metadata. |
+| 7 | meta3 | 64 | Metadata. |
 
-The Epoch is the number of half years since 1 January 2000
+The Epoch is the number of 6 month blocks since 1 January 2000
 (i.e. 0 = 2000-01-01, 1 = 2000-07-01, …). It is stored as an 8-bit field,
 so values 0–255 cover dates up to the end of 2127.
 
