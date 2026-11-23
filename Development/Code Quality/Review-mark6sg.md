@@ -176,7 +176,7 @@ The code reads the group file with `fread(buf, sizeof(buf)-1, 1, f)` and treats 
 
 **Same pattern at:** [`libraries/mark6sg/mark6sg/mark6_sg_utils.c:936`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/mark6sg/mark6sg/mark6_sg_utils.c#L936), [`libraries/mark6sg/extra/fuseMk6.c:351`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/mark6sg/extra/fuseMk6.c#L351)
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
