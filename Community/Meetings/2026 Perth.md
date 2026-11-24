@@ -6,7 +6,7 @@ The host was CSIRO, who supported the event at their Kensington site. A smaller 
 
 ## Attendees
 
-![Group Photo](./media/2026_perth_groupphoto.jpg)
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2026_perth_groupphoto.jpg)
 
 ## Presentations
 

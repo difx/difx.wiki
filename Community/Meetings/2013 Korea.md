@@ -2,8 +2,8 @@
 
 The next DiFX users meeting will be held at the KVN Tamna Observatory in
 Jeju island of the South Korea, from 14 to 18 October 2013. This is the
-seventh in a [series of meetings](/difx/meetings) of users and
-developers of the [DiFX](/difx/) software correlator. If you have any
+seventh in a series of meetings of users and
+developers of the DiFX software correlator. If you have any
 questions about this meeting, please contact Jongsoo Kim
 ([jskim@kasi.re.kr](jskim@kasi.re.kr)).
 
@@ -11,7 +11,7 @@ You might also consider to take part in the workshop entitled "The 2nd
 International VLBI Technology", <http://ivtw2013.wikidot.com/> which
 will be held in Jeju island during 10-13, October.
 
-![Group Photo](./media/2013_korea_groupphoto.jpg)
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2013_korea_groupphoto.jpg)
 
 # Registration
 

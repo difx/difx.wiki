@@ -41,7 +41,7 @@ Bb B
 Cc C  
 Note that `difx2mark4` enforces a one-to-one mapping, as bad things will
 happen if different stations were to be given the same one-letter
-identifier. (The [hops](/difx/hops) software has no way to tell that
+identifier. (The [hops](hops) software has no way to tell that
 this has happened, and `difx2mark4` does not currently have any
 safeguard against this.) So if you wish to *reassign* one of the
 existing assignments, you must first make it an open slot (*i.e.* assign

@@ -2,7 +2,7 @@
 
 ## Group Photo
 
-![Group Photo](media/2019_swinburne_groupphoto.jpg)
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2019_swinburne_groupphoto.jpg)
 
 ## Link to the to-do list
 

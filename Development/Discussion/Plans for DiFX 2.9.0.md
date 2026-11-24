@@ -72,7 +72,7 @@
 - Output bands
 - Python3
 - vex2 support
-- See [DiFX 2.8.1](/difx/changelog) for more details
+- See [DiFX 2.8.1](change-log) for more details
 
 ### DiFX 2.6 series
 
@@ -86,8 +86,8 @@
 
 - Much improved Mark6 support
 - Improved support for various VDIF data varieties
-- See [DiFX 2.6.1](/difx/changelog) for more details
-- See [DiFX 2.6.2](/difx/changelog) for bugs fixed since 2.6.1
+- See [DiFX 2.6.1](change-log) for more details
+- See [DiFX 2.6.2](change-log) for bugs fixed since 2.6.1
 
 ### DiFX 2.5 series
 
