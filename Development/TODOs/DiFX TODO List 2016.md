@@ -46,8 +46,8 @@
 
 - Regression testing scripts (AD)
   - Plan: Matteo investigate Jenkins
-- \<del\> Xcube support (at least one way of getting Xcube data into
-  DiFX) (CP) \</del\>
+- ~~Xcube support (at least one way of getting Xcube data into
+  DiFX) (CP)~~
 - Mark6 support (complete getting Mark6 data into DiFX) see
   [difxmark6](difxmark6)
   - Plan: progressing. Investigate vbsfs.

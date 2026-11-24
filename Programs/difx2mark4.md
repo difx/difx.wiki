@@ -18,7 +18,7 @@ A mk4 fileset consists of a set of files all having the same 6 character
 alphabetic suffix, which is generated automatically based upon the
 current time, and which serves to keep filesets easily associated.
 Within the fileset there will be one ASCII pseudo-vex root file, named
-\<source\>.suffix. There will be one binary type 1 file for each
+<source>.suffix. There will be one binary type 1 file for each
 correlated baseline, named e.g. QZ..suffix for stations Q and Z. There
 will also be a binary type 3 file for each station, named e.g. Q..suffix
 for some station Q.

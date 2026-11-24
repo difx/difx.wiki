@@ -26,7 +26,7 @@ gain curves (by e.g., AIPS task APCAL), and thus should not be done
 online by the correlator.
 
 The level of correction done online by DiFX is controlled by the TSYS
-entry in the DATASTREAM table entries of the .input file. If TSYS \< =
+entry in the DATASTREAM table entries of the .input file. If TSYS < =
 0, only the first two steps are done. If TSYS=1.0, all steps excepting
 the last two are done. If TSYS = (some nominal tsys value), then all
 steps except the last are performed. This was originally the default
@@ -81,10 +81,10 @@ occupation was exactly as planned. The cross correlations will be some
 value less than 4.444 -- they have been attenuated by the system
 temperature noise and (in the low correlation regime, as is typical) the
 attenuation due to quantisation. At this stage, when going the DiFX
-format output -\> difx2fits -\> FITS-IDI route, the correlator is done,
+format output -> difx2fits -> FITS-IDI route, the correlator is done,
 and writes out a DiFX format record.
 
-This step is skipped in DiFX when TSYS\>0 - as we shall see, the
+This step is skipped in DiFX when TSYS>0 - as we shall see, the
 division by autocorrelations later on makes it redundant, since this
 same correction is applied to both autocorrelations and cross
 correlations
@@ -107,7 +107,7 @@ still just an assumption. Although, as we will see later, it will all
 come out in the wash when the "actual" autocorrelation corrections are
 applied.
 
-This step is skipped in DiFX when TSYS\>0 - as we shall see, the
+This step is skipped in DiFX when TSYS>0 - as we shall see, the
 division by autocorrelations later on makes it redundant, since this
 same correction is applied to both autocorrelations and cross
 correlations
@@ -117,15 +117,15 @@ correlations
 So, at this stage we have autocorrelations that are equal to 1, and
 cross correlations that are equal to the correlation coefficients - **IF
 AND ONLY IF THE SAMPLER STATS WERE PERFECT**. Of course, this is not the
-case. (For DiFX when TSYS \> 0.0, both auto and cross correlations have
+case. (For DiFX when TSYS > 0.0, both auto and cross correlations have
 not been divided by a large constant - but their ratios are still the
 same). So a correction is needed to account for this. Online in the
-correlator (TSYS \> 0.0) this is done by averaging across the
+correlator (TSYS > 0.0) this is done by averaging across the
 autocorrelation bands, and dividing each auto- and cross-correlation by
 the geometric mean of the contributing band averages. After this step,
 the average value of an autocorrelation is by definition equal to 1, and
 the cross correlations are now perfect correlation coefficients. Offline
-(TSYS \< = 0.0) this step is performed by ACCOR in AIPS. It does
+(TSYS < = 0.0) this step is performed by ACCOR in AIPS. It does
 essentially the same thing. The advantage of the offline route is that
 transparency of what has been applied is maintained, and the option
 remains to fiddle with the data at finer granularity - eg you could
@@ -144,7 +144,7 @@ right the first time!
 
 This is an upscaling which takes care of the mean decorrelation due to
 the coarse sampling. For 2 bit sampling in the low correlation limit, it
-is equal to 1/0.88. DiFX will apply this online when TSYS\>0 - it cannot
+is equal to 1/0.88. DiFX will apply this online when TSYS>0 - it cannot
 currently be disentangled from the autocorrelation correction. Until
 recently, online application of this correction was affected by a bug
 where autocorrelations were also scaled by 1/0.88, despite being in the
@@ -157,7 +157,7 @@ DIGICOR in FITLD that applies these corrections in the offline route.
 ### 6./7. Scaling by measured system temperature/gain
 
 This is always done offline using \[ANTAB and\] APCAL in AIPS. If a
-priori values were applied at the correlator (TSYS \> 1, equal to some
+priori values were applied at the correlator (TSYS > 1, equal to some
 nominal value for the telescope) then the measured TSYS values must be
 divided by the a priori values. This also screws up the weighting of the
 data, since the data are not weighted by TSYS at the correlator. This is

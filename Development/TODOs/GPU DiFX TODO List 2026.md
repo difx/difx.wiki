@@ -1,39 +1,20 @@
 # gpudifx to-do
 
-The shared backlog for the GPU correlator work on `gpudifx`. Keep it current: add items as
-they come up, delete them when they land (the commit message and, for substantive changes,
-the change log record what was done), and keep each entry short, with a pointer to where
-the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.md` on the
-`adam-performance-gains` branch) and the open items in `mpifxcorr/GPU_MERGE_NOTES.md`.
+The shared backlog for the GPU correlator work on `gpudifx`. Keep it current: add items as they come up, delete them when they land (the commit message and, for substantive changes, the change log record what was done), and keep each entry short, with a pointer to where the detail lives. Seeded on 2026-11-11 from the ADACS2023B plan (`docs/gpu-plan.md` on the `adam-performance-gains` branch) and the open items in `mpifxcorr/GPU_MERGE_NOTES.md`.
 
 ## Minor improvements (not related to GPU per se)
-- Add information into the difx log that tells about buffer utilisation, buffer sizes, read sizes, etc etc.
-  And add a helper script that will run on the difx log and make a summary that also gives recommendations 
-  (e.g., this read size is too small, you probably get bad performance, etc).
+
+- Add information into the difx log that tells about buffer utilisation, buffer sizes, read sizes, etc etc. And add a helper script that will run on the difx log and make a summary that also gives recommendations (e.g., this read size is too small, you probably get bad performance, etc).
 
 ## Agreed order (next up)
 
-1. **Autocorrelations into Core/XMAC.** Removes the autocorrelation atomics, the cross-pol
-   traffic and a whole host-tail data path. Built and gated off (`DIFX_GPU_XMAC_AUTOCORR`,
-   default 0): correct, but 7% slower on the RTX 2070, so the A100 measurement below decides
-   whether it lands. Design and increments: ADACS `docs/gpu-autocorr-design.md`.
-2. **FP16 spectra**, in three stages: (a) standalone `fftbench` accuracy/speed probe;
-   (b) opt-in gated implementation; (c) **science-level accuracy gate (fringe-fit S/N and
-   image S/N) is a prerequisite, not a follow-up**. diffDiFX cannot validate FP16 at any
-   threshold. Start (c) alongside (a).
+1. **Autocorrelations into Core/XMAC.** Removes the autocorrelation atomics, the cross-pol traffic and a whole host-tail data path. Built and gated off (`DIFX_GPU_XMAC_AUTOCORR`, default 0): correct, but 7% slower on the RTX 2070, so the A100 measurement below decides whether it lands. Design and increments: ADACS `docs/gpu-autocorr-design.md`.
+2. **FP16 spectra**, in three stages: (a) standalone `fftbench` accuracy/speed probe; (b) opt-in gated implementation; (c) **science-level accuracy gate (fringe-fit S/N and image S/N) is a prerequisite, not a follow-up**. diffDiFX cannot validate FP16 at any threshold. Start (c) alongside (a).
 
 ## Benchmark results on the wiki
 
-- Keep the [benchmarks page](benchmarks) current: headline FakeData results per system,
-  with a systems table and dated result rows (layout and rules on that page; how to run and
-  record them is in the `benchmark` skill). Started 2026-11-12 with the RTX 2070 desktop
-  (GPU and CPU). Still to add: the A100 (OzSTAR gina) GPU result and the EPYC 7543 CPU
-  results at a current commit. The cluster numbers in `tests/FakeData/BENCHMARKS.md` are
-  raw 20 s wall times from the sbatch scripts, not T5 - T1, so either measure T5 - T1 there
-  too or give them their own clearly labelled rows.
-- Add the first real-data result (ASKAP CODIF, `tests/ASKAP`): 10 s of 46-antenna 1-bit data in
-  4.3 s on one A100 (2.3x real time), detail in `tests/FakeData/BENCHMARKS.md`, section "Real
-  data". Wait until the CPU leg below is settled before quoting a speed-up.
+- Keep the [benchmarks page](benchmarks) current: headline FakeData results per system, with a systems table and dated result rows (layout and rules on that page; how to run and record them is in the `benchmark` skill). Started 2026-11-12 with the RTX 2070 desktop (GPU and CPU). Still to add: the A100 (OzSTAR gina) GPU result and the EPYC 7543 CPU results at a current commit. The cluster numbers in `tests/FakeData/BENCHMARKS.md` are raw 20 s wall times from the sbatch scripts, not T5 - T1, so either measure T5 - T1 there too or give them their own clearly labelled rows.
+- Add the first real-data result (ASKAP CODIF, `tests/ASKAP`): 10 s of 46-antenna 1-bit data in 4.3 s on one A100 (2.3x real time), detail in `tests/FakeData/BENCHMARKS.md`, section "Real data". Wait until the CPU leg below is settled before quoting a speed-up.
 
 ## Pending measurements (cluster)
 

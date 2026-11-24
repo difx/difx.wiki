@@ -142,7 +142,7 @@ The associated ChangeLog entries are included below.
   format.
 - mpifxcorr: Mixed 1 and 2 bit data are handled more cleanly
 - mpifxcorr: Correctly scale cross-correlation amplitudes for pulsar
-  binning when using Tsys\>2 (accounts for varying \# samples per bin
+  binning when using Tsys>2 (accounts for varying \# samples per bin
   c.f. nominal)
 - mpifxcorr: Support for non power-of-2 FFT lengths
 - mpifxcorr: Multithread VDIF support enabled for the data sources FILE

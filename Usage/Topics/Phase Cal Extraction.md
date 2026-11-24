@@ -138,7 +138,7 @@ items can be deferred to a later release.
 
 ##### mpifxcorr modifications
 
-1.  \<del\>Fix channel indices in pcal output files \</del\>
+1.  ~~Fix channel indices in pcal output files~~
 2.  ~~Fix pcal tone amplitudes~~
 3.  ~~Modify pcal.cpp to follow DiFX coding conventions:~~
     1.  ~~Use alert.h streams (cverbose etc.)~~
@@ -147,21 +147,21 @@ items can be deferred to a later release.
 
 <!-- -->
 
-      -<del> Write out frequencies as integers as we only allow integer MHz in any case</del>
-      - <del>Change pcal ascii output to complex notation?? (this follows the FITS-IDI convention and is required for time-averaging anyway)</del>
-    - <del>Ensure that tones in the Nyquist channels are not written out under any circumstances (leaving tone numbering the same as the vex file definition)</del>
-      - <del>ensure that tone numbering in configuration.cpp reflects this</del>
-    - <del>**Merge into trunk**</del>
+      -~~Write out frequencies as integers as we only allow integer MHz in any case~~
+      - ~~Change pcal ascii output to complex notation?? (this follows the FITS-IDI convention and is required for time-averaging anyway)~~
+    - ~~Ensure that tones in the Nyquist channels are not written out under any circumstances (leaving tone numbering the same as the vex file definition)~~
+      - ~~ensure that tone numbering in configuration.cpp reflects this~~
+    - ~~**Merge into trunk**~~
     - Remove un-necessary guff from ascii output files (and switch to a binary format?)
-    - <del>Swap the sign of the imaginary component (at the moment this is done in difx2fits)</del>
-    - <del>Average pcals over a minimum of 1s in time for very high time-resolution correlations</del>
+    - ~~Swap the sign of the imaginary component (at the moment this is done in difx2fits)~~
+    - ~~Average pcals over a minimum of 1s in time for very high time-resolution correlations~~
 
 ##### vex2difx modifications
 
 1.  ~~Read the pcal interval from the \$IF block in the vex file~~
-2.  \<del\>Read which pcal tones to write out to the output file in each
+2.  ~~Read which pcal tones to write out to the output file in each
     channel from vex file \$FREQ block (and links to phase_cal_detect
-    therein) \</del\>
+    therein)~~
 3.  ~~Properly handle out-of-order and negative tone indices in the vex
     file~~
 

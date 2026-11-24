@@ -12,7 +12,7 @@ combinations have been tested, but most of the extremes have):
 Some things probably work but may never have seen data to test:
 
 - Real samples, 4 bits
-- nChan\*nBit \<= 64 (e.g., up to 32 channels with 2 bits)
+- nChan\*nBit <= 64 (e.g., up to 32 channels with 2 bits)
 
 Large number of bits (e.g. 16) may have some normalisation issues which
 should calibrate out (ie the raw correlations are huge).

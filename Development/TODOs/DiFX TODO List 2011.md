@@ -35,7 +35,7 @@
   - ~~Documentation of mpifxcorr internals (buffers etc.)~~
 - Documentation Algorithms
   - ~~parameter optimisation (AD)~~
-  - monitoring, etc - (list of error codes) (AD) =\> LOW
+  - monitoring, etc - (list of error codes) (AD) => LOW
   - ~~setting up native Mark5 access (WB+)~~
 - evlbi
   - reconnection/long term drop-outs (CP)

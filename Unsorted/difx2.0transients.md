@@ -10,7 +10,7 @@ by the number of threads used at the processing node. As such, time
 resolution of ~15ms was pretty typical. To get to shorter time
 resolution, one had to reduce the STA duration - which increases the
 visibility data rate back to the manager node. At some point this
-becomes a limitation - and that point is \>\>1ms, which is the
+becomes a limitation - and that point is >>1ms, which is the
 ultimately desired time resolution.
 
 Accordingly, in DiFX2.0 the facility was added to explicitly choose an

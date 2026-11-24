@@ -44,4 +44,4 @@ scan name: any
 calcode: any  
 qualifier: any  
 frequency (mode): any  
-=\> configuration  
+=> configuration  

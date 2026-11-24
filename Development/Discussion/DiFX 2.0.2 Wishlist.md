@@ -6,7 +6,7 @@ months) after DiFX 2.0.1
 - ~~Bug: when nfftchan is more than xmacstridelength in pulsar mode,
   only the first xmacstridelength channels appear properly populated~~
 - ~~Bug: FATAL Mk5DataStream::calculateControlParams:
-  bufferindex\>=bufferbytes: bufferindex=170311680 \>=
+  bufferindex>=bufferbytes: bufferindex=170311680 >=
   bufferbytes=170311680 atsegment = 7~~
 
 <!-- -->
@@ -34,14 +34,14 @@ comes in to make them reality
 
 - LBA format data now scaled roughly correctly (removing the need for
   large ACCOR corrections)
-- There was a bug when xmaclength was \> nfftchan for pulsar
+- There was a bug when xmaclength was > nfftchan for pulsar
   processing - this has been corrected
 - guardns was incorrectly (overzealously) calculated in mpifxcorr
-- "Mk5DataStream::calculateControlParams: bufferindex\>=bufferbytes" bug
+- "Mk5DataStream::calculateControlParams: bufferindex>=bufferbytes" bug
   fixed
 - Low weight reads could result in uninitialized memory
 - Streamstor XLRRead() bug work-around installed several places (read at
-  position 0 before reading at position \> 0)
+  position 0 before reading at position > 0)
 - Fix to pulse calibration data ordering for LSB or reordered channels
 - Pulse Cal amplitude now divided by pulse cal averaging time in seconds
 

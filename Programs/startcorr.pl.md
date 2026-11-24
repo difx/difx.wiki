@@ -30,7 +30,7 @@ For diskbased playback (including non-realtime streaming of remote disk
 data using the mpixcorr eVLBI interface) use startcorr.pl as a wrapper
 for mpirun, e.g.
 
-\> startcorr.pl -machinefile machines -np 10
+> startcorr.pl -machinefile machines -np 10
 /home/vlbi/difx/bin/mpifxcorr v999.input
 
 Note startcorr.pl supports one extra option -monitor to tell mpifxcorr
@@ -43,7 +43,7 @@ described above). To enable control of remove recorders the -hosts
 option is needed with its argument the name of a file (described below).
 E.g.:
 
-\> startcorr.pl -evlbi -machines machines -np 10
+> startcorr.pl -evlbi -machines machines -np 10
 /home/vlbi/bin/mpifxcorr -hosts rec.host v999.input
 
 #### eVLBI hosts file
@@ -55,13 +55,13 @@ which is in the host file but not in the .input file is ignored and any
 antenna which is not in the hosts file is ignored (ie will have to be
 started by hand). The for LBADR recorders the format is
 
-'' \<TelescopeName\> \<RemoteRecorder\> \<DixDataStreamHost\>
-\<Compression\> \<RecordingMode\> \<IPD\>''
+'' <TelescopeName> <RemoteRecorder> <DixDataStreamHost>
+<Compression> <RecordingMode> <IPD>''
 
 while for Mark5b recorders, the format is
 
-'' \<TelescopeName\> \<RemoteRecorder\> \<DixDataStreamHost\>
-\<Mask/TrackRate\> \<Blank\> \<IPD\>''
+'' <TelescopeName> <RemoteRecorder> <DixDataStreamHost>
+<Mask/TrackRate> <Blank> <IPD>''
 
 `TelescopeName`: is the Telescope Name from the .inputfile, usually the
 two letter antenna id (fully capitalized).
@@ -102,9 +102,9 @@ on the MTU and datarate.
 
 |                           |                                                                                      |
 |---------------------------|--------------------------------------------------------------------------------------|
-| -machinefile \<machines\> | MPI machinefile                                                                      |
-| -np \<np\>                | Number of MPI processes to run                                                       |
+| -machinefile <machines> | MPI machinefile                                                                      |
+| -np <np>                | Number of MPI processes to run                                                       |
 | -evlbi                    | Run in realtime eVLBI mode                                                           |
-| -offset \<offset\>        | Offset, in seconds, to delay start of mpifxcorr from "now"                           |
-| -monitor \<monhost\>      | Tell mpifxcorr to connect to monitor server running on host `monhost`                |
-| -hosts \<rechosts\>       | In eVLBI mode, read file `rechosts` and start the appropriate remote eVLBI recorders |
+| -offset <offset>        | Offset, in seconds, to delay start of mpifxcorr from "now"                           |
+| -monitor <monhost>      | Tell mpifxcorr to connect to monitor server running on host `monhost`                |
+| -hosts <rechosts>       | In eVLBI mode, read file `rechosts` and start the appropriate remote eVLBI recorders |

@@ -8,15 +8,15 @@ DiFX 2.0.1 Countdown List (started 2011 Mar 15, WFB)
   the vex file~~
 - ~~difx2fits: weed out clearly bad mpifxcorr-generated Tsys data~~
 - ~~difx2fits: option to average pulse cal tones derived from difx~~
-- ~~mpifxcorr (nativemk5) and mk5daemon: support \> 1024 scans in module
+- ~~mpifxcorr (nativemk5) and mk5daemon: support > 1024 scans in module
   directory~~
 - ~~mpifxcorr (nativemk5) and mk5daemon: test and upgrade to SDK 9.1~~
 - ~~fix pulse cal extraction in case that offset_hz = 0~~
 - ~~ensure pcal interval of 5 MHz works and doesn't generate warnings
   (I'm pretty sure it fails now)~~
 - ~~fix pulse cal phase jitter bug~~
-- ~~Fix occasional bug (\<1% of time?): FATAL
-  Mk5DataStream::calculateControlParms: vlbaoffset\<0: vlbaoffset=-4
+- ~~Fix occasional bug (<1% of time?): FATAL
+  Mk5DataStream::calculateControlParms: vlbaoffset<0: vlbaoffset=-4
   bufferindex=42577916 atsegment=2 readbytes=21288960, framebytes=80640,
   payloadbytes=80000~~
 - ~~vex2difx: set appropriate defaults for pcal extraction~~
@@ -58,7 +58,7 @@ Bug Fixes
 - fractional bit correction for lower sideband got broken in difx 2.0.0.
   Fixed.
 - migrate difxcalculator to DiFX 2; was not complete for DiFX 2.0.0
-- clock offsets \> 1/2 second were not handled properly for Mark5 module
+- clock offsets > 1/2 second were not handled properly for Mark5 module
   playback due to ignoring of `intclockseconds`
 - vex2difx no longer rounds down to zero the subintegration time when
   adjustment is needed for the highest spectral resolutions

@@ -7,7 +7,7 @@ The official plplot documentation is at
 
 |                                            |                                           |
 |:-------------------------------------------|:------------------------------------------|
-| \#include \<cpgplot.h\>                    | \#include \<plplot/plplot.h\>;            |
+| \#include <cpgplot.h>                    | \#include <plplot/plplot.h>;            |
 | cpgbeg(0,"/xs",1,3)                        | plstart("xwin", 1,3)                      |
 | cpgend()                                   | plend();                                  |
 | cpgask(0);                                 | plspause(0);                              |

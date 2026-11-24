@@ -8,19 +8,19 @@ encountered:
 
 | Default Station Assignments |            |            |            |
 |-----------------------------|------------|------------|------------|
-| A \<-\> Ai                  | B \<-\> Bd | C \<-\> Sh | D \<-\> 13 |
-| E \<-\> Wf                  | F \<-\> Eb | G \<-\> Gb | H \<-\> Ho |
-| I \<-\> Ma                  | J \<-\> Cc | K \<-\> Kk | L \<-\> xx |
-| M \<-\> Mc                  | N \<-\> Ny | O \<-\> Kb | P \<-\> Oh |
-| Q \<-\> Tc                  | R \<-\> Zc | S \<-\> Nt | T \<-\> Ts |
-| U \<-\> Ur                  | V \<-\> Wz | W \<-\> xx | X \<-\> On |
-| Y \<-\> Yb                  | Z \<-\> Mh | a \<-\> Ap | b \<-\> Br |
-| c \<-\> Cm                  | d \<-\> Cn | e \<-\> xx | f \<-\> Fd |
-| g \<-\> xx                  | h \<-\> Hn | i \<-\> xx | j \<-\> Jc |
-| k \<-\> Kp                  | l \<-\> La | m \<-\> Mk | n \<-\> Nl |
-| o \<-\> Ov                  | p \<-\> Pt | q \<-\> Qb | r \<-\> Ro |
-| s \<-\> Sc                  | t \<-\> Ti | u \<-\> Ur | v \<-\> Pv |
-| w \<-\> Wb                  | x \<-\> xx | y \<-\> Y  | z \<-\> xx |
+| A <-> Ai                  | B <-> Bd | C <-> Sh | D <-> 13 |
+| E <-> Wf                  | F <-> Eb | G <-> Gb | H <-> Ho |
+| I <-> Ma                  | J <-> Cc | K <-> Kk | L <-> xx |
+| M <-> Mc                  | N <-> Ny | O <-> Kb | P <-> Oh |
+| Q <-> Tc                  | R <-> Zc | S <-> Nt | T <-> Ts |
+| U <-> Ur                  | V <-> Wz | W <-> xx | X <-> On |
+| Y <-> Yb                  | Z <-> Mh | a <-> Ap | b <-> Br |
+| c <-> Cm                  | d <-> Cn | e <-> xx | f <-> Fd |
+| g <-> xx                  | h <-> Hn | i <-> xx | j <-> Jc |
+| k <-> Kp                  | l <-> La | m <-> Mk | n <-> Nl |
+| o <-> Ov                  | p <-> Pt | q <-> Qb | r <-> Ro |
+| s <-> Sc                  | t <-> Ti | u <-> Ur | v <-> Pv |
+| w <-> Wb                  | x <-> xx | y <-> Y  | z <-> xx |
 
 As each station not in the table is found, an *xx* entry in the table
 above is assigned to that station and the corresponding single letter
@@ -29,7 +29,7 @@ this table, or if you wish to assign the single letters that will be
 used for each stations, you must supply a file with new mappings and
 inform `difx2mark4` via an environment variable `HOPS_STATION_CODE`
 which should be the (local or absolute) path to a file with the new
-one-letter \<-\> two-letter pairings. *E.g.*
+one-letter <-> two-letter pairings. *E.g.*
 
 A Aa  
 B Bb  

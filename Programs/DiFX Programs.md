@@ -171,7 +171,7 @@ exist to install these manually if required.
   contents against the vex files specifications
 - `plotDiFX.py` : Given one or more .difx output files, plots amplitude,
   phase and lag information to the screen (overplotting in different
-  colours when \>1 file given) one subband at a time. Loops through the
+  colours when >1 file given) one subband at a time. Loops through the
   records sequentially. FIXME: document in user guide
 - `plotDynamicSpectrum.py` : Given a .difx file, makes a dynamic
   spectrum of the visibilities (either a single baseline or scalar

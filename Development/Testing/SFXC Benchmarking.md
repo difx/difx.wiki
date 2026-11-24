@@ -12,25 +12,25 @@ FRING for antenna X, polarisation Y.
 
 | Correlator run                                         | FRING 1/1 | FRING 3/1 | FRING 1/2 | FRING 3/2 | AVERAGE |
 |:-------------------------------------------------------|-----------|-----------|-----------|-----------|---------|
-| DiFX 128-\>32 channels                                 | 432       | 428       | 365       | 364       | **397** |
-| VHWC 128-\>32 channels                                 | 481       | 476       | 376       | 378       | **427** |
-| SFXC 256-\>32 channels via lag (zero pad+Hann)         | 544       | 548       | 440       | 433       | **491** |
-| SFXC 256-\>32 channels via lag (zero pad)              | 608       | 616       | 460       | 455       | **534** |
-| SFXC 256-\>32 channels via lag (zero pad+Rect)         | 595       | 604       | 447       | 442       | **522** |
-| SFXC 256-\>32 channels via freq boxcar (zero pad+Hann) | 422       | 424       | 358       | 352       | **389** |
+| DiFX 128->32 channels                                 | 432       | 428       | 365       | 364       | **397** |
+| VHWC 128->32 channels                                 | 481       | 476       | 376       | 378       | **427** |
+| SFXC 256->32 channels via lag (zero pad+Hann)         | 544       | 548       | 440       | 433       | **491** |
+| SFXC 256->32 channels via lag (zero pad)              | 608       | 616       | 460       | 455       | **534** |
+| SFXC 256->32 channels via lag (zero pad+Rect)         | 595       | 604       | 447       | 442       | **522** |
+| SFXC 256->32 channels via freq boxcar (zero pad+Hann) | 422       | 424       | 358       | 352       | **389** |
 | SFXC 32 channels (zero pad+Hann)                       | 520       | 523       | 415       | 411       | **467** |
 | SFXC 128 channels (zero pad+Hann)                      | 628       | 631       | 553       | 545       | **589** |
-| SFXC 128-\>32 channels via AIPS (zero pad+Hann)        | 432       | 433       | 367       | 362       | **398** |
+| SFXC 128->32 channels via AIPS (zero pad+Hann)        | 432       | 433       | 367       | 362       | **398** |
 | w/4 channel boxcar smoothing in FRING                  |           |           |           |           |         |
-| DiFX 128-\>32 channels                                 | 669       | 664       | 554       | 553       | **610** |
-| VHWC 128-\>32 channels                                 | 689       | 683       | 520       | 521       | **603** |
-| SFXC 256-\>32 channels via lag (zero pad+Hann)         | 658       | 666       | 511       | 504       | **584** |
-| SFXC 256-\>32 channels via lag (zero pad)              | 663       | 676       | 478       | 473       | **572** |
-| SFXC 256-\>32 channels via lag (zero pad+Rect)         | 649       | 662       | 462       | 458       | **557** |
-| SFXC 256-\>32 channels via freq boxcar (zero pad+Hann) | 652       | 657       | 539       | 529       | **594** |
+| DiFX 128->32 channels                                 | 669       | 664       | 554       | 553       | **610** |
+| VHWC 128->32 channels                                 | 689       | 683       | 520       | 521       | **603** |
+| SFXC 256->32 channels via lag (zero pad+Hann)         | 658       | 666       | 511       | 504       | **584** |
+| SFXC 256->32 channels via lag (zero pad)              | 663       | 676       | 478       | 473       | **572** |
+| SFXC 256->32 channels via lag (zero pad+Rect)         | 649       | 662       | 462       | 458       | **557** |
+| SFXC 256->32 channels via freq boxcar (zero pad+Hann) | 652       | 657       | 539       | 529       | **594** |
 | SFXC 32 channels (zero pad+Hann)                       | 642       | 649       | 500       | 494       | **571** |
 | SFXC 128 channels (zero pad+Hann)                      | 848       | 851       | 694       | 685       | **769** |
-| SFXC 128-\>32 channels via AIPS (zero pad+Hann)        | 649       | 653       | 535       | 527       | **591** |
+| SFXC 128->32 channels via AIPS (zero pad+Hann)        | 649       | 653       | 535       | 527       | **591** |
 
 The bandpasses show that DiFX and VHWC are very similar, while SFXC is
 "smoother". It looks like the channel response of SFXC is much wider,

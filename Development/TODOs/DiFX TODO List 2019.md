@@ -108,7 +108,7 @@
        * Jenkins -> vlbi-mgr.ira.inaf.it:8080 - login using Google credentials. (Matteo, John)
     * interlaced vdif issue - why does turning interlacing on not always fix the missing data? (GC, AD)
       * Likely fixed
-    * <del>Investigate: 10-node performance hit at WACO (WB)</del>
+    * ~~Investigate: 10-node performance hit at WACO (WB)~~
       * Presumably no longer an issue -- Phillip to confirm
     * evlbi
       * reconnection/long term drop-outs (CP)

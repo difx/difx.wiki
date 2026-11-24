@@ -7,8 +7,8 @@
   file~~
 - ~~Add large (~1 TB) dataset with variety of modes on Data Fabric
   (CR)~~
-  - \<del\>Synchronize data fabric test datasets at several sites.
-    (Bonn, Curtin, NRAO) \</del\>
+  - ~~Synchronize data fabric test datasets at several sites.
+    (Bonn, Curtin, NRAO)~~
   - Regression testing scripts (AD)
 - ~~Amplitude correction for primary beam effects for multifield
   projects (available in AIPS now, but not fully tested)~~
@@ -17,10 +17,10 @@
 
 ##### Medium Priority
 
-- \<del\>A watchdog which can kill an unresponsive job after a
-  configurable amount of time (HR) \</del\>
+- ~~A watchdog which can kill an unresponsive job after a
+  configurable amount of time (HR)~~
 - Timerange selection in difx2fits
-- \<del\>Speed up interlaced VDIF code for nativemk5datastream \</del\>
+- ~~Speed up interlaced VDIF code for nativemk5datastream~~
 - Fix the problem where interlaced VDIF packets don't all start at the
   same time for all threads
 - Find and fix the millions of MODE errors that sometimes occur (ATD)

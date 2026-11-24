@@ -29,7 +29,7 @@ rank 0, the next rank 1, and so on. mpifxcorr makes use of the "rank" to
 assign to each process its purpose. Rank 0 is always the manager node.
 In a correlation with N datastreams, ranks 1 through N are datastream
 nodes, ordered by their occurrence in the .input file. The remainder
-(rank \> N) are processing nodes.
+(rank > N) are processing nodes.
 
 #### Supported MPI implementations
 

@@ -18,7 +18,7 @@ correlator attempts to cross-multiply, the start of the results vector
 must be pulled back into cache. This in turn bumps out the middle of the
 result vector, and so on. Basically, nothing lives in cache for more
 than one cycle. This is bad news! Waiting on cache misses kills the
-correlator performance - DiFX1.5 sees factors of \>5 slowdown as soon as
+correlator performance - DiFX1.5 sees factors of >5 slowdown as soon as
 you blow the cache limit (about 512 channels/band for 10 stations, 256
 Mbps).
 

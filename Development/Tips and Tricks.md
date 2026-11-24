@@ -7,7 +7,7 @@
 
 ## Compile and load ATLOD
 
-**`ATLOD should be included with all versions of AIPS now`**
+**ATLOD should be included with all versions of AIPS now**
 
 slalib is not needed if you replace libate by a dummy routine:
 
@@ -36,7 +36,7 @@ following steps:
 1\. Add stub comment code to yor files, making sure to use legal comment
 characters. Example for c++:
 
-``` c++
+```c++
 //===========================================================================
 // SVN properties (DO NOT CHANGE)
 //

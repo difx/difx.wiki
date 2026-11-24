@@ -2,8 +2,7 @@
 
 The following are some useful subversion commands
 
-A useful reference is
-<http://svnbook.red-bean.com/en/1.4/svn.branchmerge.commonuses.html>
+A useful reference is [Version Control with Subversion (v1.4) by Collins-Sussman, Fitzpatrick & Pilato](svnbook.red-bean.com/en/1.4/svn.branchmerge.commonuses.html).
 
 #### Create a branch
 

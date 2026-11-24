@@ -17,7 +17,7 @@ The algorithm I envision works as follows:
 2\. for the duration of an accumulation period, fold the voltage data,
 V, into this array:
 
-for(i = 0; i \< nsamples; i++) A\[i % N\] += V\[i\]
+for(i = 0; i < nsamples; i++) A\[i % N\] += V\[i\]
 
 3\. Perform a real-to-complex Fourier transform on this array into an
 N/2 element complex array B

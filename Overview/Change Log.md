@@ -127,7 +127,7 @@ PolConvert. Release tagged on 02 May 2022, and essentially frozen since
 - PolConvert updated to v1.8.4-like release
 - m6support version 0.36 from r10260
 - vex2difx outputband support (v2d SETUP section 'addOutputBand =
-  freq@\<skyfreq_USB_MHz\>/bw@\<bandwidth_MHz\>')
+  freq@<skyfreq_USB_MHz>/bw@<bandwidth_MHz>')
 - mpifxcorr outputband support (new .input file TARGET FREQ keyword
   under BASELINE)
 - difx2fits/difio and difx2mark4 support for for .input file TARGET FREQ
@@ -274,7 +274,7 @@ the nitty gritty.
 - mpifxcorr can be provided a new stop time via a DifxParameter message;
   results in clean shutdown at that time.
 - mpifxcorr can extract pulse cals with tone spacing smaller than 1 MHz
-- Support for Intel Performance Primitives version \> 9 (specfically IPP
+- Support for Intel Performance Primitives version > 9 (specfically IPP
   2018 and 2019)
   - These newer IPP versions are more readily available than earlier
     versions
@@ -300,7 +300,7 @@ the nitty gritty.
 
 - mpifxcorr: Retry on NFS open errors of kind: "EAGAIN Resource
   temporarily unavailable"
-- mpifxcorr: Fix weight issue when the parameter nBufferedFFTs \> 1
+- mpifxcorr: Fix weight issue when the parameter nBufferedFFTs > 1
 - startdifx/genmachines: Fixes for cases when multiple input files are
   provided
 - python 2 scripts now explicitly call python2
@@ -325,7 +325,7 @@ the nitty gritty.
 - The .threads file must now exist; previously (before the change to
   only have manager read these files), a missing .threads file would
   cause each core process instance to have a single thread.
-- "difx_monitor" won't compile with IPP \>= 9
+- "difx_monitor" won't compile with IPP >= 9
 
 ## DiFX 2.5.5 (Released 24 Oct 2022)
 
@@ -338,7 +338,7 @@ This is a minor bugfix release, primarily for (EU)VGOS.
     not expect more values to be provided than actual recorded
     frequencies present
   - removed obsolete warning about 10 MHz PCal not being supported
-- genmachines corrected to support December i.e. doy\>=335
+- genmachines corrected to support December i.e. doy>=335
 - genmachines with support for Mark6 with multiple expansion chassis
 - updates to PolConvert scripting
 
@@ -357,7 +357,7 @@ enhancements from the DiFX 2.6 series.
   - support Mark6 MSNs i.e. MSNs that contain '%'
 - Difx2mark4
   - support PCal data from multi-datastream correlation
-  - option '-e \<expt nr\>' additionally propagates the experiment
+  - option '-e <expt nr>' additionally propagates the experiment
     number into the generated root files
   - backported the options -w for mixed-bandwidth data, and -g for
     filtering freq groups
@@ -604,7 +604,7 @@ transition to 2.6.
 - mpifxcorr: new file/mk5 based vdif/mark5b datastream (faster and more
   robust)
 - mark5access: implement work-around for buggy kernel-driver
-  combinations; Mark5 read sizes \>20 MB now allowed
+  combinations; Mark5 read sizes >20 MB now allowed
 - utilities: some new command line tools for mk5b and vdof files (vsum,
   mk5bsum, vmux, mk5bfix)
 - all packages: mk5 support for mark5a/b with sdk9
@@ -703,15 +703,15 @@ change within a major (2-part version) DiFX release.
 
 - mpifxcorr: LBA format data now scaled roughly correctly (removing the
   need for large ACCOR corrections).
-- mpifxcorr: There was a bug when xmaclength was \> nfftchan for pulsar
+- mpifxcorr: There was a bug when xmaclength was > nfftchan for pulsar
   processing. This has been corrected.
 - mpifxcorr: guardns was incorrectly (overzealously) calculated.
 - mpifxcorr: Mk5DataStream::calculateControlParams:
-  bufferindex\>=bufferbytes bug fixed.
+  bufferindex>=bufferbytes bug fixed.
 - mpifxcorr: Low weight reads could result in uninitialized memory;
   fixed.
 - mpifxcorr: Streamstor XLRRead() bug work-around installed several
-  places (read at position 0 before reading at position \> 0). This is
+  places (read at position 0 before reading at position > 0). This is
   thought not to be needed with Conduant SDK 9.2 but the work-around has
   no performance impact.
 - mpifxcorr: Fix to pulse calibration data ordering for LSB or reordered
@@ -727,7 +727,7 @@ change within a major (2-part version) DiFX release.
 - mpifxcorr: now terminates correctly for all short jobs. Previously it
   hung for jobs with a number of subints between nCores and 4 x nCores
 - mpifxcorr: Correctly scale cross-correlation amplitudes for pulsar
-  binning when using Tsys\>0 (accounts for varying \# samples per bin
+  binning when using Tsys>0 (accounts for varying \# samples per bin
   c.f. nominal)
 - mpifxcorr: Lower side-band pulse cal tones had sign error. Fixed.
 
@@ -801,7 +801,7 @@ change within a major (2-part version) DiFX release.
 -  mpifxcorr: Fractional bit correction for lower sideband got broken in
   difx 2.0.0. Fixed.
 -  difxcalculator: Migrated to DiFX 2; was not complete for DiFX 2.0.0
--  mpifxcorr: Clock offsets \> 1/2 second were not handled properly for
+-  mpifxcorr: Clock offsets > 1/2 second were not handled properly for
   Mark5 module playback due to ignoring of intclockseconds
 -  vex2difx: no longer rounds down to zero the subintegration time when
   adjustment is needed for the highest spectral resolutions

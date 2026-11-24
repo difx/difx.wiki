@@ -5,8 +5,8 @@
 Current release schedule as of Jan 5, 2023:
 
 - ~~Create 2.8 branch from trunk Nov 4, 2022~~
-- \<del\> Update difxbuild by Nov 8, 2022 (support 2.8 branch and 2.8.1
-  tag)\</del\>
+- ~~Update difxbuild by Nov 8, 2022 (support 2.8 branch and 2.8.1
+  tag)~~
 - ~~Update installdifx by Nov 8, 2022 (support 2.8 branch and 2.8.1
   tag)~~
 - ~~Announce branch to difx-users list by Nov 9, 2022~~

@@ -48,7 +48,7 @@ the database server):
     mysql -h <DBSERVER> -u root -p < difxdb_mysql_full_1_0.sql 
     mysql -h <DBSERVER> -u root -p < difxdb_data.sql
 
-where \<DBSERVER\> referes to the IP adress of your DB server. root is
+where <DBSERVER> referes to the IP adress of your DB server. root is
 the mysql root user (not the system root) and you will be asked for the
 database root user password accordingly.
 
@@ -116,12 +116,12 @@ systems and might differ for other linux distributions:
     python-sqlalchemy
     MySQL-python (or relevant package for a different DB server)
 
-\<del\>==== pybarcode ====
+~~==== pybarcode ====
 
 pybarcode is typically not included in linux distros by default and must
 be installed manually if you plan to use the comedia tool (see below).
 Download pybarcode from <https://pypi.python.org/pypi/pyBarcode/>
 
-after unpacking run (as root): `python setup.py install`\</del\>
+after unpacking run (as root): `python setup.py install`~~
 
 **TO BE CONTINUED**

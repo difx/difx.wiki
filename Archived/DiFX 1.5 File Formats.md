@@ -1,119 +1,112 @@
 # DiFX1.5 File Formats
 
-There's 5 main ascii files you need to run a correlation (6 if you're
-doing pulsar binning) - only one of them is really very complex. I'll
-start with the easiest and work my way up. Remember, check out the
-examples for more info, or these examples for some much more complicated
-setups including pulsar binning. Whenever a keyword/value pair is
-referred to, the value begins at the 21st character. Also, sorry the
-tabs don't come out properly in the example delay and uvw file snippets
-on this page.
+There's 5 main ascii files you need to run a correlation (6 if you're doing pulsar binning) - only one of them is really very complex. I'll start with the easiest and work my way up. Remember, check out the examples for more info, or these examples for some much more complicated setups including pulsar binning. Whenever a keyword/value pair is referred to, the value begins at the 21st character. Also, sorry the tabs don't come out properly in the example delay and uvw file snippets on this page.
 
 ## The machine file
 
-Simple - 1 line per node of the correlation. If you request more nodes
-than this file has lines, mpi will wrap back to the start - not
-efficient. An example for a 10 node correlation on the Swinburne cluster
-might be:
+Simple - 1 line per node of the correlation. If you request more nodes than this file has lines, mpi will wrap back to the start - not efficient. An example for a 10 node correlation on the Swinburne cluster might be:
 
-    tera01
-    tera02
-    tera03
-    tera04
-    tera05
-    tera06
-    tera07
-    tera08
-    tera09
-    tera10
+```
+tera01
+tera02
+tera03
+tera04
+tera05
+tera06
+tera07
+tera08
+tera09
+tera10
+```
 
 ## The threads file
 
-Just as simple as the machine file, the threads file details how many
-threads you want for each node that will be a Core. So if there's 10
-nodes, and this is 3 station experiment, there will be 10 - 3
-(datastreams) - 1 (manager) = 6 Core nodes. That means your threads file
-should be at least 6 lines long. It starts with one line telling how
-many Cores there can be, and then has Ncores lines with just a number
-per line. That number is how many threads for that node. So it looks
-something like:
+Just as simple as the machine file, the threads file details how many threads you want for each node that will be a Core. So if there's 10 nodes, and this is 3 station experiment, there will be 10 - 3 (datastreams) - 1 (manager) = 6 Core nodes. That means your threads file should be at least 6 lines long. It starts with one line telling how many Cores there can be, and then has Ncores lines with just a number per line. That number is how many threads for that node. So it looks something like:
 
-    NUMBER OF CORES: 6 
-    2
-    2
-    2
-    2
-    2
-    2
+```
+NUMBER OF CORES: 6 
+2
+2
+2
+2
+2
+2
+```
 
-In this example, tera05, tera06,...tera10 have 2 threads each. This is
-sensible when you have a dual-core machine, or one with hyperthreading.
-Being able to specify the threads on a per-node basis lets you squeeze
-the best performance out of a heterogenous cluster.
+In this example, tera05, tera06,...tera10 have 2 threads each. This is sensible when you have a dual-core machine, or one with hyperthreading. Being able to specify the threads on a per-node basis lets you squeeze the best performance out of a heterogenous cluster.
 
 ## The uvw file
 
-This has the precomputed uvw values (in metres) for each telescope in
-the correlation. It starts off with some keyword/value information on
-the telescopes and the timerange covered, and then lists the uvw values
-at a number of points in each scan. In more detail: 6 keyword value
-lines for the date and time eg:
+This has the precomputed uvw values (in metres) for each telescope in the correlation. It starts off with some keyword/value information on the telescopes and the timerange covered, and then lists the uvw values at a number of points in each scan. In more detail: 
 
-    START YEAR:         2007
-    START MONTH:        1
-    START DAY:          27
-    START HOUR:         0
-    START MINUTE:       59
-    START SECOND:       0.0
+6 keyword value lines for the date and time eg:
 
-A keyword/value pair indicating the time in seconds between uvw
-measurements in the file eg:  
-INCREMENT (SECS): 1 A table of the antennas in the file, with their
-location, mount and axis offset, eg:  
-NUM TELESCOPES: 3
+```
+START YEAR:         2007
+START MONTH:        1
+START DAY:          27
+START HOUR:         0
+START MINUTE:       59
+START SECOND:       0.0
+```
 
-    TELESCOPE 0 NAME:   PKS
-    TELESCOPE 0 MOUNT:  azel
-    TELESCOPE 0 X (m):  -4554231.656
-    TELESCOPE 0 Y (m):  2816759.097
-    TELESCOPE 0 Z (m):  -3454036.085
-    TELESCOPE 1 NAME:   CATW172
-    TELESCOPE 1 MOUNT:  azel
-    TELESCOPE 1 X (m):  -4751111.121
-    TELESCOPE 1 Y (m):  2792597.147
-    TELESCOPE 1 Z (m):  -3200491.7
-    TELESCOPE 2 NAME:   MOPRA
-    TELESCOPE 2 MOUNT:  azel
-    TELESCOPE 2 X (m):  -4682768.63
-    TELESCOPE 2 Y (m):  2802619.06
-    TELESCOPE 2 Z (m):  -3291759.9
+A keyword/value pair indicating the time in seconds between uvw measurements in the file eg: 
+
+`INCREMENT (SECS): 1` 
+
+A table of the antennas in the file, with their location, mount and axis offset, eg: 
+
+`NUM TELESCOPES: 3`
+
+```
+TELESCOPE 0 NAME:   PKS
+TELESCOPE 0 MOUNT:  azel
+TELESCOPE 0 X (m):  -4554231.656
+TELESCOPE 0 Y (m):  2816759.097
+TELESCOPE 0 Z (m):  -3454036.085
+TELESCOPE 1 NAME:   CATW172
+TELESCOPE 1 MOUNT:  azel
+TELESCOPE 1 X (m):  -4751111.121
+TELESCOPE 1 Y (m):  2792597.147
+TELESCOPE 1 Z (m):  -3200491.7
+TELESCOPE 2 NAME:   MOPRA
+TELESCOPE 2 MOUNT:  azel
+TELESCOPE 2 X (m):  -4682768.63
+TELESCOPE 2 Y (m):  2802619.06
+TELESCOPE 2 Z (m):  -3291759.9
+```
 
 A keyword/value pair for the number of scans in the file eg:  
-NUM SCANS: 442 Then, for each scan, we have the a short header detailing
-the start point (in units of the \`increment' specified above), number
-of points in this scan, and source information:  
-SCAN 0 POINTS: 3660
 
-    SCAN 0 START PT:    0
-    SCAN 0 SRC NAME:    2255-282
-    SCAN 0 SRC RA:      6.01309290672888
-    SCAN 0 SRC DEC:     -0.488213469533334
+`NUM SCANS: 442` 
 
-This is followed by N lines of uvw information, where N is three more
-than the number of points in the scan. The 3 extra points are 1 before
-the start of the scan, the end of the scan, and one after the end of the
-scan. They are necessary to allow quadratic interpolation of the uvws in
-DiFX.  
-The lines themselves consist of 3 double precision values per telescope
-(u,v,w) separated by tabs:  
+Then, for each scan, we have the a short header detailing the start point (in units of the increment specified above), number of points in this scan, and source information:  
+
+`SCAN 0 POINTS: 3660`
+
+```
+SCAN 0 START PT:    0
+SCAN 0 SRC NAME:    2255-282
+SCAN 0 SRC RA:      6.01309290672888
+SCAN 0 SRC DEC:     -0.488213469533334
+```
+
+This is followed by N lines of uvw information, where N is three more than the number of points in the scan. The 3 extra points are 1 before the start of the scan, the end of the scan, and one after the end of the scan. They are necessary to allow quadratic interpolation of the uvws in DiFX.  
+
+The lines themselves consist of 3 double precision values per telescope (u,v,w) separated by tabs:
+
+``` 
 RELATIVE INC -1: -4422923.400427 -1635977.07993768 4285656.48881794
 -4480653.93533355 -1323071.2766 4431 4334515.70411182 -4462108.79816306
 -1434876.53542624 4318494.43016203 -3908986.436378 -2596355.30353404
-4305222.82165622 -4262266.22917909 -1845427.2806343 4361869.43587185 In
-this example, PKS u=-4422923.400427m, v=-1635977.07993768m,
-w=4285656.48881794m, CATW172 u=-4480653.93533355m ...  
-The next scan information follows immediately after the last line of the
-previous scan:  
+4305222.82165622 -4262266.22917909 -1845427.2806343 4361869.43587185 
+```
+
+In this example, PKS u=-4422923.400427m, v=-1635977.07993768m, w=4285656.48881794m, CATW172 u=-4480653.93533355m ...  
+
+The next scan information follows immediately after the last line of the previous scan:  
+
+```
 RELATIVE INC 3661: -3469314.08270723 -1139659.67209665 5222122.07593112
 -3474925.64487348 -822771.36799 4098 5278517.03745916 -3474594.52514974
 -935763.342832722 5260248.94742375 -3087756.61648574 -2156383.35833915
@@ -122,6 +115,7 @@ RELATIVE INC 3661: -3469314.08270723 -1139659.67209665 5222122.07593112
     SCAN 1 POINTS:      720
     SCAN 1 START PT:    3660
     ...
+```
 
 ## The delay file
 
@@ -132,39 +126,38 @@ followed by a telescope table, as with the uvw file. However, in the
 delay file, only the telescope's names are given (rather than name, xyz
 and mount) ie:
 
-    NUM TELESCOPES:     3
-    TELESCOPE 0 NAME:   PKS
-    TELESCOPE 1 NAME:   CATW172
-    TELESCOPE 2 NAME:   MOPRA
+```
+NUM TELESCOPES:     3
+TELESCOPE 0 NAME:   PKS
+TELESCOPE 1 NAME:   CATW172
+TELESCOPE 2 NAME:   MOPRA
+```
 
-The same NUMBER OF SCANS line follows, and then the actual delay
-information. The scan header is identical to the uvw scan header except
-with the RA and DEC information removed, ie:  
+The same NUMBER OF SCANS line follows, and then the actual delay information. The scan header is identical to the uvw scan header except with the RA and DEC information removed, ie:  
+
+```
 SCAN 0 POINTS: 3660
 
     SCAN 0 START PT:    0
     SCAN 0 SRC NAME:    2255-282
+```
 
-As with the uvw file, there are 3 extra lines per scan of delay info.
-Each line of the scan block consists of one double precision number per
-telescope, tab separated, which is the geometric delay in microseconds
-for that telescope:  
+As with the uvw file, there are 3 extra lines per scan of delay info. Each line of the scan block consists of one double precision number per telescope, tab separated, which is the geometric delay in microseconds for that telescope:  
+
+```
 RELATIVE INC -1: 14296.7612598859 14459.6988020343 14406.2729168216
-14362.0826380644 14550.9768424 732 In this example, the geometric delay
-for PKS is 14296.7612598859, CATW172 is 14459.6988020343, ...
+14362.0826380644 14550.9768424 732
+```
+
+In this example, the geometric delay for PKS is 14296.7612598859, CATW172 is 14459.6988020343, ...
 
 ## The correlator input file
 
-This is of necessity a fairly complex file, and fairly long, although
-typically a lot of it is just repetition for different baselines and
-telescopes, and easy to generate automatically from the vex file. It is
-divided into a series of tables, which I will go through in turn.
+This is of necessity a fairly complex file, and fairly long, although typically a lot of it is just repetition for different baselines and telescopes, and easy to generate automatically from the vex file. It is divided into a series of tables, which I will go through in turn.
 
 ### The common settings table
 
-This contains general information such as time range, and the paths to
-the other ascii files described above. The necessary keywords are shown
-below, with notes if the meaning is not obvious:
+This contains general information such as time range, and the paths to the other ascii files described above. The necessary keywords are shown below, with notes if the meaning is not obvious:
 
     DELAY FILENAME:     {the delay file path}
     UVW FILENAME:       {the uvw file path}
@@ -505,7 +498,7 @@ things as well which isn't covered here.
 
 This is pretty simple - it gives links to the polyco file(s) containing
 pulse prediction information (see the program
-[TEMPO](http://www.atnf.csiro.au/research/pulsar/tempo/ref_man_sections/tz-polyco.txt)
+TEMPO
 for a description of the polyco file format), and specifies where the
 bin end-points are set. It also gives the option to "scrunch" the binned
 data. If SCRUNCH is true, each bin is scaled by its corresponding weight

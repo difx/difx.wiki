@@ -125,7 +125,7 @@ which influence a good size for this buffer:
     (reading from a file, network stream or module) is efficient; this
     typically means not too small, at least ~10 MB
 5.  But some limitations with the Mark5 system can conflict with this;
-    on certain linux kernels, a read size \>8 MB from a Mark5 module
+    on certain linux kernels, a read size >8 MB from a Mark5 module
     will lead to corrupted data
 
 If you start with an appropriate subintegration size, then choosing an

@@ -84,7 +84,7 @@ rsh vs ssh, path to mpifxcorr)
 - ssh into one of the remote hosts and rerun "ldd
   \$DIFXROOT/bin/mpifxcorr"
 - ssh localhost ldd \$DIFX/bin/mpifxcorr
-- ssh \<REMHOST\> ldd \$DIFX/bin/mpifx
+- ssh <REMHOST> ldd \$DIFX/bin/mpifx
 
 ## Python programs die due to Non-ASCII characters
 

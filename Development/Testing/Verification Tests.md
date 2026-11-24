@@ -20,8 +20,8 @@
 | Zoom band inside USBxLSB            |         |          |
 | Band matching wide USB - narrow USB |         |          |
 | Band matching wide LSB - narrow USB |         |          |
-| Frequency \>50 GHz                  |         |          |
-| LO offset of \>1 kHz                |         |          |
+| Frequency >50 GHz                  |         |          |
+| LO offset of >1 kHz                |         |          |
 | Pulsar binning of a MSP             |         |          |
 | Geodetic setup data                 |         |          |
 | Multiple phase centres              |         |          |

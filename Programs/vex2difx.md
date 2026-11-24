@@ -107,23 +107,23 @@ decoding infrastructure has been added that give more flexibility. With
 this formats, either in vex or `.v2d` files can be specified in one of
 several ways:
 
-- \<fmt\>
-- \<fmt\>/\<threads\>/\<size\>/\<bits\> e.g.,
+- <fmt>
+- <fmt>/<threads>/<size>/<bits> e.g.,
   INTERLACEDVDIF/3:2:1:0/5032/2 or VDIF/7,8/8032/2 *VDIF only*
   - The comma separator for threads must be used within a `.vex` file
   - The colon separator for threads must be used within a `.v2d` file
-- \<fmt\>/\<size\>/\<bits\> e.g., VDIF/5032/2, VDIFC/8032/8 *VDIF only*
-- \<fmt\>\<size\> e.g., VDIF5032 *VDIF only*
-- \<fmt\>\_\<size\>-\<Mbps\>-\<nChan\>-\<bits\> e.g., VDIF_5032-2048-4-2
-- \<fmt\>/\<size\> e.g. VDIF/8032 (\<size\> \< 32, bits assumed to be 2)
+- <fmt>/<size>/<bits> e.g., VDIF/5032/2, VDIFC/8032/8 *VDIF only*
+- <fmt><size> e.g., VDIF5032 *VDIF only*
+- <fmt>\_<size>-<Mbps>-<nChan>-<bits> e.g., VDIF_5032-2048-4-2
+- <fmt>/<size> e.g. VDIF/8032 (<size> < 32, bits assumed to be 2)
   *VDIF ONLY*
-- \<fmt\>/\<bits\> e.g. VDIFC/8 (\<bits\> \< 32, framesize assumed to be
+- <fmt>/<bits> e.g. VDIFC/8 (<bits> < 32, framesize assumed to be
   ??) *VDIF ONLY*
-- \<fmt\>1\_\<fanout\> e.g., VLBA1_4 *VLBA and Mark4 only*
-- \<fmt\>-\<Mbps\>-\<nChan\>-\<bits\>
-- \<fmt\>1\_\<fanout\>-\<Mbps\>-\<nChan\>-\<bits\> *VLBA and Mark4 only*
+- <fmt>1\_<fanout> e.g., VLBA1_4 *VLBA and Mark4 only*
+- <fmt>-<Mbps>-<nChan>-<bits>
+- <fmt>1\_<fanout>-<Mbps>-<nChan>-<bits> *VLBA and Mark4 only*
 
-The format class, \<fmt\>, can be one of the following:
+The format class, <fmt>, can be one of the following:
 
 - VDIF
 - VDIFL (legacy VDIF)
@@ -252,7 +252,7 @@ position, name, or clock/LO offsets, to be adjusted.
 | Parameter name | Type    | Units | Default            | Comments                                                                                                                                                                                                                                                                                                                                                                               |
 |----------------|:--------|-------|:-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | name           | string  |       |                    | New name to assign to this antenna                                                                                                                                                                                                                                                                                                                                                     |
-| polSwap        | bool    |       | False              | Swap the polarizations (i.e. L \<-\> R) for this antenna                                                                                                                                                                                                                                                                                                                               |
+| polSwap        | bool    |       | False              | Swap the polarizations (i.e. L <-> R) for this antenna                                                                                                                                                                                                                                                                                                                               |
 | clockOffset    | float   | us    | vex value          | Overrides the clock offset value from the vex file                                                                                                                                                                                                                                                                                                                                     |
 | clockRate      | float   | us/s  | vex value          | Overrides the clock offset rate value from the vex file; used in conjunction with clockEpoch                                                                                                                                                                                                                                                                                           |
 | clockEpoch     | date    |       | vex value          | Overrides the epoch of the clock rate value; should be set if clockRate parameter is set (defaults to MJD 50000)                                                                                                                                                                                                                                                                       |
@@ -265,7 +265,7 @@ position, name, or clock/LO offsets, to be adjusted.
 | file           | strings |       | (none)             | A comma separated list of files that will be copied verbatim to the DATA TABLE of the input file                                                                                                                                                                                                                                                                                       |
 | filelist       | string  |       |                    | A filename listing files for the DATA TABLE and optionally mjdStart and mjdStop for each                                                                                                                                                                                                                                                                                               |
 | networkPort    | int     |       |                    | the eVLBI network port to use. This forces NETWORK media type in .input                                                                                                                                                                                                                                                                                                                |
-| windowSize     | int     |       |                    | TCP window size for eVLBI. Set to \<0 for UDP                                                                                                                                                                                                                                                                                                                                          |
+| windowSize     | int     |       |                    | TCP window size for eVLBI. Set to <0 for UDP                                                                                                                                                                                                                                                                                                                                          |
 | UDP_MTU        | int     |       |                    | Same as setting windowSize to negative of value                                                                                                                                                                                                                                                                                                                                        |
 | vsn            | string  |       |                    | Override the Mark5 Module to be used                                                                                                                                                                                                                                                                                                                                                   |
 | zoom           | string  |       |                    | Uses the global zoom configuration with matching name for this antenna, e.g., zoom=Zoom1 will match the ZOOM block called Zoom1                                                                                                                                                                                                                                                        |
@@ -384,7 +384,7 @@ be overridden with an nBand parameter.
 | file           | strings |       | (none)  | A comma separated list of files that will be copied verbatim to the DATA TABLE of the input file |
 | filelist       | string  |       |         | A filename listing files for the DATA TABLE and optionally mjdStart and mjdStop for each         |
 | networkPort    | int     |       |         | the eVLBI network port to use. This forces NETWORK media type in .input                          |
-| windowSize     | int     |       |         | TCP window size for eVLBI. Set to \<0 for UDP                                                    |
+| windowSize     | int     |       |         | TCP window size for eVLBI. Set to <0 for UDP                                                    |
 | UDP_MTU        | int     |       |         | Same as setting windowSize to negative of value                                                  |
 | vsn            | string  |       |         | Override the Mark5 Module to be used                                                             |
 | fake           | bool    |       | False   | enable a fake data source                                                                        |
@@ -449,7 +449,7 @@ multifield projects).
 | freqId               | int list |       | none       | a comma separated list of integers that are freq table indices to select which bands to correlate; default is to correlate all. **Note:** this should be used to select parent bands for zoom frequencies if difx2fits is to be run. **Note2:** freq table indices usable for freqId are found in the .input file FREQ TABLE section |
 | phasedArray          | string   |       |            | if specified, tells DiFX to produce a phased array output instead of cross correlations, using the setup specified in this phased array config file                                                                                                                                                                                  |
 | outputBandwidth      | float    | MHz   | none       | if specified, enables DiFX 2.7 outputband mode and auto-determines bands that fit the VEX frequency setups                                                                                                                                                                                                                           |
-| addOutputBand        | string   |       | none       | if specified, enables DiFX 2.7 outputband mode and adds an explicitly specified outputband, syntax freq@\<sky freq low edge MHz\>/bw@\<bandwidth MHz\>                                                                                                                                                                               |
+| addOutputBand        | string   |       | none       | if specified, enables DiFX 2.7 outputband mode and adds an explicitly specified outputband, syntax freq@<sky freq low edge MHz>/bw@<bandwidth MHz>                                                                                                                                                                               |
 
 ### EOP sections
 

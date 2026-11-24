@@ -11,21 +11,21 @@
   - ~~Update DB schema (HR)~~
   - ~~Add database abstraction layer (HR)~~
   - ~~generalize difxqueue / difxdaemon /difxarch~~
-- \<del\>Geodetic verification \</del\>
+- ~~Geodetic verification~~
 - ~~Bug tracking/ feature request system~~
-- ~~refactoring difxcalculator, vex2difx, dif2fits, difx2mark4 -\>
+- ~~refactoring difxcalculator, vex2difx, dif2fits, difx2mark4 ->
   difxio~~
 - Choose framework for unit testing. Implement test cases (JM)
 - ~~Add support for processing multiple scans to difx2mark4~~
-- \<del\> Add package config files for IPP5,6,7, and transition setup
-  script to make use of these \</del\>
+- ~~Add package config files for IPP5,6,7, and transition setup
+  script to make use of these~~
 
 ##### Medium Priority
 
 - Add DiFX diagnostics
 - Documentation
   - Doxygen of mpifxcorr source
-  - ~~Difx Users guide -\> svn and wiki~~
+  - ~~Difx Users guide -> svn and wiki~~
   - Documentation of mpifxcorr internals (buffers etc.)
   - ~~benchmarking scripts / strategies~~
 - Documentation Algorithms

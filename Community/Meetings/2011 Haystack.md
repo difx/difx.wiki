@@ -7,35 +7,7 @@ software correlator. If you have any questions about this meeting,
 please contact Roger Cappallo (rjc@haystack.mit.edu) or Heidi Johnson
 (hjohnson@haystack.mit.edu).
 
-![Group Photo](./media/2011_haystack_groupphoto.jpg)
-
-## Registration
-
-If you are interested in attending the meeting, please
-[register](http://www.haystack.mit.edu/tech/vlbi/difx/).
-
-The current list of registrants can be found
-[here](http://www.haystack.mit.edu/tech/vlbi/difx/list_registered.html).
-
-## Accommodation
-
-Attendees should book their own accommodation. Hotel information can be
-found [here](hotelinfo).
-
-## Meeting Location
-
-The meeting will be held at the [MIT Haystack
-Observatory](http://www.haystack.mit.edu/). Directions to the site can
-be found [here](http://www.haystack.mit.edu/site/directions.html).
-
-## Transportation
-
-Air travelers will generally fly into Logan Airport in Boston (BOS),
-which is about an hour from the observatory. The Manchester airport
-(MHT, in New Hampshire) is smaller and somewhat nicer, but it is
-serviced by fewer airlines. It is about 45 minutes from Haystack, and
-about 25 minutes from the Hotel 6 in Nashua. There is no public
-transportation to the observatory, so a rental car is recommended.
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2011_haystack_groupphoto.jpg)
 
 ## Meeting Outline
 
@@ -43,13 +15,15 @@ The broad outline of the meeting is as follows:
 
 The first two days will consist of a users meeting with talks
 involving:  
-\* Comparison of progress to last years "to-do" list (developers)  
-\* Updates on new and planned capabilities (developers)  
-\* Demonstrations of difx or ancillary program usage
+
+* Comparison of progress to last years "to-do" list (developers)  
+* Updates on new and planned capabilities (developers)  
+* Demonstrations of difx or ancillary program usage
 (users/developers)  
-\* Tuning your cluster and MPI for performance (users/developers)  
-\* Updates on sites/installations/production issues (users)  
-\* Science results (users)  
+* Tuning your cluster and MPI for performance (users/developers)  
+* Updates on sites/installations/production issues (users)  
+* Science results (users)  
+
 followed by approximately 3 days of development work by the code
 contributors.
 
@@ -109,8 +83,7 @@ snacks at the breaks.
     Whitney*
 - 1630 [Amplitude calibration based on antenna beam models](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_beams.pdf) - *Walter Brisken*
 - 1700 Adjourn
-- 1800 Conference dinner at the [Gibbet Hill
-  Grill](http://www.gibbethillgrill.com/) in Groton
+- 1800 Conference dinner at the Gibbet Hill Grill in Groton
 
 **Day 2: (Tuesday - December 6th)**
 

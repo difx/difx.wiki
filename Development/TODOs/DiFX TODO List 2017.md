@@ -8,35 +8,35 @@
 
        * progress: confirmed even newest FS vex library has no support for usec/sec units
        * progress: vex2difx currently behaves ligitimately -- no changes required
-       * plan: <del>Ask Ed to add this.</del> Status: currently, according to vex2 doc, a "time1/time2" unit must have time1 > time 2.  Ed seems happy to relax this stipulation, perhaps even for vex1.5  (WFB)
+       * plan: ~~Ask Ed to add this.~~ Status: currently, according to vex2 doc, a "time1/time2" unit must have time1 > time 2.  Ed seems happy to relax this stipulation, perhaps even for vex1.5  (WFB)
     * Ensure that all files have been updated to reflect the new license. (Adam)
     * Testing architecture:
-       * <del>make link available</del>
+       * ~~make link available~~
        * testing IPP setup
        * Jenkins -> vlbi-mgr.ira.inaf.it:8080 - login using Google credentials. (Matteo, John)
        * Make test datasets useable again (v2d files, etc.)
     * Documentathon with emphasis on inner workings (all)
     * Single read of .input .calc .im .threads .binconfig .polyco (phased array) file by manager then distribute...  (Adam)
-    * <del>polConvert=true in .v2d to avoid needing --force in vex2difx (Walter)</del>
+    * ~~polConvert=true in .v2d to avoid needing --force in vex2difx (Walter)~~
     * Mark6 workflow / file list / group handing plan (WFB, JJ, MW, JW)
-    * <del>vex2difx switch to allow calculation of autocrosspols from multi-datastream antennas (Adam) </del>
-    * <del>Add checkmpifxcorr to startdifx (Geoff)</del>
+    * ~~vex2difx switch to allow calculation of autocrosspols from multi-datastream antennas (Adam)~~
+    * ~~Add checkmpifxcorr to startdifx (Geoff)~~
     * Update the utils page to show what package supplies each tool (all)
       * Reconsider the approach...
     * Update the pdf documentation for currently undocumented tools, and update pdf to version 2.5 (Adam, WFB)
-    * <del>Update the wiki documentation on how to check out just trunk and current releases (Cormac)</del>
-    * <del>Update the wiki documentation on tagging guidelines (Adam)</del>
+    * ~~Update the wiki documentation on how to check out just trunk and current releases (Cormac)~~
+    * ~~Update the wiki documentation on tagging guidelines (Adam)~~
     * Investigate whether merging pcal plotting tools is possible (Jan)
     * Documentation of polconvert on the wiki (Cormac)
       * Awaiting test data from Parkes
-    * <del>Put up a plan for how to arrange next meeting (Adam) </del>
+    * ~~Put up a plan for how to arrange next meeting (Adam)~~
     * Investigate whether it is possible to have svn automatically emit a reminder to sign up to the mailing list when someone checks out code (Geoff)
       * Not trivial
       * Put in install-difx and difxbuild
-    * <del>Add mount type override to vex2difx if it doesn't already exist (Walter)</del>
+    * ~~Add mount type override to vex2difx if it doesn't already exist (Walter)~~
     * Contact Eric Greisen regarding support for 11,12,21,22 "stokes" type in FITS-IDI (Mark K.)
     * Get additional information regarding polconvert into FITS file history via difx2fits (Walter + Geoff)
-      * <del>Implement general .difx/*.history file absorption in difx2fits (Walter)</del>
+      * ~~Implement general .difx/*.history file absorption in difx2fits (Walter)~~
       * Generate .difx/polconvert.history file (Geoff)
     * Ocean loading: index by position rather than antenna name/code (Walter? + David Gordon)
       * Generally improve this experience

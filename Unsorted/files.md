@@ -409,8 +409,8 @@ TELESCOPE INDEX: 0
     REC BAND 7 INDEX:   3
     NUM ZOOM FREQS:     0
 
-If the TSYS value is \> 0.0, the correlator will scale the data online
-to try and produce estimated visibilities in janskys. If it is \<= 0.0,
+If the TSYS value is > 0.0, the correlator will scale the data online
+to try and produce estimated visibilities in janskys. If it is <= 0.0,
 the correlator will produce normalised correlation coefficients instead.
 The latter is the default way and recommended for use with difx2fits.
 
