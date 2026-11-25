@@ -1,6 +1,6 @@
 2017 in Bologna
 
-### Meeting photo!
+<!-- TODO Mars go through this -->
 
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2017_bologna_groupphoto.jpg)
 

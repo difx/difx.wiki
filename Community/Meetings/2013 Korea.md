@@ -1,9 +1,5 @@
 14th - 18th October 2013 in South Korea
 
-## Participation
-
-**Attendees:** Jongsoo Kim, Wu Jiang, Nicolas Pradel, Cormac Reynolds, Matteo Stagni, Helge Rottmann, Adam Deller, Chris Phillips, Walter Brisken, Mark Kettenis, Richard Dodson, Andrew Seymour, potentially others.
-
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2013_korea_groupphoto.jpg)
 
 ## Presentations

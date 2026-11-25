@@ -1,5 +1,7 @@
 # 17th DiFX Meeting (2026, Perth)
 
+<!-- TODO Mars go through this -->
+
 The 17th DiFX Users and Developers meeting was held on 9th - 13th November 2026 in Perth, Australia. The first two days were targeted at users of DiFX, with structured presentations giving updates for DiFX and related software and methods. The next three days were more of an unstructured development sprint with the core team. 
 
 The host was CSIRO, who supported the event at their Kensington site. A smaller number of attendees joined via Zoom for various parts.

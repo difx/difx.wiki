@@ -1,9 +1,5 @@
 5th - 9th December 2011 at Haystack
 
-## Participation
-
-**Attendees:** Roger Cappallo, Heidi Johnson, Adam Deller, Helge Rottmann, Chris Phillips, Walter Brisken, Dave Boboltz, Shep Doeleman, Arthur Niell, Alan Whitney, Geoff Crew, John Spitzak, Jan Wagner, John Morgan, potentially others.
-
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2011_haystack_groupphoto.jpg)
 
 ## Presentations

@@ -1,9 +1,5 @@
 16th - 20th November 2015 in Hobart
 
-## Participation
-
-**Attendees:** Walter Brisken, Adam Deller, Simon Ellingsen, Franz Kirsten, Jim Lovell, David Mayer, Jamie McCallum, Hiroaki Nishioka, Lucia Plank, Chris Phillips, Cormac Reynolds, Helge Rottmann, John Spitzak, Matteo Stagni, Jan Wagner, Roger Cappallo, Walter Alef, Geoff Crew, Victor Pankratius, Daniel Veillette.
-
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2015_hobart_groupphoto.jpg)
 
 ## Presentations

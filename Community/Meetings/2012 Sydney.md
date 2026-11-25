@@ -1,9 +1,5 @@
 24th - 28th September 2012 in Sydney
 
-## Participation
-
-**Attendees:** Chris Phillips, Cormac Reynolds, Helge Rottmann, John Spitzak, Jongsoo Kim, Jamie McCullum, Walter Brisken, Mark Kettenis, James Anderson, Adam Deller, Roger Cappallo, Geoff Crew, Grant Hampson, Richard Dodson, potentially others.
-
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2012_sydney_groupphoto.jpg)
 
 ## Presentations

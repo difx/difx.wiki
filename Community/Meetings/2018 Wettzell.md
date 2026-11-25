@@ -1,16 +1,12 @@
 2018 in Wettzell
 
-## Participation
-
-**Attendees:** Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm, Mark Kettenis, Aard Keimpema, John Barrett, Takahiro Wakasugi, Masafumi Ishigaki, Shinobu Kurihara, Frederic Jaron, Laura La Porta, Zhongkai Zhang, Axel Nothnagel, Adam Deller, Phillip Haftings, Andy Sargent, Walter Brisken, Geoff Crew, Cormac Reynolds, Mark Wainright, Zheng Meyer-Zhao, Helge Rottmann, Jan Wagner, potentially others.
-
 ![Group photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2018_wettzell_groupphoto.jpg)
 
 ## Presentations
 
 | Talk title | Presenter | Slides |
 |:-----------|:----------|:--------|
-| VLBI Correlation at TU Wien  | Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JacobGruber.pdf) |
+| VLBI Correlation at TU Wien  | Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JakobGruber.pdf) |
 | Geodetic VLBI in SFXC | Mark Kettenis, Aard Keimpema | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_MarkKettenis.pdf) |
 | VGOS Data Processing | John Barrett | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JohnBarrett.pdf) |
 | Activity Report on Tsukuba VLBI Correlator | Takahiro Wakasugi, Masafumi Ishigaki, Shinobu Kurihara | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_TakahiroWakasugi.pdf) |

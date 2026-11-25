@@ -1,9 +1,5 @@
 28th September - 2nd October 2009 in Perth
 
-## Participation
-
-**Attendees:** Cormac Reynolds, Jennifer Talbot, Richard Dodson, Chris Phillips, Walter Brisken, Adam Deller, Xiuzhong Zhang, Hayley Bignall, Zhong Chen, Zheng Weimin, John Morgan, Helge Rottmann, Steven Tingay, Oleg Titov, Randall Wayth, Alan Fey, Roopesh Ojha, Julia Sokolova, Aquib Moin, Roy Smits, Carl Gwinn, Tasso Tzioumis, Michael Johnson, David Thompson, Megan Argo.
-
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2009_perth_groupphoto.jpg)
 
 ## Presentations

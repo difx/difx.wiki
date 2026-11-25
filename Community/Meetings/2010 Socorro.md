@@ -1,9 +1,5 @@
 15th - 19th November 2010 in Socorro
 
-## Participation
-
-**Attendees:** Adam Deller, Walter Brisken, Cormac Reynolds, Chris Phillips, John Morgan, Roger Cappallo, Geoff Crew, Helge Rottmann, Dave Boboltz, Ralph Gaume, Nicole Geiger, Stan Kurtz, Craig Walker, Amy Mioduszewski, Jayce Dowell, Miller Goss, Ken Kellermann, Carolina Acuña Escobar.
-
 ![Group photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2010_socorro_groupphoto.jpg)
 
 ## Presentations
