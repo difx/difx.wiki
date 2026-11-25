@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | DiFX history | Adam Deller | [ppt](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_AdamDeller1.ppt) |
 | DiFX overview | Adam Deller | [ppt](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_AdamDeller2.ppt) |
 | DiFX at the USNO | Roopesh Ojha | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2009_RoopeshOjha1.pdf) |
@@ -21,8 +21,7 @@
 
 ## Users Meeting Minutes
 
-Compiled by Hayley Bignall.
-
+*Compiled by Hayley Bignall.*
 
 ### Users Meeting Day 1
 

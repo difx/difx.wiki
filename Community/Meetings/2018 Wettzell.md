@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | VLBI Correlation at TU Wien  | Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JakobGruber.pdf) |
 | Geodetic VLBI in SFXC | Mark Kettenis, Aard Keimpema | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_MarkKettenis.pdf) |
 | VGOS Data Processing | John Barrett | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JohnBarrett.pdf) |

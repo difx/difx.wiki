@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | DiFX overview | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AdamDeller1.pdf) |
 | MPIfR | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_HelgeRottmann1.pdf) |
 | Site Report: LBA | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ChrisPhillips1.pdf) |

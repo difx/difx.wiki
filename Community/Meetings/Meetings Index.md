@@ -7,7 +7,7 @@
 | 2018 | DiFX Meeting | Wettzell, Bavaria | | [notes](2018-wettzell) |
 | 2017 | DiFX Meeting | Bologna, Italy | | [notes](2017-bologna) |
 | 2016 | DiFX Meeting | Shanghai, China | 30 Oct - 3 Nov | [notes](2016-shanghai) |
-| 2016 | IVS Workshop | Johannesburg, South Africa | 13 - 17 March | [notes](2016-ivs) |
+| 2016 | IVS Workshop | Johannesburg, South Africa | 13 - 17 Mar | [notes](2016-ivs) |
 | 2015 | DiFX Meeting | Hobart, Australia | 16 - 20 Nov | [notes](2015-hobart) |
 | 2014 | DiFX Meeting | Bologna, Italy | 3 - 7 Nov | |
 | 2013 | DiFX Meeting | Jeju Island, Korea | 14 - 18 Oct | [notes](2013-korea) |
@@ -88,3 +88,18 @@
   ]
 }
 ```
+
+## Group Photos Over Time
+
+![2008 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2008_bonn_groupphoto.jpg)
+![2009 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2009_perth_groupphoto.jpg)
+![2010 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2010_socorro_groupphoto.jpg)
+![2011 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2011_haystack_groupphoto.jpg)
+![2012 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2012_sydney_groupphoto.jpg)
+![2013 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2013_korea_groupphoto.jpg)
+![2015 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2015_hobart_groupphoto.jpg)
+![2017 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2017_bologna_groupphoto.jpg)
+![2018 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2018_wettzell_groupphoto.jpg)
+![2019 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2019_swinburne_groupphoto.jpg)
+![2024 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2024_vienna_groupphoto.jpg)
+![2026 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2026_perth_groupphoto.jpg)

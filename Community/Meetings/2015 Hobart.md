@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | DiFX activities at MPIfR | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2015_HelgeRottmann1.pdf) |
 | Correlation tools and DiFX activities at ORA | Matteo Stagni | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2015_MatteoStagni.pdf) |
 | Geodetic activities at UTAS and correlator requirements | Lucia Plank | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2015_LuciaPlank.pdf) |

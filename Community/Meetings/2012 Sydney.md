@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | DiFX at Curtin | Cormac Reynolds | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_CormacReynolds.pdf) |
 | ATNF Update and eVLBI | Chris Phillips | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_ChrisPhillips1.pptx) |
 | MPIfR Correlator report | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_HelgeRottman1.pdf) |

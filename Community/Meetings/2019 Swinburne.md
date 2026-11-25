@@ -5,7 +5,7 @@
 ### Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | Overview of DiFX | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2019_AdamDeller1.pdf) |
 | DiFX for ASKAP | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2019_AdamDeller2.pdf) |
 | Vienna Mapping Functions | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2019_WalterBrisken1.pdf) |

@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | Intro to DiFX | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2024_AdamDeller1.pdf) |
 | DiFX at NRAO | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2024_WalterBrisken.pdf) |
 | DiFX at ATNF | Cormac Reynolds | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2024_CormacReynolds.pdf) |

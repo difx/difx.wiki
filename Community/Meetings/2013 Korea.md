@@ -5,7 +5,7 @@
 ## Presentations
 
 | Talk title | Presenter | Slides |
-|:-----------|:----------|:--------|
+|:-----------|:----------|:-------|
 | DiFX at KASI | Jongsoo Kim | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2013_JongsooKim.pdf) |
 | DiFX at SHAO | Wu Jiang | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2013_WuJiang.pdf) |
 | DiFX at ASIAA | Nicolas Pradel | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2013_NicolasPradel.pdf) |
