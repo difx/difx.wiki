@@ -1,85 +1,38 @@
-# 6th DiFX Meeting (2012, Sydney)
+**6th DiFX Meeting:** 24th - 28th September 2012 in Sydney
 
-The next DiFX users meeting will be held at CSIRO Astronomy and Space
-Sciece (ATNF) in Sydney, from 24 - 28 September 2012. This is the sixth
-in a series of meetings of users and developers of the
-DiFX software correlator. If you have any questions about this
-meeting, please contact Chris Phillips
-([Chris.Phillips@csiro.au](Chris.Phillips@csiro.au)).
+## Participation
+
+**Attendees:** Chris Phillips, Cormac Reynolds, Helge Rottmann, John Spitzak, Jongsoo Kim, Jamie McCullum, Walter Brisken, Mark Kettenis, James Anderson, Adam Deller, Roger Cappallo, Geoff Crew, Grant Hampson, Richard Dodson, potentially others.
 
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2012_sydney_groupphoto.jpg)
 
-# Agenda
+## Presentations
 
-***All times AEST (UTC+10)***
+| Talk title | Presenter | Slides |
+|:-----------|:----------|:--------|
+| DiFX at Curtin | Cormac Reynolds | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_CormacReynolds.pdf) |
+| ATNF Update and eVLBI | Chris Phillips | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_ChrisPhillips1.pptx) |
+| MPIfR Correlator report | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_HelgeRottman1.pdf) |
+| USNO Software Correlator Status Update | John Spitzak | `lost file: DiFX_meeting_Sep2012.pptx` |
+| DiFX in Korea Astronomy and Space Science Institute | Jongsoo Kim | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_JongsooKim.pptx) |
+| Software Correlation and e-VLBI in the NEXPReS project | Mark Kettenis | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_MarkKettenis1.pdf) |
+| Spacecraft antenna correlation (RadioAstron) | James Anderson | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_JamesAnderson.pdf) |
+| Deal with "imperfect" input data in the SFXC software correlator | Mark Kettenis | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_MarkKettenis2.pdf) |
+| Tuning DiFX2 for performance | Adam Deller | [ppt](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_workshop6-performance.ppt) |
+| Mark6 | Roger Cappallo | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_RogerCappallo.pdf) |
+| ALMA Phasing Project | Geoff Crew | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_GeoffCrew.pdf) |
+| DiFXGUI Ready for Prime Time | John Spitzak | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_JohnSpitzak2.pptx) |
+| DiFX and X-cube recorders | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_ChrisPhillips2.pptx) |
+| Running DiFX with the SGE Scheduler | Helge Rottmann | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_HelgeRottman2.pptx) |
+| ASKAP data processor | Grant Hampson | [pptx](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_GrantHampson.pptx) |
+| Pulsar tools | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_AdamDeller2.pdf) |
+| Demonstration of a new DiFX installation/maintenance tool | Walter Brisken | `lost file: UsnoDifxInstallation.pdf` |
+| DiFX on Intel | Richard Dodson | `lost file: DiFX-MIC-dodson.pptx` |
 
-## Suggestions
-
-- Demo of running eVLBI (CJP)
-- Demo of using DIFX Monitor (CJP)
-
-## Monday 24 September
-
-| | | | |
-|:------------|:---------------:|:---:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:00-09:30 | | 30 | Welcome/round table etc |
-| 09:30-09:45 | Cormac Reynolds | 15 | [DiFX at Curtin](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_at_curtin.pdf) |
-| 09:45-10:00 | Chris Phillips | 15 | [ATNF updated and eVLBI](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_at_atnf.pptx) |
-| 10:00-10:10 | Helge Rottmann | 10 | [MPIfR Correlator report](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_statusreport.pdf) |
-| 10:10-10:30 | John Spitzak | 20 | [USNO Software Correlator Status Update](ftp://ftp.atnf.csiro.au/pub/people/phi196/difx/DiFX_meeting_Sep2012.pptx) |
-| 10:30-11:00 | Morning Tea | | |
-| 11:00-11:20 | Jongsoo Kim | 20 | [DiFX in Korea Astronomy and Space Science Institute](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_at_kasi.pptx) |
-| 11:20-11:40 | Jamie McCullum | 20 | Ausscope fringe testing and Chi |
-| 11:40-11:50 | Walter Brisken | 10 | NRAO update |
-| 11:50-12:10 | Walter Brisken | 20 | Shanghai + Next meeting |
-| 12:10-12:30 | Chris Phillips | 25 | eVLBI demo |
-| 12:30-01:30 | Lunch | | |
-| 01:30-02:00 | Mark Kettenis | 30 | [Software Correlation and e-VLBI in the NEXPReS project](https://github.com/difx/difx/wiki/media/meetings/sydney2012/sydney2012-kettenis-evlbi.pdf) |
-| 02:00-02:30 | James Anderson | 30 | [Spacecraft antenna correlation (RadioAstron)](https://github.com/difx/difx/wiki/media/meetings/sydney2012/anderson_space_vlbi.pdf) |
-| 02:30-03:00 | Mark Kettenis | 20 | [Deal with "imperfect" input data in the SFXC software correlator](https://github.com/difx/difx/wiki/media/meetings/sydney2012/sydney2012-kettenis-data.pdf) |
-| 03:00-03:30 | Afternoon Tea | | |
-| 03:50-04:20 | Adam Deller | 30 | [Tuning DiFX2 for performance](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_workshop6-performance.ppt) or in ![pdf](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_workshop6-performance.pdf) |
-| 04:20-04:35 | Walter Brisken | 15 | DIFXspeed |
-| 04:35-05:00 | Chris Phillips | 20 | Monitor Demo |
-| 05:00 | | 30 | Finish |
-
-## Tuesday 25 September
-
-| | | | |
-|:------------|:---------------------------|:----|:-------------------------------------------------------------------------------------------------------------------------------------------------|
-| 09:00-09:20 | Roger Cappallo | 20 | [Mark6](https://github.com/difx/difx/wiki/media/meetings/sydney2012/mk6_for_sydney_difx.pdf) |
-| 09:20-09:40 | Geoff Crew | 20 | [ALMA Phasing Project](https://github.com/difx/difx/wiki/media/meetings/sydney2012/almaphasingproject.pdf) |
-| 09:40-10:10 | John Spitzak | 30 | [DiFXGUI Ready for Prime Time](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difxgui.pptx) |
-| 10:10-10:30 | Chris Phillips | 15 | [DiFX and X-cube recorders](https://github.com/difx/difx/wiki/media/meetings/sydney2012/xcube.pptx) |
-| 10:30-11:00 | Morning Tea | | |
-| 11:00-11:20 | Tony Maher | 20 | Moving to Redmine - demo |
-| 11:20-11:50 | Helge Rottmann | 30 | [Running DiFX with the SGE Scheduler](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difxwithsge.pptx) (![pdf](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difxwithsge.pdf)) |
-| 11:50-12:10 | Walter Brisken | 20 | Future of PGPLOT |
-| 12:10-12:30 | Walter Brisken | 20 | [Demonstration of a new DiFX installation/maintenance tool](https://safe.nrao.edu/wiki/bin/view/HPC/UsnoDifxInstallation) |
-| 12:40-01:30 | Lunch | | |
-| 01:30-02:00 | Grant Hampson | 30 | [ASKAP data processor](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_askap.pptx) (![pdf](https://github.com/difx/difx/wiki/media/meetings/sydney2012/difx_askap.pdf)) |
-| 02:00-02:10 | Walter Brisken | 10 | Demonstration of a new DiFX installation/maintenance tool (cont) |
-| 02:10-02:30 | Richard Dodson | 20 |  DiFX on Intel `lost file: DiFX-MIC-dodson.pptx` |
-| 02:30-03:00 | Adam Deller | 30 | [Pulsar tools](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2012_AdamDeller1.pdf) |
-| 03:00-03:30 | Afternoon Tea | | |
-| 03:30-05:00 | | 90 | Review of TODO List, focus for Hackathon |
-| 05:00 | Finish | | |
-| 06:30 | Dinner at local restaurant | | |
-
-## Wednesday 26 September
-
-All day: Hackathon
+## Developers Meeting Outline
 
 * e-Control Checks
 * espresso demo
 * Monitor demo
-
-## Thursday 27 September
-
-Morning - review of documentation and doco updates
-
-Afternoon - Plans for next meeting
-
-## Friday 27 September
-
-After lunch - review todo list, update wiki
+* review of documentation and doco updates
+* review todo list, update wiki

@@ -15,7 +15,7 @@ page](https://www.haystack.mit.edu/haystack-observatory-postprocessing-system-ho
 
 The HOPS package can be built as part of the normal installation process
 if you include the `--withhops` flag on the command-line of
-`install-difx` ([See DiFX Installation](/difx/installation)).
+`install-difx` ([See DiFX Installation](installation)).
 
 It may also be installed independently of the DiFX build by following
 the instructions in the file `README.difx.txt` in the source directory
