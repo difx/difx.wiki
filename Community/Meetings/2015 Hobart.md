@@ -1,4 +1,4 @@
-**8th DiFX Meeting:** 16th - 20th November 2015 in Hobart
+16th - 20th November 2015 in Hobart
 
 ## Participation
 
@@ -7,8 +7,6 @@
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2015_hobart_groupphoto.jpg)
 
 ## Presentations
-
-https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2015_CormacReynolds.pdf
 
 | Talk title | Presenter | Slides |
 |:-----------|:----------|:--------|

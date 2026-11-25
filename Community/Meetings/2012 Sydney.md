@@ -1,4 +1,4 @@
-**6th DiFX Meeting:** 24th - 28th September 2012 in Sydney
+24th - 28th September 2012 in Sydney
 
 ## Participation
 

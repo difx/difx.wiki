@@ -1,12 +1,6 @@
-## 7th DiFX Meeting (2016, Shanghai)
+**9th DiFX Meeting:**  2016 in Shanghai
 
-WebEx Address:
-<https://csiro.webex.com/csiro/j.php?MTID=mdfd2417adb580177468c772d2f16b64d>
-
-This page is meant as a scratchboard for folks to suggest topics for the
-upcoming meeting and volunteer for various presentations, concerted
-efforts, or other. As the meeting gets closer we can formalize and add
-the information to the official meeting web page. -Walter 20160831
+<!-- TODO Mars go through this -->
 
 #### Suggested presentations and discussions
 

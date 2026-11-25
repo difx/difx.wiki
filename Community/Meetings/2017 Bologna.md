@@ -1,9 +1,8 @@
-# 8th DiFX Meeting (2017, Bologna)
+2017 in Bologna
 
 ### Meeting photo!
 
-<img src="/difx/meetings/img_2178.jpeg" class="align-left"
-width="600" />
+![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2017_bologna_groupphoto.jpg)
 
 ### Talks
 

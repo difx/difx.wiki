@@ -1,4 +1,4 @@
-**3rd DiFX Meeting:** 28th September - 2nd October 2009 in Perth
+28th September - 2nd October 2009 in Perth
 
 ## Participation
 

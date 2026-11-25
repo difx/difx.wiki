@@ -1,4 +1,4 @@
-**7th DiFX Meeting:** 14th - 18th October 2013 in South Korea
+14th - 18th October 2013 in South Korea
 
 ## Participation
 

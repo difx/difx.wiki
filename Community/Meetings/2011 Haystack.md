@@ -1,4 +1,4 @@
-**5th DiFX Meeting:** 5th - 9th December 2011 at Haystack
+5th - 9th December 2011 at Haystack
 
 ## Participation
 

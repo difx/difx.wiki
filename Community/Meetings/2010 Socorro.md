@@ -1,4 +1,4 @@
-**4th DiFX Meeting:** 15th - 19th November 2010 in Socorro
+15th - 19th November 2010 in Socorro
 
 ## Participation
 

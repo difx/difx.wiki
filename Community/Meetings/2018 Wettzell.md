@@ -1,48 +1,29 @@
-# DiFX 2018 Wettzell
+2018 in Wettzell
 
-## Group Photo
+## Participation
 
-<img src="/difx/meetings/wettzell2018/group_k.jpg" class="align-center"
-width="600" />
+**Attendees:** Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm, Mark Kettenis, Aard Keimpema, John Barrett, Takahiro Wakasugi, Masafumi Ishigaki, Shinobu Kurihara, Frederic Jaron, Laura La Porta, Zhongkai Zhang, Axel Nothnagel, Adam Deller, Phillip Haftings, Andy Sargent, Walter Brisken, Geoff Crew, Cormac Reynolds, Mark Wainright, Zheng Meyer-Zhao, Helge Rottmann, Jan Wagner, potentially others.
 
-## List of talks
+![Group photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2018_wettzell_groupphoto.jpg)
 
-| Author(s)                                                          |                                      Presentation                                       |
-|:-------------------------------------------------------------------|:---------------------------------------------------------------------------------------:|
-| Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm |                <embed src="/difx/meetings/wettzell2018/jakob-gruber.pdf"                
-                                                                                                      class="align-center" />                                  |
-| Mark Kettenis, Aard Keimpema                                       |               <embed src="/difx/meetings/wettzell2018/sfxc-difx-2018.pdf"               
-                                                                                                      class="align-center" />                                  |
-| John Barrett                                                       |              <embed src="/difx/meetings/wettzell2018/barrettj_dfix2018.pdf"             
-                                                                                                      class="align-center" />                                  |
-| Takahiro Wakasugi, Masafumi Ishigaki, Shinobu Kurihara             |                       Activity Report on Tsukuba VLBI Correlator                        |
-| Frederic Jaron, Laura La Porta, Zhongkai Zhang, Axel Nothnagel     |                     Correlating a narrow-bandwidth signal with DiFX                     |
-| Adam Deller                                                        |                 <embed src="/difx/meetings/wettzell2018/difx-gcorr.pdf"                 
-                                                                                                      class="align-center" />                                  |
-| Adam Deller                                                        |                 <embed src="/difx/meetings/wettzell2018/difx-codif.pdf"                 
-                                                                                                      class="align-center" />                                  |
-| Phillip Haftings, Andy Sargent                                     |                Geodetic Correlation at the Washington Correlator (WACO)                 |
-| Walter Brisken                                                     |                                          <embed                                         
-                                                                              src="/difx/meetings/wettzell2018/20180904_difx_wettzell_vlba_update.pdf"         
-                                                                                                      class="align-center" />                                  |
-| Geoff Crew                                                         |          <embed src="/difx/meetings/wettzell2018/difx-ehtc-crew-2018.mini.pdf"          
-                                                                                                      class="align-center" />                                  |
-| Cormac Reynolds                                                    |                <embed src="/difx/meetings/wettzell2018/lbadifx_2018.pdf"                
-                                                                                                      class="align-center" />                                  |
-| Mark Wainright                                                     |             <embed src="/difx/meetings/wettzell2018/mark6.vlba.updates.pdf"             
-                                                                                                      class="align-center" />                                  |
-| Zheng Meyer-Zhao                                                   |          <embed src="/difx/meetings/wettzell2018/2018_difx_ws_badkotzting.pdf"          
-                                                                                                      class="align-center" />                                  |
-| Helge Rottmann                                                     |          <embed src="/difx/meetings/wettzell2018/rottmann_correlatorreport.pdf"         
-                                                                                                      class="align-center" />                                  |
-| Helge Rottmann                                                     |               <embed src="/difx/meetings/wettzell2018/rottmann_difxdb.pdf"              
-                                                                                                      class="align-center" />                                  |
-| Jan Wagner                                                         |                                          <embed                                         
-                                                                       src="/difx/meetings/wettzell2018/2018-09_-_difx_12th_-_wettzell_-_ehtc2017_jwagner.pdf" 
-                                                                                                      class="align-center" />                                  |
-| Phillip Haftings                                                   |          <embed src="/difx/meetings/wettzell2018/stable_python_development.pdf"         
-                                                                         class="align-center" /> <embed src="/difx/meetings/wettzell2018/subnet_example.txt"   
-                                                                                                      class="align-center" />                                  |
-| Jan Wagner                                                         |                                          <embed                                         
-                                                                        src="/difx/meetings/wettzell2018/2018-09_-_difx_12th_-_wettzell_-_noema_jwagner.pdf"   
-                                                                                                      class="align-center" />                                  |
+## Presentations
+
+| Talk title | Presenter | Slides |
+|:-----------|:----------|:--------|
+| VLBI Correlation at TU Wien  | Jakob Gruber, Jamie McCallum, Andreas Hellerschmied, Johannes Böhm | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JacobGruber.pdf) |
+| Geodetic VLBI in SFXC | Mark Kettenis, Aard Keimpema | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_MarkKettenis.pdf) |
+| VGOS Data Processing | John Barrett | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JohnBarrett.pdf) |
+| Activity Report on Tsukuba VLBI Correlator | Takahiro Wakasugi, Masafumi Ishigaki, Shinobu Kurihara | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_TakahiroWakasugi.pdf) |
+| Correlating a narrow-bandwidth signal with DiFX | Frederic Jaron, Laura La Porta, Zhongkai Zhang, Axel Nothnagel | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_FredericJaron.pdf) |
+| gCorr | Adam Deller | [PDF](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_AdamDeller1.pdf) |
+| CODIF Branch | Adam Deller | [PDF](/difx/meetings/wettzell2018/difx-codif.pdf) |
+| VLBA Update | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_WalterBrisken.pdf) |
+| EHTC Processing | Geoff Crew | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_GeoffCrew.pdf) |
+| LBA Update | Cormac Reynolds | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_CormacReynolds.pdf) |
+| Mark6 Updates | Mark Wainright | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_MarkWainright.pdf) |
+| DataSim | Zheng Meyer-Zhao | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_ZhengMeyerZhao.pdf) |
+| Bonn Correlator Status | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_HelgeRottmann1.pdf) |
+| DiFXDB | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_HelgeRottmann2.pdf) |
+| EHTC Processing | Jan Wagner | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JanWagner1.pdf) |
+| Stable Python Development | Phillip Haftings | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_PhillipHaftings.pdf), [example](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/assets/2018_PhillipHaftings_PythonExample.python) |
+| NOEMA Processing  | Jan Wagner | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2018_JanWagner2.pdf) |
