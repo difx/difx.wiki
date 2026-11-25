@@ -1,4 +1,4 @@
-2017 in Bologna
+16th - 20th October 2017 in Bologna
 
 <!-- TODO Mars go through this -->
 

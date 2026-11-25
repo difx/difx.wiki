@@ -1,4 +1,4 @@
-2019 at Swinburne University
+11th - 15th November 1019 at Swinburne University
 
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2019_swinburne_groupphoto.jpg)
 

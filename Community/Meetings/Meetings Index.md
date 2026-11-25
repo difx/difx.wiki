@@ -2,10 +2,11 @@
 |:-----|:------|:---------|:------|:------|
 | 2026 | DiFX Meeting | Perth, Australia | 9 - 13 Nov | [notes](2026-perth) |
 | 2024 | DiFX Meeting | Vienna, Austria | 9 - 13 Sep | [notes](2024-vienna) |
-| 2020-2022 | DiFX Mini Workshops (COVID-Era) | Online | | [notes](2020-online) |
-| 2019 | DiFX Meeting | Melbourne, Australia | | [notes](2019-swinburne) |
-| 2018 | DiFX Meeting | Wettzell, Bavaria | | [notes](2018-wettzell) |
-| 2017 | DiFX Meeting | Bologna, Italy | | [notes](2017-bologna) |
+| 2021 | DiFX Mini Workshops (COVID-Era) | Online | 28 Jan, 19 Feb | [notes](2020-online) |
+| 2020 | DiFX Mini Workshops (COVID-Era) | Online | 16 Nov, 1 Dec | [notes](2020-online) |
+| 2019 | DiFX Meeting | Melbourne, Australia | 11 - 15 Nov | [notes](2019-swinburne) |
+| 2018 | DiFX Meeting | Wettzell, Bavaria | 2 - 4 Oct | [notes](2018-wettzell) |
+| 2017 | DiFX Meeting | Bologna, Italy | 16 - 20 Oct | [notes](2017-bologna) |
 | 2016 | DiFX Meeting | Shanghai, China | 30 Oct - 3 Nov | [notes](2016-shanghai) |
 | 2016 | IVS Workshop | Johannesburg, South Africa | 13 - 17 Mar | [notes](2016-ivs) |
 | 2015 | DiFX Meeting | Hobart, Australia | 16 - 20 Nov | [notes](2015-hobart) |

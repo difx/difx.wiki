@@ -1,5 +1,3 @@
-## The Pandemic Years Mini-Workshops
-
 In view of the pandemic, a "mini-series" of virtual short workshops ran in place of a physical DiFX workshop in 2020.
 
 ## Individual Workshop Notes

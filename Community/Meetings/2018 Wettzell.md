@@ -1,4 +1,4 @@
-2018 in Wettzell
+2 - 4 October 2018 in Wettzell
 
 ![Group photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2018_wettzell_groupphoto.jpg)
 

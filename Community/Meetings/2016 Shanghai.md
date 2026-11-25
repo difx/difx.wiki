@@ -1,4 +1,4 @@
-**9th DiFX Meeting:**  2016 in Shanghai
+30th October - 3rd November 2016 in Shanghai
 
 <!-- TODO Mars go through this -->
 
