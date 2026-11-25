@@ -1,20 +1,45 @@
-# 5th DiFX Meeting (2011, Haystack)
+**5th DiFX Meeting:** 5th - 9th December 2011 at Haystack
 
-The next DiFX users meeting will be held at Haystack Observatory, from
-the 5th through the 9th of December. This is the fifth in a [series of
-meetings](/difx/meetings) of users and developers of the [DiFX](/difx/)
-software correlator. If you have any questions about this meeting,
-please contact Roger Cappallo (rjc@haystack.mit.edu) or Heidi Johnson
-(hjohnson@haystack.mit.edu).
+## Participation
+
+**Attendees:** Roger Cappallo, Heidi Johnson, Adam Deller, Helge Rottmann, Chris Phillips, Walter Brisken, Dave Boboltz, Shep Doeleman, Arthur Niell, Alan Whitney, Geoff Crew, John Spitzak, Jan Wagner, John Morgan, potentially others.
 
 ![Group Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2011_haystack_groupphoto.jpg)
 
-## Meeting Outline
+## Presentations
 
-The broad outline of the meeting is as follows:
+| Talk title | Presenter | Slides |
+|:-----------|:----------|:--------|
+| DiFX overview | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AdamDeller1.pdf) |
+| MPIfR | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_HelgeRottmann1.pdf) |
+| Site Report: LBA | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ChrisPhillips1.pdf) |
+| Site Report: VLBA | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_WalterBrisken1.pdf) |
+| Site Report: USNO | Dave Boboltz | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_DaveBoboltz1.pdf) |
+| Site Report: Haystack Observatory | Roger Cappallo | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_RogerCappallo1.pdf) |
+| mm VLBI, ALMA Phasing, and the EHT | Shep Doeleman | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ShepDoeleman.pdf) |
+| DiFX for Fast Transients | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AdamDeller2.pdf) |
+| Using DiFX on Oversampled ASKAP Data | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ChrisPhillips2.pdf) |
+| VLBI2010 | Arthur Niell | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ArthurNiell.pdf) |
+| Mark 6 | Alan Whitney | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AlanWhitney.pdf) |
+| Amplitude Calibration Based on Antenna Beam Models | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_WalterBrisken2.pdf) |
+| Calibration with Pulse Cal Tones | John Morgan | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_JohnMorgan.pdf) |
+| Calc | David Gordon | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_DavidGordon.pdf) |
+| Delay Models and Imaging | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_WalterBrisken3.pdf) |
+| Multi-Field Correlation | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AdamDeller3.pdf) |
+| DiFXDB: DiFX Database Infrastructure | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_HelgeRottmann2.pdf) |
+| Wideband VLBI | Geoff Crew | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_GeoffCrew.pdf) |
+| DiFX GUI Development at USNO | John Spitzak | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_JohnSpitzak.pdf) |
+| VDIF Support | Adam Deller | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_AdamDeller4.pdf) |
+| Multibit Data | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_ChrisPhillips3.pdf) |
+| HOPS Developments | Roger Cappallo | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_RogerCappallo2.pdf) |
+| Demonstration of Martin Ettl's Automatic Code Check Service | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_WalterBrisken4.pdf) |
+| RFI Mitigation for VLBI, Phased and Focal Plane Arrays | Jan Wagner | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2011_JanWagner.pdf) |
 
-The first two days will consist of a users meeting with talks
-involving:  
+## Minutes
+
+The broad outline of the meeting was as follows.
+
+### Users Meeting Discussion
 
 * Comparison of progress to last years "to-do" list (developers)  
 * Updates on new and planned capabilities (developers)  
@@ -24,14 +49,7 @@ involving:
 * Updates on sites/installations/production issues (users)  
 * Science results (users)  
 
-followed by approximately 3 days of development work by the code
-contributors.
-
-If there are any specific issues you would like to see discussed at the
-users meeting, please send an email to Roger with your suggestion(s) or
-update the list below...
-
-Suggested topics of discussion/development:
+## Developers Meeting Discussion
 
 - VDIF support (WB)
 - Amplitude calibration based on antenna beam models (WB/JM)
@@ -41,128 +59,3 @@ Suggested topics of discussion/development:
 - The "trac" bug tracking system: show everyone how to use it and go
   through existing bugs, possibly reprioritize or fix on the spot
 - Infiniband - user experiences, quirks, and performance optimization
-
-## Agenda
-
-In the mornings we will provide a light breakfast, so if you desire
-something more hearty than a few pastries and fruit, please come fed.
-Each day lunch will be provided, and we plan to have coffee, tea, and
-snacks at the breaks.
-
-**Day 1: (Monday - December 5th)**
-
-- 0900 Welcome, meeting logistics, around-the-room introductions -
-  *Roger Cappallo*
-- 0915 [DiFX overview](https://github.com/difx/difx/wiki/media/deller_difx_overview.pdf) - *Adam Deller*
-- 1015 User site reports
-  - [MPIfR](https://github.com/difx/difx/wiki/media/haystack2011agenda/rottmann_mpifr_status.pdf) -
-    *Helge Rottmann*
-
-<!-- -->
-
-- 1045 Coffee break
-- 1100 User site reports (continued)
-  - [LBA](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_lba_status.pdf) - *Chris
-    Phillips*
-  - [VLBA](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_nrao_status.pdf) - *Walter
-    Brisken*
-  - [US Naval Observatory](https://github.com/difx/difx/wiki/media/haystack2011agenda/boboltz_usno_status.pdf) -
-    *Dave Boboltz*
-  - [Haystack Observatory](https://github.com/difx/difx/wiki/media/haystack2011agenda/cappallo_haystack_status.pdf) -
-    *Roger Cappallo*
-- 1200 Lunch
-- 1300 DiFX-enabled Science
-  - [mm VLBI, ALMA phasing, and the EHT](https://github.com/difx/difx/wiki/media/haystack2011agenda/doeleman_eht.pdf) - *Shep Doeleman*
-  - [Fast transients](https://github.com/difx/difx/wiki/media/deller_vfastr.pdf) - *Adam Deller*
-- 1430 [Using DiFX on oversampled ASKAP data](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_askap.pdf) - *Chris Phillips*
-- 1500 Tea
-- 1530 New systems related to difx
-  - [VLBI2010](https://github.com/difx/difx/wiki/media/haystack2011agenda/niell_vlbi2010.pdf) - *Arthur
-    Niell*
-  - [Mark 6](https://github.com/difx/difx/wiki/media/haystack2011agenda/whitney_mark6.pdf) - *Alan
-    Whitney*
-- 1630 [Amplitude calibration based on antenna beam models](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_beams.pdf) - *Walter Brisken*
-- 1700 Adjourn
-- 1800 Conference dinner at the Gibbet Hill Grill in Groton
-
-**Day 2: (Tuesday - December 6th)**
-
-- 0900 Technical Developments
-  - [Calibration with pulse cal tones](https://github.com/difx/difx/wiki/media/haystack1112.pdf) - *John
-    Morgan*
-  - [Calc](https://github.com/difx/difx/wiki/media/haystack2011agenda/gordon_calc.pdf) - *David Gordon*
-  - [Delay models and imaging](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_delay_model.pdf) - *Walter
-    Brisken*
-  - [Multi-field Correlation](https://github.com/difx/difx/wiki/media/deller_multifield.pdf) - *Adam
-    Deller*
-- 1030 Coffee break
-- 1100 Technical developments (continued)
-  - [difxdb: difx database infrastructure](https://github.com/difx/difx/wiki/media/haystack2011agenda/rottmann_difxdb.pdf) -
-    *Helge Rottmann*
-  - [Wideband VLBI](https://github.com/difx/difx/wiki/media/haystack2011agenda/crew_wideband.pdf) -
-    *Geoff Crew*
-  - [DiFX GUI development at USNO](https://github.com/difx/difx/wiki/media/haystack2011agenda/spitzak_gui.pdf) - *John Spitzak*
-
-<!-- -->
-
-- 1200 Lunch
-- 1300 Data format discussions
-  - [VDIF support](https://github.com/difx/difx/wiki/media/deller_vdif_support.pdf) - *Adam Deller*
-  - [Multibit data](https://github.com/difx/difx/wiki/media/haystack2011agenda/phillips_multibit.pdf) -
-    *Chris Phillips*
-- 1400 Fabric discussions
-  - Infiniband - *Kevin Dudevoir*
-  - 10 gigabit Ethernet
-- 1500 Tea
-- 1530 Cluster performance & fine tuning - *open discussion*
-- 1545 [HOPS developments](https://github.com/difx/difx/wiki/media/haystack2011agenda/cappallo_hops.pdf) - *Roger
-  Cappallo*
-- 1615 Trac bug tracking system; review of existing bugs
-- 1630 Review and revision of last year's todo list
-- 1700 Adjourn
-
-<!-- -->
-
-- *No scheduled dinner plans*
-
-**Day 3: (Wednesday - December 7th)**
-
-- 0900 DiFX 2.0.2 release; version numbering - *Walter Brisken*
-- 0920 [Demonstration of Martin Ettl's automatic code check service](https://github.com/difx/difx/wiki/media/haystack2011agenda/brisken_ettl_eservice.pdf) - *Walter
-  Brisken*
-- 0945 Hack-a-thon
-- 1030 Coffee break
-- 1100 Hack-a-thon continues
-- 1200 Lunch
-- 1300 [RFI mitigation for VLBI, phased and focal plane arrays](https://github.com/difx/difx/wiki/media/haystack2011agenda/wagner_rfi.pdf) - *Jan Wagner*
-- 1330 Hack-a-thon continues
-- 1500 Tea
-- 1530 Hack-a-thon continues
-- 1700 Adjourn
-- 1800 *Everyone is cordially invited over to Roger's house in Groton,
-  for drinks and dinner*
-
-**Day 4: (Thursday - December 8th)**
-
-- 0900 Doc-a-thon
-- 1030 Coffee break
-- 1100 Doc-a-thon continues
-- 1145 Discussion of next meeting venue, date, and content
-- 1200 Lunch
-- 1300 Doc-a-thon or Hack-a-thon, as needed
-- 1500 Tea
-- 1530 resume
-- 1700 Adjourn
-- *No scheduled dinner plans*
-
-**Day 5: (Friday - December 9th)**
-
-- 0900 Hack-a-thon
-- 1030 Coffee break
-- 1100 resume
-- 1200 Lunch
-- 1300 resume
-- 1500 Tea
-- 1530 resume
-- 1700 End of meeting
-
