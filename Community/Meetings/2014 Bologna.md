@@ -8,9 +8,13 @@
 
 ## Presentations
 
-Record of this meeting was once hosted on [the INAF site](https://web.archive.org/web/20210617194601/https://www.ira.inaf.it/difx-2014/presentations.php) [archive link] but it has since been taken down. Most presentations and details of this meeting were lost.
-
-
 | Talk title | Presenter | Slides |
 |:-----------|:----------|:-------|
-| Intel SIMD | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_ChrisPhillips.pdf) |
+| The VLA Low-Band Ionospheric and Transient Experiment (VLITE) | Walter Brisken | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_WalterBrisken.pdf) |
+| Upgrade on the MPiFR Correlation Cluster | Helge Rottmann | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_HelgeRottman.pdf) |
+| Towards the VLBI Italian Network: DiFX Role in Tests | Matteo Stagni | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_MatteoStagni.pdf) |
+| DIFX at SHAO | Wu Jiang | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_WuJiang.pdf) |
+| DRA-DiFX: A Space VLBI Extension | Gabriele Bruni | `lost file: Kraus.pdf` |
+| Recent SFXC Developments | Mark Kettenis | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_MarkKettenis.pdf) |
+| Intel SIMD | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_ChrisPhillips1.pdf) |
+| DiFX in Australia | Chris Phillips | [pdf](https://github.com/difx/difx/wiki/Community/Meetings/media/presentations/2014_ChrisPhillips2.pdf) |

@@ -10,7 +10,7 @@
 | 2016 | DiFX Meeting | Shanghai, China | 30 Oct - 3 Nov | [notes](2016-shanghai) |
 | 2016 | IVS Workshop | Johannesburg, South Africa | 13 - 17 Mar | [notes](2016-ivs) |
 | 2015 | DiFX Meeting | Hobart, Australia | 16 - 20 Nov | [notes](2015-hobart) |
-| 2014 | DiFX Meeting | Bologna, Italy | 3 - 7 Nov | |
+| 2014 | DiFX Meeting | Bologna, Italy | 3 - 7 Nov | [notes](2014-bologna) |
 | 2013 | DiFX Meeting | Jeju Island, Korea | 14 - 18 Oct | [notes](2013-korea) |
 | 2012 | DiFX Meeting | Sydney, Australia | 24 - 28 Sep | [notes](2012-sydney) |
 | 2011 | DiFX Meeting | Westford, USA | 5 - 9 Dec | [notes](2011-haystack) |
