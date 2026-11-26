@@ -1,5 +1,3 @@
-# Troubleshooting
-
 **Table of Contents**
 
 * [IPP complains during compiling](#ipp-complains-during-compiling)

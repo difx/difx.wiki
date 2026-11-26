@@ -98,6 +98,7 @@
 ![2011 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2011_haystack_groupphoto.jpg)
 ![2012 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2012_sydney_groupphoto.jpg)
 ![2013 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2013_korea_groupphoto.jpg)
+![2014 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2014_bologna_groupphoto.jpg)
 ![2015 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2015_hobart_groupphoto.jpg)
 ![2017 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2017_bologna_groupphoto.jpg)
 ![2018 Photo](https://github.com/difx/difx/wiki/Community/Meetings/media/2018_wettzell_groupphoto.jpg)

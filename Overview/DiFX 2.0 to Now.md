@@ -1,4 +1,4 @@
-# Major User-Facing Developments in DiFX since 2.0 Release
+Herein outlines the major user-facing developments in DiFX since 2.0 released.
 
 ## Synopsis
 

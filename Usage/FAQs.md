@@ -1,4 +1,3 @@
-
 **Table of Contents**
 
 * [How much disk space do I need?](#how-much-disk-space-do-i-need)

@@ -1,5 +1,3 @@
-# DiFX Installation
-
 Tarballs of difx are not presently available - in order to get access to
 the latest version of DiFX, you need to download it from github.
 
