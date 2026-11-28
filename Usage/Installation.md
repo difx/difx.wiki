@@ -171,13 +171,13 @@ Notes:
 
 DiFX package dependencies for various distributions
 
-[Fedora](Dependencies_Fedora)
+[Fedora](Fedora_Dependencies)
 
-[Debian](Dependencies_Debian)
+[Debian](Debian_Dependencies)
 
-[Ubuntu](Dependencies_Ubuntu)
+[Ubuntu](Ubuntu_Dependencies)
 
-[Mac OSX](Dependencies_Mac)
+[Mac OSX](Mac_Dependencies)
 
 ## After installation
 
