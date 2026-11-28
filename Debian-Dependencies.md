@@ -12,7 +12,7 @@ _Note pgplot5 comes from the `non-free` repository_
 
 ### Lenny and later
 
-    apt-get install libopenmpi-dev openmpi-bin
+    apt-get install libopenmpi-dev openmpi-bin python-is-python3
 
 #### Hops
 
