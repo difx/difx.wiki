@@ -302,7 +302,7 @@ The cache name is a djb2-style hash of the path list, and mark6_sg_blocklist_loa
 
 **Same pattern at:** [`libraries/mark6sg/mark6sg/mark6_sg_utils.c:648`](https://github.com/difx/difx/blob/7c326575d05c56853730b8add30a5a8a00e92e24/libraries/mark6sg/mark6sg/mark6_sg_utils.c#L648)
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed and known (JanW), might fix, postponed...
 
 ---
 
@@ -404,6 +404,6 @@ Each call overwrites m_scannamelist, m_scanstatlist and m_json_scanlist without 
 
 **Suggested fix:** Free the old arrays and JSON list before reassigning, and skip entries with NULL scanname.
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), partial fix in branch hotfix-mark6sg-claudeIssues to handle the potential m_scanstatlist leak, but not m_scannamelist
 
 ---
