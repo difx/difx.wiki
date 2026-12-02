@@ -249,7 +249,7 @@ openMark6GathererFromTemplate returns NULL when the glob matches nothing or any 
 
 **Suggested fix:** if(!G) { fprintf(stderr, "Error: cannot open %s\n", fileset); exit(EXIT_FAILURE); }
 
-**Notes:** _(anyone: add what you find, with your name)_
+**Notes:** confirmed (JanW), fix in branch hotfix-mark6sg-claudeIssues
 
 ---
 
